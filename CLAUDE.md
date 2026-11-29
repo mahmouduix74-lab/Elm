@@ -5,8 +5,10 @@ The work happens in Figma through the Figma MCP; this file carries the context b
 
 ## Figma access
 
-- The Figma connector must be signed in as **mabdalkhalek** (mabdalkhalek@ntgclarity.com), who is a guest
-  in the **ELM - HUIC** organization. Check with `whoami` at the start of a session.
+- The Figma connector must be signed in as **mataha** (the user's Elm account), a **member** of the
+  **ELM - HUIC** organization with a Full seat. Check with `whoami` at the start of a session.
+  The old guest account (mabdalkhalek) is no longer used; if `whoami` shows it, ask the user to
+  reconnect Figma at claude.ai/customize/connectors and start a new session.
 - The Figma MCP needs **edit** access to a file even to read it — view-only sharing is not enough.
 - `get_variable_defs` needs a frame/node ID, not a page ID. Page-level `get_metadata` on large pages
   overflows; list top-level children instead, or read tokens with a read-only `use_figma` script.
@@ -26,8 +28,23 @@ All four libraries are published and reachable through `search_design_system`.
 
 **Rule:** use Nusuk Masar components first; fall back to Platforms Code only for what Nusuk Masar lacks.
 
-## Working file
+## Working files
 
+### Nusuk Imtithal (current product work)
+- **Main file:** [Nusuk Imtithal](https://www.figma.com/design/NJw8V5TihDnfwGfNaxiNmF/Nusuk-Imtithal) — key `NJw8V5TihDnfwGfNaxiNmF`.
+  The team's shared file: only add or change what the user asks for there.
+- **Draft copy:** [Nusuk Imtithal (Draft)](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-) — key `oTNieiL2D1LkLhAKnQl2Zg`.
+  A duplicate of the main file (same node IDs for the original screens). New stories are built here
+  first when the user says "في فايل الدرافت"; the user moves approved work to the main file.
+  It was created from the old account, so it may not show in the new account's file browser; open it by link.
+- Pages (both files): Cover · 📂 Admin (Geographic Configurations, Packages, Campaigns, Shifts, Teams,
+  Evaluation Types, Human Resources) · 📂 Ministry (Service Providers) · Draft. Page names are indented
+  with 5 spaces + emoji + English name (the main file also adds the Arabic name).
+- Each story is its own section: outer section `#323232` → green title card → inner section `#1e1e1e`
+  with Desktop 1440 screens at y 563, 160 px apart. Add/Edit flows are full pages with the stepper,
+  not modals; table actions are the standard eye + "···" (context_menu).
+
+### Umrah Individuals (earlier work)
 - [Umrah Individuals](https://www.figma.com/design/NqiN77UdmU29qbrcIADqHl/Umrah-Individuals--?node-id=5756-118027) — key `NqiN77UdmU29qbrcIADqHl`, edit access confirmed.
 - Page `مفوض الوزارة - تحسينات` (node `5756:118027`): two groups — **الباقة الشاملة** and **الباقة المخصصة** (section `6131:18571`).
   Each flow is its own section with a ticket number (e.g. 172376, 172388) and holds 4–5 Desktop screens:
