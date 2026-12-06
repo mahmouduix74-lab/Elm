@@ -75,7 +75,7 @@ All four libraries are published and reachable through `search_design_system`.
   selected (bulk infobox, location hidden) → by evaluation type Hajj (locations list open) → Hajj
   complete → Umrah (company + programs) → required-field errors → success snackbar.
 - Assigned-locations table columns (right → left): اسم الموقع · نوع الموقع · المدينة · نوع النسك ·
-  رقم التصريح / المخيم (one column) · فئة التقييم · نوع التقييم · الفريق · المشرف · المراقبين ·
+  رقم التصريح / المخيم (one column) · فئة التقييم (تقييم ذاتي / تقييم امتثال) · نوع التقييم · الفريق · المشرف · المراقبين ·
   شركة تقديم الخدمة / شركة العمرة · مصدر الإسناد · تاريخ آخر زيارة (`appointment_date` variant,
   Gregorian + Hijri). The column area scrolls horizontally, aligned right.
 
