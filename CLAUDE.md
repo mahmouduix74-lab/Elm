@@ -44,6 +44,35 @@ All four libraries are published and reachable through `search_design_system`.
   with Desktop 1440 screens at y 563, 160 px apart. Add/Edit flows are full pages with the stepper,
   not modals; table actions are the standard eye + "···" (context_menu).
 
+### Screen rules (from user feedback — always apply)
+- **Follow the design system strictly:** use DS components and their exact variants; never draw a
+  look-alike. In tables pick the matching `column` variant for each data type (date → `appointment_date`
+  / `request_date`, time → `appointment_time`, status → `status`, checkbox → `checkbox`, link, phone,
+  percentage, boolean, …); use `{label}_name` only for plain text.
+- **Tables:** every table has the DS `paginator` (pagination is mandatory whenever there is a table).
+  The toolbar above the table is the DS `table_header` (key `5bc77c6e253fced2c2a75183044619781acebdcf`:
+  "تصدير" export + columns menu + item count on the right), not loose icon buttons.
+- **Bulk actions:** use the DS bulk-action bar pinned to the bottom of the list (selected count +
+  "إلغاء التحديد" + action button(s)); the user added one to the Assignments list.
+- **Add/Edit form pages (stepper layout):**
+  - Cards stay full width (1024). Inside each card, the **fields area is 728 wide, aligned right**,
+    in 2 columns of 352 with a 24 gap; a field alone in a row sits on the right.
+  - Other in-card blocks (content_switcher, infobox) also take the 728 width, right-aligned.
+  - **Action buttons are pinned to the bottom of the screen:** `content` and the last card are set to
+    FILL height, so the card stretches and the primary/cancel buttons sit at the bottom (24 px padding).
+  - Choosing between two ways of doing something → DS `content_switcher` segments.
+  - Multi-select dropdown → open list of `dropdown_item` with checkbox; first item "تحديد الكل…" when
+    the story asks for it. Read-only auto fields (e.g. supervisor) → `input` state=disabled.
+  - Required-field errors → field state=error with helper text "الرجاء تعبئة الحقل المطلوب."
+- Ask for a preview first when the user says "ووريني الاول"; flag assumptions; don't add things the
+  story doesn't ask for.
+
+### Draft file — Assignments page (`4076:24`)
+- UC020 list section `4083:7409`; UC021 / story **200658** "إضافة إسناد جديد" section `4083:7656`.
+- Story 200658 screens: Unassigned tab with add button → assign by filters (empty) → filters + area
+  selected (bulk infobox, location hidden) → by evaluation type Hajj (locations list open) → Hajj
+  complete → Umrah (company + programs) → required-field errors → success snackbar.
+
 ### Umrah Individuals (earlier work)
 - [Umrah Individuals](https://www.figma.com/design/NqiN77UdmU29qbrcIADqHl/Umrah-Individuals--?node-id=5756-118027) — key `NqiN77UdmU29qbrcIADqHl`, edit access confirmed.
 - Page `مفوض الوزارة - تحسينات` (node `5756:118027`): two groups — **الباقة الشاملة** and **الباقة المخصصة** (section `6131:18571`).
