@@ -68,6 +68,10 @@ All four libraries are published and reachable through `search_design_system`.
   - Required-field errors → field state=error with helper text "الرجاء تعبئة الحقل المطلوب."
 - Ask for a preview first when the user says "ووريني الاول"; flag assumptions; don't add things the
   story doesn't ask for.
+- **Follow the user story exactly — change nothing.** Use only the names, labels, messages, field
+  order and controls the story gives (e.g. "Remove Area" is a Button among the filters). Don't invent
+  card titles or step names; when the story gives none, hide the card header and use the story's window
+  name (e.g. "إضافة إسناد جديد") for the stepper step.
 
 ### Draft file — Assignments page (`4076:24`)
 - UC020 list section `4083:7409`; UC021 / story **200658** "إضافة إسناد جديد" section `4083:7656`.
