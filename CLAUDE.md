@@ -51,7 +51,9 @@ All four libraries are published and reachable through `search_design_system`.
   percentage, boolean, …); use `{label}_name` only for plain text.
 - **Tables:** every table has the DS `paginator` (pagination is mandatory whenever there is a table).
   The toolbar above the table is the DS `table_header` (key `5bc77c6e253fced2c2a75183044619781acebdcf`:
-  "تصدير" export + columns menu + item count on the right), not loose icon buttons.
+  "تصدير" export + columns menu + item count on the right), not loose icon buttons. It stays the
+  width of the table inside its card (1092), never the full 1440 page; wide tables scroll
+  horizontally under it, starting from the right.
 - **Bulk actions:** use the DS bulk-action bar pinned to the bottom of the list (selected count +
   "إلغاء التحديد" + action button(s)); the user added one to the Assignments list.
 - **Add/Edit form pages (stepper layout):**
