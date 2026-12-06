@@ -72,6 +72,10 @@ All four libraries are published and reachable through `search_design_system`.
 - Story 200658 screens: Unassigned tab with add button → assign by filters (empty) → filters + area
   selected (bulk infobox, location hidden) → by evaluation type Hajj (locations list open) → Hajj
   complete → Umrah (company + programs) → required-field errors → success snackbar.
+- Assigned-locations table columns (right → left): اسم الموقع · نوع الموقع · المدينة · نوع النسك ·
+  رقم التصريح / المخيم (one column) · فئة التقييم · نوع التقييم · الفريق · المشرف · المراقبين ·
+  شركة تقديم الخدمة / شركة العمرة · مصدر الإسناد · تاريخ آخر زيارة (`appointment_date` variant,
+  Gregorian + Hijri). The column area scrolls horizontally, aligned right.
 
 ### Umrah Individuals (earlier work)
 - [Umrah Individuals](https://www.figma.com/design/NqiN77UdmU29qbrcIADqHl/Umrah-Individuals--?node-id=5756-118027) — key `NqiN77UdmU29qbrcIADqHl`, edit access confirmed.
