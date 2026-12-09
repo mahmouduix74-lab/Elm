@@ -1,12 +1,39 @@
 # Design system — Nusuk Masar (ELM - HUIC)
 
-Single source for design-system info: library files, tokens, components and their variants, usage
-rules, and the Figma files/pages we work in. Owned by the **Design System session** (see `CLAUDE.md`).
-Merged from the old `DESIGN_SYSTEM.md` (designer guide, Arabic), the component-key reference in its
-first version, and the screen rules recorded in `CLAUDE.md`.
+Single source for the design system we use: library files, tokens, every component with its
+variants, properties, states and sizes, usage rules, and the Figma files, pages and node IDs we work
+in. Owned by the **Design System session** (see `CLAUDE.md`).
+
+- **Pulled from Figma on 2026-12-09.** The Nusuk Masar library was last published on 2026-11-27. Its
+  cover says Version 1.2.39 (4.12.24), and its changelog's last entry is January 8, 2025.
+- Anything that could not be read from Figma is marked `TODO:`.
 
 **Core rule:** use **Nusuk Masar** components first; take from **Platforms Code** only what Nusuk
 Masar lacks. Never create a new component or style of our own, and never draw a look-alike.
+
+## Parts of this doc
+This file is the index. The details are in these files (imported below):
+
+- `docs/design-system/tokens.md` — colours, semantic tokens, gradients, typography (66 text styles),
+  spacing, radius, shadows, Platforms Code foundations.
+- `docs/design-system/components/atoms.md` — radio, checkbox, tabs, chip (status), switch, tooltip,
+  scrollbar, breadcrumbs, avatar, tag, content_switcher.
+- `docs/design-system/components/molecules.md` — button, input, Text Area, dropdown, IBAN, stepper,
+  date picker, time selection, infobox, snackbar, timer, pagination, timeline, cards, Rating.
+- `docs/design-system/components/organisms.md` — top_bar, nav_bar, header, context_menu,
+  attachment, modal, sidebar, table (with the `column` variant per data type).
+- `docs/design-system/components/icons.md` — all 168 Nusuk Masar icons with keys, Flags,
+  paymentMethod, and the Icons library.
+- `docs/design-system/components/logo-and-workflow-labels.md` — logos and Figma annotation labels.
+- `docs/design-system/components/platforms-code.md` — the 104 Platforms Code fallback sets.
+
+@design-system/tokens.md
+@design-system/components/atoms.md
+@design-system/components/molecules.md
+@design-system/components/organisms.md
+@design-system/components/icons.md
+@design-system/components/logo-and-workflow-labels.md
+@design-system/components/platforms-code.md
 
 ---
 
@@ -16,11 +43,26 @@ Masar lacks. Never create a new component or style of our own, and never draw a 
 |---|---|---|
 | [Nusuk Masar - Design system DGA](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA) | `Vxmkyi3K26sQFnUeqMYhGe` | **Primary system** for the product (RTL): components, styles, tokens |
 | [Foundations - Platforms Code](https://www.figma.com/design/earejT4suUk9B2rNtaLUcw/Foundations---Platforms-Code--Community-) | `earejT4suUk9B2rNtaLUcw` | National DGA foundations: Light/Dark themes, Desktop/Tablet/Mobile spacing |
-| [Components Library - Platforms Code](https://www.figma.com/design/cZXDsF3BRrphNjZITO2Xv8/Components-Library---Platforms-Code--Community-) | `cZXDsF3BRrphNjZITO2Xv8` | ~50 extra components (Accordion, Carousel, Chart, Skeleton, UI Shell, …), **fallback only** |
-| [Icons](https://www.figma.com/design/STj7RkIfx1VZYgh5Uw0yyr/Icons) | `STj7RkIfx1VZYgh5Uw0yyr` | Icon library, searchable by keyword (search, calendar, edit, delete, …) |
+| [Components Library - Platforms Code](https://www.figma.com/design/cZXDsF3BRrphNjZITO2Xv8/Components-Library---Platforms-Code--Community-) | `cZXDsF3BRrphNjZITO2Xv8` | 104 extra component sets (Accordion, Carousel, Chart, Skeleton, UI Shell, …), **fallback only** |
+| [Icons](https://www.figma.com/design/STj7RkIfx1VZYgh5Uw0yyr/Icons) | `STj7RkIfx1VZYgh5Uw0yyr` | Icon library: 4,032 icon sets, searchable by keyword (search, calendar, edit, delete, …) |
 | [Screen Template](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template) | `QMNkPGMP7rBgkvSDNT7oOZ` | Ready screen templates: List, Details, Form/Create, Pop-ups |
 
 All are published and reachable through `search_design_system`.
+
+### Nusuk Masar pages
+✅ = marked done in the library; 🇸🇦 = has Arabic variants. Sets = component sets on the page.
+
+| Group | Page (link) | Sets | Doc |
+|---|---|---|---|
+| — | 📷 COVER [2:75](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=2-75) · ⚠️ Onboarding [1356:17174](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1356-17174) · 🛠️ Changelog [3168:16825](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=3168-16825) · 🗑️ Bin [351:481](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-481) (12 old sets, don't use) | — | — |
+| 🎨 STYLES [719:2414](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=719-2414) | colors [3:198](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=3-198) · typography [0:1](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=0-1) · spacing [351:586](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-586) · corner_radius [351:587](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-587) · shadows [351:588](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-588) | 0 | `tokens.md` |
+| 🦠 ATOMS [351:589](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-589) | icons ✅ ♾️ [14:18](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=14-18) | 2 + 168 icons | `icons.md` |
+| | radio [351:745](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-745) · checkbox [113:3066](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=113-3066) · tabs [791:7025](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=791-7025) · chip(status) [113:3084](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=113-3084) · switch [351:751](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-751) · tooltip [351:755](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-755) · scrollbar [665:1086](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=665-1086) · breadcrumbs [842:2796](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=842-2796) · avatar [842:2797](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=842-2797) · tag [2278:14449](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=2278-14449) · content_switcher [2292:176](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=2292-176) | 3 · 2 · 1 · 4 · 1 · 1 · 2 · 2 · 1 · 1 · 1 = **19** | `atoms.md` |
+| 🧬 MOLECULES [351:753](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-753) | button [3:199](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=3-199) · input [3:200](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=3-200) · Text Area [33415:9028](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=33415-9028) · dropdown [113:3094](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=113-3094) · IBAN [5154:4699](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=5154-4699) · stepper [351:754](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-754) · date picker [179:1004](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=179-1004) · time selection [1078:3983](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1078-3983) · infobox [789:3165](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=789-3165) · snackbar [789:3166](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=789-3166) · timer [1134:181](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1134-181) · pagination [351:752](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-752) · timeline [842:2795](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=842-2795) · cards [2031:3708](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=2031-3708) · Rating [33367:15495](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=33367-15495) | 1 · 3 (+1 component) · 1 · 9 · 4 · 4 · 11 · 3 · 1 · 1 · 1 · 3 · 5 · 4 · 4 = **55** | `molecules.md` |
+| 🦾 ORGANISMS [351:756](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-756) | top_bar [351:757](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-757) · nav_bar [351:758](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-758) · header [6236:5419](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6236-5419) · context_menu [351:759](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-759) · attachment [351:761](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-761) · modal [351:762](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-762) · sidebar [351:763](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-763) · table [2116:19923](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=2116-19923) | 6 · 5 (+1 component) · 4 · 2 · 2 · 9 · 4 · 10 = **42** | `organisms.md` |
+| Other | 💼 Logo [34444:2](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=34444-2) · ⚙️ Workflow Labels [32976:17152](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=32976-17152) | 3 · 1 (+1 component) | `logo-and-workflow-labels.md` |
+
+No 🇸🇦 mark: icons, scrollbar, avatar, Text Area, Rating. Rating is not marked ✅.
 
 ### Enabling the libraries (designer steps)
 1. You need access to the ELM - HUIC team; ask to be added if the links don't open.
@@ -28,6 +70,19 @@ All are published and reachable through `search_design_system`.
    Icons, and Components Library - Platforms Code (fallback).
 3. Drag components and styles from Assets.
 4. When **"Updates available"** shows, update so you work on the latest version.
+
+### Screen Template file
+Pages: Cover [362:115266](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=362-115266) · List [0:1](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=0-1) · Details [1:2](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=1-2) · Form/Create [1:3](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=1-3) · Pop-ups
+[16:122491](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=16-122491) · Others [10:321178](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=10-321178) · Drafts [7:159398](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=7-159398).
+
+- List: License [2:50497](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=2-50497) · Registration [3:106290](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=3-106290) · User management [4:110524](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=4-110524) ·
+  Contracting [5:157294](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=5-157294).
+- Details: License module [8:114480](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=8-114480).
+- Pop-ups: Filter [46:241933](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=46-241933) · Approve & Activate [43:167497](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=43-167497) · Reject & Delete
+  [43:182448](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=43-182448) · Select Date & Time [43:192514](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=43-192514) · modal_window with 2 actions [43:198536](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=43-198536) ·
+  modal_window with 1 field [47:159504](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=47-159504) · Change Assign [45:237507](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=45-237507) · Edit [46:240838](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=46-240838).
+- Others: confirmation_page [10:321179](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=10-321179) · Dashboard [14:338655](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=14-338655) · Empty state [27:235538](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=27-235538) ·
+  Login page [27:222297](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=27-222297) · Notification [25:188259](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=25-188259).
 
 ---
 
@@ -42,24 +97,24 @@ All are published and reachable through `search_design_system`.
 - **Pages (both files):** Cover · 📂 Admin (Geographic Configurations, Packages, Campaigns, Shifts,
   Teams, Evaluation Types, Human Resources) · 📂 Ministry (Service Providers) · Draft. Page names are
   indented with 5 spaces + emoji + English name; the main file also adds the Arabic name.
-- **Reference screens:** Human Resources details `4036:884` (the details-screen pattern, see §6).
+- **Reference screens:** Human Resources details [4036:884](https://www.figma.com/design/NJw8V5TihDnfwGfNaxiNmF/Nusuk-Imtithal?node-id=4036-884) (the details-screen pattern, see §5).
 
-#### Draft file — Assignments page `4076:24`
+#### Draft file — Assignments page [4076:24](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4076-24)
 | Section | ID | Frames |
 |---|---|---|
-| إدارة الإسنادات — UC020 | `4083:7409` | `4076:25` assigned list (user's bulk bar `4116:47203`) · `4080:4798` unassigned list · `4099:5459` cancel-assignment confirm · `4099:5796` assignment cancelled |
-| إضافة إسناد جديد — 200658 | `4083:7656` (title card `4083:7766`) | `4133:11996` unassigned tab + add button · `4082:5624` by filters, empty · `4133:9851` by filters, Area selected (bulk) · `4082:5940` by evaluation type Hajj, locations list open (dropdown_list `4082:6161`) · `4081:5438` Hajj complete · `4082:6245` Umrah · `4082:6562` required-field errors · `4083:6341` success |
-| bulk action | `4116:43309` | Added by the user |
-| عرض تفاصيل الموقع — 200681 | `4149:10009` (inner `4149:10010`) | `4149:10402` assigned list → details · `4149:11746` camp (assigned) · `4149:11635` unassigned list → details · `4149:11997` housing (unassigned) · `4149:12248` airport (unassigned) |
+| إدارة الإسنادات — UC020 | [4083:7409](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4083-7409) | [4076:25](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4076-25) assigned list (user's bulk bar [4116:47203](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4116-47203)) · [4080:4798](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4080-4798) unassigned list · [4099:5459](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4099-5459) cancel-assignment confirm · [4099:5796](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4099-5796) assignment cancelled |
+| إضافة إسناد جديد — 200658 | [4083:7656](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4083-7656) (title card `4083:7766`) | [4133:11996](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4133-11996) unassigned tab + add button · [4082:5624](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4082-5624) by filters, empty · [4133:9851](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4133-9851) by filters, Area selected (bulk) · [4082:5940](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4082-5940) by evaluation type Hajj, locations list open (dropdown_list `4082:6161`) · [4081:5438](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4081-5438) Hajj complete · [4082:6245](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4082-6245) Umrah · [4082:6562](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4082-6562) required-field errors · [4083:6341](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4083-6341) success |
+| bulk action | [4116:43309](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4116-43309) | Added by the user |
+| عرض تفاصيل الموقع — 200681 | [4149:10009](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4149-10009) (inner `4149:10010`) | [4149:10402](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4149-10402) assigned list → details · [4149:11746](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4149-11746) camp (assigned) · [4149:11635](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4149-11635) unassigned list → details · [4149:11997](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4149-11997) housing (unassigned) · [4149:12248](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4149-12248) airport (unassigned) |
 
 Table structure nodes on the assigned list: `sections` `4076:43` (and `4149:10427` in the 200681
-copy) — keep its relativeTransform the identity (see §8).
+copy). Keep its relativeTransform the identity (see §7).
 
 ### Umrah Individuals
 - [Umrah Individuals](https://www.figma.com/design/NqiN77UdmU29qbrcIADqHl/Umrah-Individuals--?node-id=5756-118027) — key `NqiN77UdmU29qbrcIADqHl`, edit access confirmed.
-- Page `مفوض الوزارة - تحسينات` (node `5756:118027`): groups **الباقة الشاملة** and **الباقة المخصصة**
-  (section `6131:18571`). Each flow is its own section with a ticket number (e.g. 172376, 172388) and
-  holds 4–5 Desktop screens: list → details → confirmation modal → result.
+- Page `مفوض الوزارة - تحسينات` [5756:118027](https://www.figma.com/design/NqiN77UdmU29qbrcIADqHl/Umrah-Individuals--?node-id=5756-118027): groups **الباقة الشاملة** and **الباقة المخصصة**
+  (section [6131:18571](https://www.figma.com/design/NqiN77UdmU29qbrcIADqHl/Umrah-Individuals--?node-id=6131-18571)). Each flow is its own section with a ticket number (e.g. 172376, 172388)
+  and holds 4–5 Desktop screens: list → details → confirmation modal → result.
 - Team's shared file: put new designs in a new section or page; touch existing screens only when asked.
 
 ### Story section layout (all files)
@@ -69,165 +124,63 @@ Desktop 1440 screens at y 563, 160 px apart, connected with connectors. Section 
 
 ---
 
-## 3. Tokens
+## 3. Component inventory and count
 
-> Never type Hex values or raw numbers. Pick from Color / Text / Effect styles and the library
-> variables; the tables below are for reference.
+**Nusuk Masar: 122 component sets** on the library pages, plus 3 standalone components
+(`phone input` draft, nav_bar `Section`, Workflow `Frame 2147209899`) and **168 icons**. That is
+19 atoms + 2 icon sets + 55 molecules + 42 organisms + 3 logo + 1 workflow label. (Bin holds 12 more
+old sets; don't use them.)
 
-### Colors
-| Group | Values |
+| Level | Components (sets) |
 |---|---|
-| Green (primary) | SA25 `#f7fdf9` · SA50 `#f3fcf6` · SA100 `#dff6e7` · SA200 `#b8eacb` · SA300 `#88d8ad` · SA400 `#54c08a` · SA500 `#25935f` · **SA600 `#1b8354` (Primary)** · SA700 `#166a45` · SA800 `#14573a` · SA900 `#104631` · SA950 `#092a1e` |
-| Neutral | white `#ffffff` · surface/neutral10 `#fafafa` · 20 `#f0f0f1` · 30 `#dadbdc` · 40 `#bfc2c4` · 60 `#7e8387` · 80 `#484d51` · 100 `#23282d` · 200 `#15181b` |
-| Mint (success) | 20 `#ecf8f5` · 30 `#ceece5` · 40 `#afe0d4` · 60 `#8ed4c2` · 80 `#5dc1a8` · 100 `#3cb496` · 200 `#2a7e69` · 250 `#256e5c` |
-| Ruby (error) | 20 `#fceded` · 30 `#f8d9d9` · 40 `#f1b7b7` · 60 `#ec9999` · 80 `#e46d6d` · 100 `#c41a1a` · 200 `#9b3737` · 250 `#873030` |
-| Straw (warning) | 20 `#fef8f0` · 30 `#fcf2e2` · 40 `#f9e4c0` · 60 `#f6d9a6` · 80 `#f3c880` · 100 `#f0bd66` · 200 `#a88447` · 250 `#92733e` |
-| Info | 25 `#f5faff` · 50 `#eff8ff` · 100 `#d1e9ff` · 200 `#b2ddff` · 300 `#84caff` · 400 `#53b1fd` · 500 `#2e90fa` · 600 `#1570ef` · 700 `#175cd3` · 800 `#1849a9` · 900 `#194185` · 950 `#102a56` |
+| Atoms | icons (Flags, paymentMethod + 168 icons) · radio (3) · checkbox (2) · tabs (1) · chip (status) (4) · switch (1) · tooltip (1) · scrollbar (2) · breadcrumbs (2) · avatar (1) · tag (1) · content_switcher (1) |
+| Molecules | button (1) · input (3) · Text Area (1) · dropdown (9) · IBAN (4) · stepper (4) · date picker (11) · time selection (3) · infobox (1) · snackbar (1) · timer (1) · pagination (3) · timeline (5) · cards (4) · Rating (4) |
+| Organisms | top_bar (6) · nav_bar (5) · header (4) · context_menu (2) · attachment (2) · modal (9) · sidebar (4) · table (10) |
+| Other | Logo (3) · Workflow Labels (1) |
 
-Gradients: SA600→SA500 (90°) · SA700→SA600 (45°) · SA950→SA600 (45°) · SA800→SA600 (90°) ·
-SA800→SA700 (26.5°) · SA900→SA600 (45°).
+**Platforms Code (fallback):** 104 public sets on 52 pages (`components/platforms-code.md`).
+**Icons library:** 4,032 icon sets, 5 misc sets and 225 integration icons (`components/icons.md`).
 
-**Semantic tokens (use these instead of raw colors):**
-- Text: `text_Primary` = neutral200, `text_Invert` = white. Surface: `surface_Primary` = surface.
-- Button: Default SA600 · Hover SA700 · Focus SA600 · Press SA900.
-- Border: Default neutral40 · Hover SA400 · Focus SA700 · Press SA600 · Disabled neutral20 · Error ruby100.
+### Quick reference — keys used most
+Full lists are in the component files. Import set keys with `importComponentSetByKeyAsync`.
 
-**Color usage:** Green SA600 → primary button, selected items, links · Mint → success and "فعال" ·
-Ruby → errors and delete · Straw → warnings, "غير فعال" or pending · Info → information.
-
-### Typography — IBM Plex Sans Arabic
-- Headings use **Medium**, body uses **Regular**. Every text is bound to a library text style or
-  comes from its component. **Never use Zarid, Gotham or any other font.**
-- Fonts in the libraries: `IBM Plex Sans Arabic` / `Regular` (body) and `IBM Plex Sans Arabic Medium` /
-  `Regular` (headings).
-
-| Type | Desktop size / line-height |
-|---|---|
-| Hero | XL 44/120% · L 38/120% |
-| Headline | XL 32/56 · L 24/40 · M 22/36 · S 20/28 · XS 16/24 |
-| Body | XL 20/30 · L 18/27 · M 16/24 · S 15/22 · XS+ 13/20 · XS 12/20 · XXS 11/20 |
-| Body Bold (Medium) | L 18/24 · M 16/24 · S 15/22 · XS+ 13/20 · XS 12/20 · XXS 11/16 |
-
-Tablet and Mobile have their own styles (`RWD/Tablet/...`, `RWD/Mobile/...`), e.g. Mobile Hero XL 36 ·
-Headline L 22/36 · Body M 15/22.
-
-| Text style | Key |
-|---|---|
-| Body/S | `0be595dae6928d8f31551fd2d3bc59c0a1340e7c` |
-| Body/M | `ed97eab38bcfed53d5d22a0db3d77075d5a3e643` |
-| Headline/M | `89b16204880d9266852b271a146b74e601b6e469` |
-
-### Spacing (4-based)
-- Tokens: None 0 · Half 4 · XS 8 · S 12 · M 16 · L 20 · XL 24 · 2XL 32 · 3XL 40.
-- Primitives: half 4 · 1=8 · 2=12 · 3=16 · 4=20 · 5=24 · 6=28 · 7=32 · 8=36 · 9=40 · 10=44 · 11=48 · 12=56 · 13=64 · 14=80.
-
-### Radius
-XS 4 · S 8 · **M 12 (most used)** · L 16 · XL 24 · 2XL 32 · Max 200 (pills).
-
-### Shadows (effect styles)
-- `shadow_top` `0 8 24 rgba(35,40,45,.04)` · `shadow_bottom` `0 -8 24 rgba(35,40,45,.04)`
-- `shadow_tile_default` `0 4 24 rgba(35,40,45,.04)` · `shadow_tile_selected` `0 4 24 rgba(180,145,100,.08)`
-- `shadow_info` / `success` / `wraning` / `error`: `0 2 12` at 16% of Info / mint100 / straw100 / ruby100.
-
-### Known inconsistencies in the source file
-- `RWD/Mobile/Body/Bold/L` uses **29LT Zarid Sans** instead of IBM Plex Sans Arabic (likely a mistake; don't use it).
-- `neutral10` and `surface` share the same value (`#fafafa`).
-- Effect style is misspelled `shadow_wraning`.
-- Some components ship text in **Gotham** (table_header item count, infobox title, the "/" in
-  `appointment_date`); see §8.
+| Component | Set key | Where |
+|---|---|---|
+| button | `f0dc37d77a9428ffe0036a4f17d676f091d0afce` | molecules |
+| input | `75cbda2e60e1606d6540c8d524dbc980faf4c101` | molecules |
+| Text Area | `73100570d40df7b73712cf5fb3efdbe5d765bab8` | molecules |
+| dropdown_field | `c596d6eb2fdf9a4a5b20dddd1b6ebd6157661bc9` | molecules |
+| dropdown_item | `44748c5cd0ff494c7156ebd97dfb7bfec7c0c7cb` | molecules |
+| stepper | `64e10e276a0db67a4c0e86c235d3500143755fbb` | molecules |
+| infobox | `f6df6b5087a2505798845b85a4b3d29457f41e6e` | molecules |
+| snackbar | `0808e2498d6121158a610f21a3381cb63b016a21` | molecules |
+| paginator | `816112babaa5a83f3a4a3fbedeb16ef39a2d1292` | molecules |
+| statistics_card | `4605b16b46af8548fac021c1c3f61b94be83cfef` | molecules |
+| rating_card | `ed3d739efa54a52135ead526ad8d2ffa323b966e` (Arabic variant `a9d676d26c9bd32e8f1b85632920b5c194906624`) | molecules |
+| historyTimeline | `c0af75b45a5bcc224173cef8b7b73ef48e2feaea` | molecules |
+| top_bar | `9717a14b3c0144acddd38e00d860385e6a2150d1` | organisms |
+| Nav Bar | `a9c27c3c1857475d35e1b8e04452ec0c9440d17f` | organisms |
+| context_menu | `11796bf2d8d6f2d9b3ae74063e8a7eed2f94e5ca` | organisms |
+| modal_window | `86f6e4a385e6e4d0835e08b1c390cb62d44425cb` | organisms |
+| table | `8f7c293cea98da50491214f722ea8da821546e81` | organisms |
+| table_header | `5bc77c6e253fced2c2a75183044619781acebdcf` | organisms |
+| column | `81d17f3f22cc9a3484ee6bd40c67c1429304b745` | organisms |
+| data_button | `889cf7119c5c83e2c5d6a06b36c9e7a005ff12ca` | organisms |
+| content_switcher, chip, tabs, breadcrumbs, checkbox, … | see `atoms.md` | atoms |
 
 ---
 
-## 4. Components
-
-### Inventory (Nusuk Masar)
-- **Atoms:** icons, radio, checkbox, tabs, chip (status), switch, tooltip, scrollbar, breadcrumbs, avatar, tag, content_switcher
-- **Molecules:** button, input, text area, dropdown, IBAN, stepper, date picker, time selection, infobox, snackbar, timer, pagination, timeline, cards, rating
-- **Organisms:** top_bar, nav_bar, header, context_menu, attachment, modal, sidebar, table
-
-### Keys, properties and variants
-| Component | Key | Properties / variants |
-|---|---|---|
-| Table column (set) | `81d17f3f22cc9a3484ee6bd40c67c1429304b745` | `language=arabic`, `column=` variant (see below); header `↪ label#2721:0`; row visibility booleans `NN_data#245:…`; cell `name#227:50`; `grey` (zebra) |
-| table_header | `5bc77c6e253fced2c2a75183044619781acebdcf` | "تصدير" export + columns menu + item count (nested `items_number`) on the right |
-| paginator | TODO: key not recorded | Under every table: page numbers, "اذهب الى الصفحة", "10 / صفحة" + "عرض" |
-| status_chip (set) | `ff43143aab21ad2c445f4602e23828b78ac9bfb2` | `language=arabic`, `status=active \| inactive \| in_Progress \| awaiting_Approval …` |
-| statistics_card | TODO: key not recorded | `title#206:3`, `number#206:2` |
-| rating_card | `a9d676d26c9bd32e8f1b85632920b5c194906624` | `title#206:4`, `number#206:5`; gauge arc on `Ellipse 8`: start `π+asin(15/87)`, full sweep `π−2·asin(15/87)` × ratio |
-| snackbar (set) | `0808e2498d6121158a610f21a3381cb63b016a21` | `platform=desktop`, `language=arabic`, `type=success \| error …`; label `label#791:180`; placed absolute at x 22, y 86 on list screens |
-| dropdown_field (set) | `c596d6eb2fdf9a4a5b20dddd1b6ebd6157661bc9` | `label#134:475`, `text#134:485`, `mandatory#34003:0`, `optional#137:583`, `item#134:483`, `label_icon#134:481`, `helper_text#871:15`, `hint#871:26`, `↪ helper_text#871:37`; `state` default / disabled / hover / focus / error / active; `filled` yes / no |
-| dropdown_item (set) | `44748c5cd0ff494c7156ebd97dfb7bfec7c0c7cb` | `label#134:462`, `checkbox#1043:37`, `selected` |
-| input | `75cbda2e60e1606d6540c8d524dbc980faf4c101` | `↪ label#97:0`, `text#97:333`, `label#1232:0`, `placeholder_text#137:540`, `mandatory#33916:0`, `helper_text#97:296`, `hint#97:148`, `↪ helper_text#97:259`; `state` default / error / disabled; `filled` |
-| content_switcher | `c3ac92ce77e32e4db59b0401f31d693083f02bf5` | Single segment per instance; edit the segment text directly |
-| infobox | `f6df6b5087a2505798845b85a4b3d29457f41e6e` | `button#791:49`, `dismiss#1200:19`, copy booleans; bullet texts live in frames `bullet_*` |
-| button | `f0dc37d77a9428ffe0036a4f17d676f091d0afce` | `label_ar#6299:0`, `first_icon#511:78`, `second_icon#511:91`; `size` large / medium / small (rwd); `type` primary / secondary / tertiary; `state` default / disabled |
-| stepper | `64e10e276a0db67a4c0e86c235d3500143755fbb` | Green panel on the right with the steps |
-| checkbox_button | `7dafe685228041a761e136c113ff4c35287430d7` | |
-| checkbox (inside the `checkbox` column) | — | Variants `type`, `state`, `seleced` (sic) yes / no |
-| Text Area | `73100570d40df7b73712cf5fb3efdbe5d765bab8` | |
-| breadcrumbs | TODO: key not recorded | Items `breadcrumb_first` / `breadcrumb_second`, `label#893:113` |
-| Tabs item | TODO: key not recorded | `label#864:6`, `selected` yes / no |
-| modal_header | TODO: key not recorded | `title#745:42` |
-| bulk-action bar | TODO: key not recorded | Selected count ("تم تحديد 2") + "إلغاء التحديد" + action button(s); see `4116:47203` |
-| Accordion (Platforms Code) | `91f48eda23bedd07bf6a2f529a02913e0585bd7b` | Fallback only |
-
-### Table `column` variants — pick by data type
-| Data | Variant |
-|---|---|
-| Plain text | `{label}_name` (only for plain text) |
-| Date (Gregorian + Hijri on two lines) | `appointment_date` / `request_date` |
-| Time | `appointment_time` |
-| Status | `status` (status_chip) |
-| Selection | `checkbox` |
-| On/off | `boolean` (switch) |
-| Percentage | `Percentage` |
-| Link, phone, … | the matching `link`, `phone`, … variant |
-
-TODO: full list of `column` variants and when to use each (asked on 2026-12-06; the answer was not kept).
-
-### Icons (Icons library)
-| Icon | Key |
-|---|---|
-| user-group | `d60875a1bc062afb5b924c6760dcee29ae2836db` |
-| package | `62b4b2e2ab71a093ee1bceac36f419bb1b4c54a3` |
-| megaphone-01 | `faa10328002edf45295a37eaca820319c4f8c9cd` |
-| time-04 | `c59ee091ec62069f3c2a1773e9d01c374cd44059` |
-| check-list (set) | `ab498ede343e678c6bc15e2fbd0bc4b6d767b928` |
-| checkmark-circle-04 (set) | `798cf3fc272df054ebf375c2f5986c7362e641cf` |
-| icon/search | `04050ab016db11aa1d9c3a2eb1cf09a5e3869791` |
-| icon/calendar | `0dbc5b8aed3bed10cbb6874f853f5020eafbd9fa` |
-| icon/clock | `9bbb15cb84ea7734f74398d486369efaf9f72c8e` |
-| icon/edit | `6fd7c9f03821727f0efa1f3e7e6ccd6349f9ed30` |
-| icon/delete | `9327b44b707e1951426f113ce606e3fe1fb7136e` |
-| pencil-edit-02 | `cf71ecd3a00997c9a1bb324ccf7ad5f17044dd4d` |
-| icon/NUSUK/done | `e7c474c367d66e4dbe91866998ac76a6e7bc2d31` |
-
-### Main components and how they're used
-| Component | Used for | Notes |
-|---|---|---|
-| nav_bar (side menu) | Right side of every screen | Height = component height (946); **never stretch it**. Change only group, page and icon |
-| top_bar | Top of every screen | As is |
-| breadcrumbs | Above the page title | Path: group / list / current page |
-| statistics_card / rating_card | Stat cards above the table | statistics for the total, rating (gauge) for counts and ratios |
-| table: columns | Tables | DS column variants; edit header and values via properties; don't detach |
-| chip (status) | Status column / status fields | فعال = active, غير فعال = inactive; also in_Progress, awaiting_Approval |
-| data_button + context_menu | Actions column | Eye = details; "···" opens تعديل / حذف / إلغاء التفعيل |
-| input / text area / dropdown / date picker / time selection | Forms | States default / focus / error / disabled; mandatory (*) and "(اختياري)" via properties |
-| stepper | Add / Edit pages | Green panel on the right |
-| tabs | Details screens | e.g. المعلومات الأساسية / سجل العمليات |
-| timeline | Activity log | User, action, date (Hijri, Gregorian and time) |
-| snackbar | Success / error after any action | success green, error red; top of the screen on the left |
-| modal | Delete and sensitive-action confirmation | Over an overlay; red confirm + tertiary "إلغاء" |
-| button | Buttons | primary = main action, secondary = previous, tertiary = cancel |
-
----
-
-## 5. Usage rules (always apply)
+## 4. Usage rules (always apply)
 
 - **DS strictly:** DS components with their exact variants; never a look-alike; no detach without reason.
-- **RTL everywhere**, Desktop 1440.
+- **Always** `language` = arabic and `platform` = desktop. **RTL everywhere**, Desktop 1440.
+- **Tokens:** no hand-typed hex, font or number; bind library variables and apply library styles
+  (`tokens.md`). IBM Plex Sans Arabic only, never Zarid or Gotham.
+- **Shell:** `Nav Bar` on the right at its component height (946), never stretched; change only the
+  group, page and icon. `top_bar` at the top, as is.
 - **Tables:**
-  - Pick the `column` variant per data type (§4).
+  - Pick the `column` variant per data type (table in `organisms.md`). `{label}_name` is for plain
+    text only. The switch column is `apply_for_exception`; `boolean` is Yes / No text, not a switch.
   - Every table has the DS `paginator`. Pagination is mandatory whenever there is a table.
   - The toolbar above the table is the DS `table_header`, not loose icon buttons. It stays the width
     of the table inside its card (**1092**), never the full 1440 page.
@@ -235,7 +188,9 @@ TODO: full list of `column` variants and when to use each (asked on 2026-12-06; 
     horizontally (starting from the right) with a scrollbar.
   - Switch columns: switch on the right with 16 px padding, like other cells.
   - Row actions: eye + "···" (context_menu). No custom icon sets.
-  - Bulk actions: the DS bulk-action bar pinned to the bottom of the list.
+  - Bulk actions: a bulk-action bar pinned to the bottom of the list. **The library has no
+    bulk-action bar component**; the existing bar (Draft `4116:47203`) is a local frame "Buttons"
+    (1172×88) added by the user. TODO: confirm whether a library component is planned.
 - **Add / Edit form pages (stepper layout):**
   - Full pages with the stepper, **not** modals.
   - Cards stay full width (**1024**). Inside each card the **fields area is 728 wide, aligned right**,
@@ -246,21 +201,25 @@ TODO: full list of `column` variants and when to use each (asked on 2026-12-06; 
   - Footer: primary حفظ (add) / حفظ التعديلات (edit) + tertiary إلغاء (+ السابق / التالي in multi-step).
   - Choosing between two ways of doing something → `content_switcher` segments.
   - Multi-select dropdown → open list of `dropdown_item` with checkbox; first item "تحديد الكل…" only when the story asks.
-  - Read-only auto fields (e.g. supervisor) → `input` state=disabled. In edit, non-editable fields are disabled.
-  - Mandatory fields show *, optional ones "(اختياري)".
+  - Read-only auto fields (e.g. supervisor) → `input` state=disabled + filled=yes (the library says
+    "Disabled filled = readonly"). In edit, non-editable fields are disabled.
+  - Mandatory fields show *, optional ones "(اختياري)" (the `mandatory` / `optional` properties).
   - When the story gives no card title, hide the card header; the stepper step uses the story's window name.
 - **Messages:**
   - Field errors: field state=error with helper "الرجاء تعبئة الحقل المطلوب." (older screens used "هذا الحقل مطلوب").
-  - System / business-rule errors: red snackbar.
-  - Success: green snackbar, e.g. "تم … بنجاح."
+  - System / business-rule errors: red snackbar (`type` = error).
+  - Success: green snackbar (`type` = success), e.g. "تم … بنجاح."
 - **Delete / activate:**
   - Delete: "···" → حذف → confirm modal (title "حذف …", "هل أنت متأكد…؟", red confirm + "إلغاء") →
     success snackbar, row disappears, stat cards update.
   - Activate / deactivate from the same menu ("تفعيل" / "إلغاء التفعيل"); status and cards update.
+- **Loading states:** Nusuk Masar has no skeleton or loader set. TODO: confirm the Platforms Code
+  `Skeleton` / `Loading` sets as the source (see `platforms-code.md`).
+- Each component's own rules are under "Use:" in its entry in the component files.
 
-## 6. Screen patterns
+## 5. Screen patterns
 
-Start every new screen from a similar screen in the file or from **Screen Template**.
+Start every new screen from a similar screen in the file or from **Screen Template** (§1).
 
 - **List:** nav_bar right, top_bar top → breadcrumbs → title on the right + primary "إضافة …" on the
   left → stat cards (statistics_card + rating_cards) → table card (table_header, DS columns,
@@ -271,15 +230,21 @@ Start every new screen from a similar screen in the file or from **Screen Templa
   - Built structure (from HR `4036:884`): title frame = back-arrow button + title text; card
     `hajj_license_verification` → `container` → `info` → grid; rows `row — …` hold 2 `input_field`
     frames (label + value TEXT), 356 wide each, 16 gap.
-- **Add / Edit:** see §5. Screens per flow: empty form, open dropdown (when choices matter), filled
+- **Add / Edit:** see §4. Screens per flow: empty form, open dropdown (when choices matter), filled
   form, validation errors, success (back to list + snackbar, new data visible).
 
-## 7. Designer checklist
+## 6. Designer checklist
 See `docs/definition-of-done.md` (it includes the old DESIGN_SYSTEM.md checklist).
 
-## 8. Figma implementation notes
+## 7. Figma implementation notes
 - Use `use_figma` after loading the `figma-use` skill (and `figma-generate-design` for visible changes).
   One page switch per call; an uncaught error rolls back the whole script.
+- Library reads: `page.loadAsync()` reads another page without switching to it. Set keys import
+  with `importComponentSetByKeyAsync`; a variant's own key needs `importComponentByKeyAsync`.
+  Variables: `importVariableByKeyAsync`; styles: `importStyleByKeyAsync`.
+- Each library page has a `ready_to_copy` frame with ready-made examples (linked in the component
+  entries where read).
+- **Fonts in scripts:** family `IBM Plex Sans Arabic`, style `Medium` or `Regular`.
 - Form layout: frame (HORIZONTAL) → outer (VERTICAL) → `content` (buttons last) → card → `header` /
   `modal_body`. Rows are HORIZONTAL frames; append the left field first, then the right one.
 - List table: `table_body` holds action_buttons, `columns — scroll` (FILL, clipped,
@@ -291,3 +256,52 @@ See `docs/definition-of-done.md` (it includes the old DESIGN_SYSTEM.md checklist
 - A column header can keep its old label after `setProperties`; set the text node directly.
 - Resizing the `sections` frame of the assigned table once mirrored it; fix with
   `relativeTransform = [[1,0,0],[0,1,0]]`.
+
+## 8. Known inconsistencies in the library
+- **Fonts:** `RWD/Mobile/Body/Bold/L` uses **29LT Zarid Sans** instead of IBM Plex Sans Arabic (don't
+  use it). Some components ship text in **Gotham**: the table_header item count, the infobox title,
+  and the "/" in `appointment_date`.
+- **Colours:** `neutral10` and `surface` share the same value (`#fafafa`). The colours page labels for
+  the green scale show stale (old gold) rgb values and stale contrast numbers. Info50 is drawn as
+  `#ECFDF3` on the page, but the variable is `#eff8ff`. The checkbox page shows swatches `005F3F` /
+  `003D2C` that are not library variables.
+- **Shadows:** `shadow_info` (`#66adf0`) and `shadow_tile_selected` (`#b49164`) use colours that are
+  not library variables (the latter from the old gold palette). The effect style is misspelled
+  `shadow_wraning`.
+- **Gradients:** paint styles are spelled "Gradiant"; the "950->600" gradient actually starts at SA800.
+- **Typography page:** its spec tables differ from the actual text styles (the styles are the source of
+  truth). Its note says the smallest mobile size is 13px ("use Body/XS"), but Mobile Body/XS is 11px.
+- **Typos in property and variant names** (use them as spelled): `seleced`, `subtatus_chip`,
+  `sufix_phone_number`, `expended`, `languane`, `platfrom`, `dektop`, `secondary_buttton`, `fover`,
+  `Nautral`, `Tetriary` (button page), `column abel`.
+- **IBAN** page description is placeholder (lorem ipsum) text.
+- **attachment** notes refer to colour "primary/100", which is not a current token.
+- **Rating** has no `language` axis although its page says it has language variants.
+- **Our files vs the library:** the Draft file uses `data_button` key
+  `0cbf3300e8a0a08c4fd5327a6e88fa8d9e7a4a1a` and `scrollbar` key
+  `08d177f0e3c20df2c1f4017d8d9ed7100f22540a`, which differ from the library sets.
+- **Corrections to the earlier version of this doc:** the old status_chip key
+  (`ff43143aab21ad2c445f4602e23828b78ac9bfb2`) is not the library set key (`87504aa2…`, see
+  `atoms.md`); the old rating_card key was the Arabic variant's key, not the set key; the `boolean` column is Yes / No text,
+  not a switch (the switch column is `apply_for_exception`); "shadow_info" is not the Info colour;
+  the "bulk-action bar" is not a library component.
+
+## 9. Open TODOs
+- Status chip: the colour of each `status` value and the Arabic label each shows (`atoms.md`).
+- Semantic colour tokens: descriptions (only `text_Invert` has one, "-").
+- Shadows: which component uses which shadow.
+- Breakpoint widths for tablet and mobile.
+- Bulk-action bar: no library component; confirm whether one is planned.
+- Loading states: confirm Platforms Code `Skeleton` / `Loading` as the source.
+- Destructive (red) button: no destructive variant in the Nusuk Masar `button`; confirm the source of
+  the red confirm button in delete modals.
+- `button` large variants that are 60 px high instead of 56.
+- `icon/NUSUK/done` (key `e7c474c3…`): not found in any library.
+- Duplicate icons `icon/play` and `icon/link`: which one to use.
+- Draft file `data_button` / `scrollbar` keys differ from the library: update the instances?
+- Tag: project usage rule.
+- Icons library: which `Style` / `Type` our product uses.
+- Snackbar placement: our screens put it top-left (x 22, y 86); the library says 40px bottom margin.
+- `header`: whether new details screens should use `headerMain` instead of the local title frame.
+- sidebar, timer, IBAN: no project usage rule yet.
+- Platforms Code variable values (not copied).
