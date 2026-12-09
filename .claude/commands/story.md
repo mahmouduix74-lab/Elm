@@ -28,10 +28,11 @@ If the story text above is empty, reply that `/story` needs the story text after
     states, sample data, missing labels) is filled in and marked **Assumed**, and also listed
     under "Assumptions".
   - Filling gaps never changes what the story gives: names, labels, field order and controls stay
-    exactly as written.
+    exactly as written. Facts that are simply unknown (not states we design) are written "TODO:".
 
 ## 2. Implement in Figma
-Follow `CLAUDE.md` (Figma access, Working files, Screen rules) and `DESIGN_SYSTEM.md`.
+Follow `CLAUDE.md` and the docs it imports: `docs/design-system.md` (components, usage rules, Figma
+files), `docs/product.md`, `docs/glossary.md`, `docs/decisions.md`.
 1. **Flow:** entry point → steps → result. Write it in the story file.
 2. **Screens:** list the screens the flow needs; start from the closest existing screen in the file
    or from Screen Template.
@@ -50,7 +51,8 @@ Go through `docs/definition-of-done.md` item by item. Fix what can be fixed; rec
 left open under "Open questions / TODOs" in the story file.
 
 ## 4. Commit and push
-- Stage only the story file (and any doc updates this run made).
+- Stage only the story file. **Never edit `docs/`** in this workflow: if the story needs a design-system
+  or product change, list it under "Proposed doc changes" in the story file.
 - Commit message: `Story NNN: <short title> (<ticket>)`, ending with the attribution lines the
   session requires.
 - Push to the current working branch with `git push -u origin <branch>` (retry network errors up
@@ -62,3 +64,4 @@ Reply in the user's language (Arabic for these projects), short:
 - **What was built:** Figma section link and the screens in flow order.
 - **Assumptions:** each one, one line.
 - **TODOs:** open questions for the BA and anything not built.
+- **Proposed doc changes:** if any.

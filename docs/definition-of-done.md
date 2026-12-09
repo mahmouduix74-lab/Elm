@@ -1,12 +1,14 @@
 # Definition of Done — story designs (Nusuk Masar)
 
 A story is done only when every item below is checked, or the gap is listed as a TODO in the
-story file. Rules come from `CLAUDE.md` (Screen rules) and `DESIGN_SYSTEM.md` (section 6).
+story file. Rules come from `docs/design-system.md` (usage rules) and `docs/decisions.md`.
 
 ## Story file
 - [ ] `stories/NNN-short-name.md` exists, uses `stories/_template.md`, and keeps the source text unedited.
 - [ ] Every gap we filled (edge case, state, sample data, label) is marked **Assumed** and listed under Assumptions.
 - [ ] The Figma section node ID is recorded in the story file.
+- [ ] Missing info is written as "TODO:", never invented.
+- [ ] Any change the story needs in `docs/` is listed under "Proposed doc changes" (docs are not edited from a story run).
 
 ## Story compliance
 - [ ] Names, labels, messages, field order and controls match the story exactly; nothing renamed.
@@ -24,8 +26,9 @@ story file. Rules come from `CLAUDE.md` (Screen rules) and `DESIGN_SYSTEM.md` (s
 
 ## Design system
 - [ ] Only DS components (Nusuk Masar first, Platforms Code only when missing) with their exact variants; no look-alikes, no detach without reason.
-- [ ] Text uses IBM Plex Sans Arabic text styles; colours, shadows and spacing use DS styles/variables and the 4-based scale.
-- [ ] RTL, Desktop 1440, nav_bar at full height.
+- [ ] Text uses IBM Plex Sans Arabic text styles (never Zarid / Gotham); colours, shadows and spacing use DS styles/variables and the 4-based scale; no hand-typed Hex.
+- [ ] Libraries updated to the latest version.
+- [ ] RTL, Desktop 1440, nav_bar at its component height (946), not stretched.
 
 ## Lists and tables
 - [ ] DS `column` variant per data type (date, time, status, checkbox, link, phone, …); `{label}_name` only for plain text.

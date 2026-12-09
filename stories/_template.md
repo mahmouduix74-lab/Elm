@@ -53,3 +53,7 @@ Every gap filled by us, also marked "Assumed" in the sections above.
 
 ## Open questions / TODOs
 - <what to confirm with the BA, what is still unbuilt>
+
+## Proposed doc changes
+Changes this story needs in `docs/` (the Stories session never edits docs; the owning session applies them).
+- <file> — <change and why>, or "None"
