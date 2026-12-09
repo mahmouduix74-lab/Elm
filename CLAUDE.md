@@ -73,6 +73,23 @@ All four libraries are published and reachable through `search_design_system`.
   card titles or step names; when the story gives none, hide the card header and use the story's window
   name (e.g. "إضافة إسناد جديد") for the stepper step.
 
+### Story workflow (`/story`)
+Run `/story <raw story text>` (`.claude/commands/story.md`). It does, without asking questions
+(assume, mark "Assumed", list, continue):
+1. **Save** the story as `stories/NNN-short-name.md` (next 3-digit number, English kebab-case name)
+   from `stories/_template.md`. The source text is kept unedited; missing edge cases and states are
+   filled in and marked **Assumed**.
+2. **Implement** following this file: flow → screens → all states (empty / loading / error /
+   success) → build in Figma (Draft file by default) with DS components only. Frames for assumed
+   states are named "(Assumed)".
+3. **Check** against `docs/definition-of-done.md`; open items go to the story's TODOs.
+4. **Commit and push** to the working branch (never `main`).
+5. **Reply** with the story file path, what was built, assumptions and TODOs.
+
+Filling gaps never changes what the story gives: the "follow the user story exactly" rule still
+holds for every name, label, field order and control. Inside `/story`, the extra states are the
+only additions, always marked Assumed.
+
 ### Draft file — Assignments page (`4076:24`)
 - UC020 list section `4083:7409`; UC021 / story **200658** "إضافة إسناد جديد" section `4083:7656`.
 - Story 200658 screens: Unassigned tab with add button → assign by filters (empty) → filters + area
