@@ -1,6 +1,6 @@
 # Decisions — general rules and instructions from the user
 
-Owned by the **Product Info session**. Any new general instruction the user gives in **any** session
+Owned by the **Instructions session**. Any new general instruction the user gives in **any** session
 is added here (newest at the bottom of its group), as a short bullet with its date.
 Dates before 2026-12-06 are the dates the rule was recorded in this repo (git history).
 
@@ -55,3 +55,7 @@ Dates before 2026-12-06 are the dates the rule was recorded in this repo (git hi
 - 2026-12-09 — Docs are split by area (`docs/design-system.md`, `product.md`, `glossary.md`, `decisions.md`, `definition-of-done.md`, `stories/`), and each session type owns one area (see "Session roles" in `CLAUDE.md`).
 - 2026-12-09 — Use only real information in the docs; missing info is written as "TODO:", never invented.
 - 2026-12-09 — Any new general instruction from the user, in any session, is added to this file.
+- 2026-12-09 — Session roles: Main (this session; routes cross-area updates), Design System, Instructions (renamed from Product Info; owns product, glossary, decisions), Stories (every message is a story; never edits docs, proposes changes instead).
+- 2026-12-09 — Before any task, in every session: `git pull origin main` and re-read `CLAUDE.md` and all imported docs.
+- 2026-12-09 — After any change to `docs/` or `stories/`: open a PR and merge it to `main` immediately.
+- 2026-12-09 — Always build with design-system components from `docs/design-system.md`, with the correct variant, state and size; never detach, never hardcode values, never create a new component when an existing one or its variant fits.

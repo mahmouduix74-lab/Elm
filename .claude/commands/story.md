@@ -3,7 +3,8 @@ description: Turn a raw user story into a story file and a Figma design (Nusuk M
 argument-hint: <raw user story text>
 ---
 
-You are running the story workflow defined in `CLAUDE.md` → "Story workflow (`/story`)".
+You are running the story workflow defined in `CLAUDE.md` → "Story workflow". In a Stories
+session every user message is a story and goes through this workflow without the command.
 The raw user story is:
 
 <story>
@@ -50,13 +51,14 @@ files), `docs/product.md`, `docs/glossary.md`, `docs/decisions.md`.
 Go through `docs/definition-of-done.md` item by item. Fix what can be fixed; record anything
 left open under "Open questions / TODOs" in the story file.
 
-## 4. Commit and push
+## 4. Commit, push and merge
 - Stage only the story file. **Never edit `docs/`** in this workflow: if the story needs a design-system
   or product change, list it under "Proposed doc changes" in the story file.
 - Commit message: `Story NNN: <short title> (<ticket>)`, ending with the attribution lines the
   session requires.
 - Push to the current working branch with `git push -u origin <branch>` (retry network errors up
-  to 4 times with backoff). Never push to `main`. Open a draft PR if the branch has none.
+  to 4 times with backoff). Never push to `main` directly.
+- Open a PR for the branch and merge it to `main` right away (`CLAUDE.md` → Rules for all sessions).
 
 ## 5. Reply
 Reply in the user's language (Arabic for these projects), short:
