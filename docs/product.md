@@ -1,6 +1,6 @@
 # Product
 
-Owned by the **Product Info session**. Only facts that came up in our work; gaps are marked `TODO:`.
+Owned by the **Instructions session**. Only facts that came up in our work; gaps are marked `TODO:`.
 
 ## Products
 ### Nusuk Imtithal (نسك امتثال) — current work

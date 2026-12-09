@@ -1,6 +1,6 @@
 # Glossary — terms and naming
 
-Owned by the **Product Info session**. Arabic labels are the exact UI strings; keep them as written.
+Owned by the **Instructions session**. Arabic labels are the exact UI strings; keep them as written.
 
 ## Organisations, products, libraries
 | Term | Meaning |
