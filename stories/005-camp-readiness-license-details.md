@@ -5,8 +5,8 @@
 | Ticket | UC068 (use case 19.2). TODO: story ticket number |
 | Product / module | Nusuk Imtithal — التقارير › رخص جاهزية المخيمات |
 | Figma file | Draft (`oTNieiL2D1LkLhAKnQl2Zg`), page «     📊 Reports» |
-| Figma section | TODO: filled after building |
-| Status | Draft |
+| Figma section | [4182:11330](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4182-11330) (inner section [4182:11331](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4182-11331)) |
+| Status | Built in the Draft file (2026-12-10) |
 
 ## User story
 > كـ مستخدم مخول (إدارة نسك امتثال: مسؤول النظام / إدارة الجودة)، أريد عرض تفاصيل رخصة جاهزية المخيم
@@ -83,7 +83,7 @@ UC068
 | # | Label (as in story) | Control | Sample |
 |---|---|---|---|
 | 1 | اسم المشعر | label + value | منى |
-| 2 | رقم الترخيص | label + value | TODO: format. Sample CRL-1447-00981 (**Assumed**) |
+| 2 | رقم الترخيص | label + value | TODO: format. Sample 300128 (**Assumed**) |
 | 3 | الحالة | `status_chip` | معتمدة |
 | 4 | اسم الشركة | label + value | شركة الضيافة المتميزة |
 | 5 | رقم الشاخص (رقم الشارع / رقم المربع) | label + value | 12 / 45 |
@@ -105,7 +105,19 @@ UC068
 5. Back arrow → the list.
 
 ## Screens
-Filled after building.
+In flow order (row 1 left → right, then row 2).
+
+| # | Frame | Node |
+|---|---|---|
+| 1 | 1 — قائمة رخص جاهزية المخيمات (نقطة الدخول) | [4182:11334](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4182-11334) |
+| 2 | 2 — تفاصيل الرخصة — معتمدة | [4166:221](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4166-221) |
+| 3 | 3 — تفاصيل الرخصة — بانتظار المراجعة (Assumed) | [4185:12144](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4185-12144) |
+| 4 | 4 — تفاصيل الرخصة — جاري التحميل (Assumed) | [4185:12509](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4185-12509) |
+| 5 | 5 — لا توجد صلاحية لعرض التفاصيل (Assumed) | [4185:12862](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4185-12862) |
+
+### Definition of Done check (2026-12-10)
+- Passed: story file with source text unedited; assumptions marked; DS components only (Nusuk Masar; Platforms Code `Skeleton` for loading); arabic / desktop variants; RTL 1440; nav_bar 946 not stretched; frames for assumed states named "(Assumed)"; screenshots checked.
+- Open (see TODOs): loading skeleton source not confirmed; red confirm button is the existing pattern (primary `button` with ruby fill), no DS destructive variant; no connectors between screens (FigJam-only tool); libraries assumed up to date.
 
 ## States
 | State | Behaviour | Source |
@@ -127,12 +139,14 @@ Filled after building.
 - A5 — Permission error text: "ليس لديك صلاحية لعرض تفاصيل الرخصة."; load error: "تعذّر تحميل البيانات، يرجى المحاولة لاحقاً.".
 - A6 — No card title (the story gives none).
 - A7 — Sample data is illustrative.
+- A8 — The status chip in the card is the DS `status_chip` set (the cloned card had an old local chip in Zarid; replaced).
 
 ## Open questions / TODOs
 - TODO: story ticket number (only UC068 given).
 - TODO: format of رقم الترخيص; does it differ from رقم الطلب in the list?
 - TODO: should الاعتماد بواسطة also show the approval date and time?
 - TODO: in-app PDF viewer or a new tab?
+- TODO: confirm Platforms Code `Skeleton` for the loading state.
 
 ## Proposed doc changes
 - docs/glossary.md — add رقم الترخيص and الاعتماد بواسطة.
