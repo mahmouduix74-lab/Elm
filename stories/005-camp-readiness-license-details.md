@@ -1,0 +1,138 @@
+# 005 — عرض تفاصيل رخصة جاهزية المخيم
+
+| Field | Value |
+|---|---|
+| Ticket | UC068 (use case 19.2). TODO: story ticket number |
+| Product / module | Nusuk Imtithal — التقارير › رخص جاهزية المخيمات |
+| Figma file | Draft (`oTNieiL2D1LkLhAKnQl2Zg`), page «     📊 Reports» |
+| Figma section | TODO: filled after building |
+| Status | Draft |
+
+## User story
+> كـ مستخدم مخول (إدارة نسك امتثال: مسؤول النظام / إدارة الجودة)، أريد عرض تفاصيل رخصة جاهزية المخيم
+> والاطلاع على معلومات الاعتماد والجهة المستفيدة وحالة الرخصة، مع إمكانية تصدير الرخصة أو استعراض نسخة PDF الخاصة بها.
+
+## Source text
+```text
+19.2 عرض تفاصيل رخصة جاهزية المخيم
+UC068
+
+
+وصف الخدمة
+	
+تتيح هذه الخاصية للمستخدم المخول عرض تفاصيل رخصة جاهزية المخيم والاطلاع على معلومات الاعتماد والجهة المستفيدة وحالة الرخصة، مع إمكانية تصدير الرخصة أو استعراض نسخة PDF الخاصة بها.
+
+
+الممثلين
+	
+إدارة نسك امتثال (مسؤول النظام).
+إدارة نسك امتثال (إدارة الجودة).
+
+الشروط السابقة
+	
+المستخدم مسجل الدخول إلى النظام.
+المستخدم لديه صلاحية عرض قائمة رخص جاهزية المخيمات
+المستخدم لديه صلاحية عرض تفاصيل رخص جاهزية المخيمات
+توجد رخصة جاهزية مسجلة في النظام.
+
+الخطوات
+	
+ينتقل إلى التقارير> رخص جاهزية المخيمات.
+يختار الرخصة المطلوبة من قائمة الرخص.
+ينقر على خيار "عرض التفاصيل".
+يتحقق النظام من صلاحيات المستخدم.
+يقوم النظام باسترجاع وعرض بيانات رخصة الجاهزية كالتالي:
+ 
+• اسم المشعر.
+• رقم الترخيص.
+• الحالة.
+• اسم الشركة.
+• رقم الشاخص (رقم الشارع / رقم المربع)..
+• تاريخ الرفع.
+• الاعتماد بواسطة
+ 
+يتيح النظام للمستخدم استعراض ملف الرخصة بصيغة PDF أو تصديره.
+
+
+قواعد العمل
+	
+يتم عرض بيانات الاعتماد الخاصة بالرخصة بشكل للقراءة فقط.
+لا يمكن تعديل بيانات الرخصة بعد إصدارها واعتمادها.
+يسمح فقط للمستخدمين المخولين باستعراض أو تصدير الرخصة.
+يتم عرض البيانات وفق لغة المستخدم المفضلة (العربية أو الإنجليزية)
+
+المخرجات
+	
+•          تم عرض بيانات الرخصة بنجاح.
+•          تمكن المستخدم من استعراض أو تصدير الرخصة.       
+
+
+ملاحظة
+	
+تمثل رخصة جاهزية المخيم الوثيقة الرسمية التي تؤكد جاهزية المخيم واستيفاء متطلبات التشغيل والاعتماد.
+```
+
+## Acceptance criteria
+- AC1 — Opened from «عرض التفاصيل» (eye) in the licenses list (story 004).
+- AC2 — The system checks the user's permissions before showing the details.
+- AC3 — Read-only fields: اسم المشعر · رقم الترخيص · الحالة · اسم الشركة · رقم الشاخص (رقم الشارع / رقم المربع) ·
+  تاريخ الرفع · الاعتماد بواسطة.
+- AC4 — The user can view the license file as PDF or export it.
+
+## Fields and data
+| # | Label (as in story) | Control | Sample |
+|---|---|---|---|
+| 1 | اسم المشعر | label + value | منى |
+| 2 | رقم الترخيص | label + value | TODO: format. Sample CRL-1447-00981 (**Assumed**) |
+| 3 | الحالة | `status_chip` | معتمدة |
+| 4 | اسم الشركة | label + value | شركة الضيافة المتميزة |
+| 5 | رقم الشاخص (رقم الشارع / رقم المربع) | label + value | 12 / 45 |
+| 6 | تاريخ الرفع | label + value | 24/05/2026 |
+| 7 | الاعتماد بواسطة | label + value | user name; "—" when not approved (**Assumed**) |
+| — | ملف الرخصة (PDF) | `item_attachment` (file, view) | رخصة جاهزية المخيم.pdf (**Assumed** label) |
+
+## Business rules
+- Approval data is read-only.
+- A license cannot be edited after it is issued and approved.
+- Only authorised users can view or export the license.
+- Data shows in the user's preferred language (Arabic or English).
+
+## Flow
+1. Licenses list (story 004) → eye «عرض التفاصيل».
+2. Permission check → details screen.
+3. «استعراض» on the PDF file → the PDF opens (**Assumed**: in a new browser tab, no screen).
+4. «تصدير» → the license file downloads (**Assumed**: header button).
+5. Back arrow → the list.
+
+## Screens
+Filled after building.
+
+## States
+| State | Behaviour | Source |
+|---|---|---|
+| Empty | A field with no value shows "—" (e.g. الاعتماد بواسطة for a license not yet approved) | Assumed |
+| Loading | DS skeleton over the details card | Assumed |
+| Error (validation) | n/a (read-only) | — |
+| Error (system / permission) | No permission or the license can't be loaded → stays on the list with a red snackbar | Assumed |
+| Success | Details shown | Story |
+
+## Edge cases
+- License not yet approved: الاعتماد بواسطة = "—" — **Assumed**.
+
+## Assumptions
+- A1 — Details pattern from the existing details screen (title with back arrow, one card, label above value, 2 per row).
+- A2 — The status is shown as a DS status chip in the card.
+- A3 — PDF view = the DS `item_attachment` in view mode (eye); export = a secondary «تصدير» button in the header.
+- A4 — Opening the PDF happens in a new browser tab (no in-app viewer screen).
+- A5 — Permission error text: "ليس لديك صلاحية لعرض تفاصيل الرخصة."; load error: "تعذّر تحميل البيانات، يرجى المحاولة لاحقاً.".
+- A6 — No card title (the story gives none).
+- A7 — Sample data is illustrative.
+
+## Open questions / TODOs
+- TODO: story ticket number (only UC068 given).
+- TODO: format of رقم الترخيص; does it differ from رقم الطلب in the list?
+- TODO: should الاعتماد بواسطة also show the approval date and time?
+- TODO: in-app PDF viewer or a new tab?
+
+## Proposed doc changes
+- docs/glossary.md — add رقم الترخيص and الاعتماد بواسطة.
