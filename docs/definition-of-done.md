@@ -32,7 +32,8 @@ story file. Rules come from `docs/design-system.md` (usage rules) and `docs/deci
 
 ## Lists and tables
 - [ ] DS `column` variant per data type (date, time, status, checkbox, link, phone, …); `{label}_name` only for plain text.
-- [ ] DS `table_header` at table width (1092), never 1440; wide tables scroll horizontally from the right.
+- [ ] DS `table_header` only when the user story has export or asks for a table header (none otherwise); when present, at table width (1092), never 1440.
+- [ ] Wide tables scroll horizontally from the right.
 - [ ] DS `paginator` under every table.
 - [ ] Row actions are eye + "···" (context_menu); bulk actions use the DS bulk bar at the bottom.
 
