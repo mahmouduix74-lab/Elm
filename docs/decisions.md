@@ -104,9 +104,10 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-11-26 — Row actions are the eye + "···" (context_menu).
 - 2026-12-06 — In tables use the column variant that matches the data type (date column for dates, time column for times, status, checkbox, …); `{label}_name` only for plain text.
 - 2026-12-06 — Pagination (DS `paginator`) is mandatory whenever there is a table.
-- 2026-12-06 — Use the DS `table_header` above tables, not loose icon buttons.
+- 2026-12-06 — A toolbar above a table is the DS `table_header`, not loose icon buttons.
 - 2026-12-06 — `table_header` stays the width of the table inside its card (1092), not the 1440 page width.
 - 2026-12-06 — Bulk actions use the DS bulk-action bar at the bottom of the list.
+- 2026-12-10 — Add a table header (`table_header`) or export only when the story asks for one. If the story doesn't mention it, the table has no header («لو الستوري مكتوب فيها ان يكون في هيدر للتيبل او اكسبورت نحطه، مش موجود خلاص منحطش هيدر للتيبل»).
 
 ## Forms (Add / Edit)
 - 2026-10-12 — On editable tables (e.g. permissions), save / cancel appear only after the user changes something.
@@ -176,6 +177,7 @@ The user's design decisions for one feature. Product facts for each feature are 
 | Nav Bar resized to the frame height (2026-10-15) | nav_bar keeps 946, never stretched (2026-11-26) | Newer rule |
 | Cities: paginators removed because the story didn't name them (2026-11-03) | Pagination mandatory whenever there is a table (2026-12-06) | Newer rule |
 | Cities: four loose icon buttons instead of `table_header`; tables detached to reorder header icons (2026-11-03) | DS `table_header` (2026-12-06); never detach (2026-12-09) | Newer rules |
+| `table_header` above every table (2026-12-06) | Table header or export only when the story asks (2026-12-10) | Newer rule |
 | Field error text "هذا الحقل مطلوب" (older screens) | "الرجاء تعبئة الحقل المطلوب." (2026-12-06) | Newer rule |
 | Date and time in one cell / one line in lists (2026-10-12, 2026-11-04) | Column variant per data type: `appointment_date`, `appointment_time` (2026-12-06) | TODO: confirm for date-time values |
 | Create flows have a «مراجعة البيانات» review step by default (2026-11-04) | Don't add what the story doesn't ask for (2026-12-06); movement-notification settings have no review step (2026-10-15) | TODO: confirm (review step only when the story has one?) |
