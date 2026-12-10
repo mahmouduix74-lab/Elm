@@ -182,8 +182,9 @@ Full lists are in the component files. Import set keys with `importComponentSetB
   - Pick the `column` variant per data type (table in `organisms.md`). `{label}_name` is for plain
     text only. The switch column is `apply_for_exception`; `boolean` is Yes / No text, not a switch.
   - Every table has the DS `paginator`. Pagination is mandatory whenever there is a table.
-  - The toolbar above the table is the DS `table_header`, not loose icon buttons. It stays the width
-    of the table inside its card (**1092**), never the full 1440 page.
+  - `table_header` only when the user story has export (تصدير) or asks for a table header; otherwise
+    the table has no header (decision 2026-12-10). When it is there, it is the DS `table_header`, not
+    loose icon buttons, and it stays the width of the table inside its card (**1092**), never the full 1440 page.
   - Tables fit the content width (padding 24). Wide tables: sticky actions column, the rest scrolls
     horizontally (starting from the right) with a scrollbar.
   - Switch columns: switch on the right with 16 px padding, like other cells.
@@ -222,8 +223,8 @@ Full lists are in the component files. Import set keys with `importComponentSetB
 Start every new screen from a similar screen in the file or from **Screen Template** (§1).
 
 - **List:** nav_bar right, top_bar top → breadcrumbs → title on the right + primary "إضافة …" on the
-  left → stat cards (statistics_card + rating_cards) → table card (table_header, DS columns,
-  actions column last, paginator).
+  left → stat cards (statistics_card + rating_cards) → table card (table_header only if the story
+  has export or asks for it, DS columns, actions column last, paginator).
 - **Details:** header (back arrow + title + status chip when relevant) → Tabs (first tab open) →
   "المعلومات الأساسية" card (label above value, 2 per row) → "سجل العمليات" timeline (Hijri on line 1,
   "Gregorian م · time" on line 2). "الإجراءات" header button only if the story asks.

@@ -259,7 +259,8 @@ text only.
 | Progress Bar | `Progress Bar` |
 
 - Use:
-  - Table card: `table_header` (1092, never 1440) → `table_body` (DS columns, actions column last)
+  - Table card: `table_header` (only if the user story has export or asks for a table header; 1092,
+    never 1440) → `table_body` (DS columns, actions column last)
     → `paginator`. Tables fit the content width (padding 24).
   - Wide tables: sticky `action_buttons` (`fixed` = yes); the rest scrolls horizontally from the
     right (`columns` `scroll` = true).
