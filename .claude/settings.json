@@ -1,5 +1,5 @@
 {
   "permissions": {
-    "allow": ["mcp__Figma", "mcp__Figma__*"]
+    "allow": ["mcp__Figma", "mcp__Figma__*", "mcp__Figma__use_figma"]
   }
 }
