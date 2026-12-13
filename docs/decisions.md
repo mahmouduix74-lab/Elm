@@ -108,6 +108,7 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-12-06 — `table_header` stays the width of the table inside its card (1092), not the 1440 page width.
 - 2026-12-06 — Bulk actions use the DS bulk-action bar at the bottom of the list.
 - 2026-12-10 — Add the DS `table_header` only when the user story has export (تصدير) or the user story asks for a table header. Stories usually don't mention a header, so export is the usual trigger. If the story has neither, the table has no `table_header` («لو مفيش تصدير ميحطش التيبل هيدر»، «لو انطلب في اليوزر ستوري»).
+- 2026-12-13 — `statistics_card` stays at its component width (269), unless its title is a bit long; then it may be wider («العرض بتاع الكارد اللي فيه الستاتكس بيبقي 269 تمام الا لو في تايتل كبير شويه»).
 
 ## Forms (Add / Edit)
 - 2026-10-12 — On editable tables (e.g. permissions), save / cancel appear only after the user changes something.
