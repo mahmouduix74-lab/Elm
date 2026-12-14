@@ -93,6 +93,7 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-10-15 — Hide the star and drag icons on nav items.
 - 2026-11-03 — The nav shows only the story's group and page; hide the other sections and items (hide, don't delete).
 - 2026-11-26 — nav_bar keeps its component height (946); never stretch it.
+- 2026-12-14 — Screens are **1728** wide from now on, not 1440 («اعتمد مقاس الشاشه يكون ١٧٢٨»). Example: the add-assignment screen `4242:43662` (content 1360 + stepper 368). Existing 1440 screens stay as they are unless the user asks.
 
 ## Tables and lists
 - 2026-10-19 — One main status per row (status chip). Secondary statuses (read state, send result, priority, classification) use the sub-status (text + dot). The read state is named «حالة القراءة» (2026-11-04).
@@ -190,5 +191,6 @@ The user's design decisions for one feature. Product facts for each feature are 
 | Status chips: غير مقروء = `in_Progress` (movement notifications, 2026-10-12) vs `awaiting_Approval` (beneficiary, 2026-11-04); غير فعال = `deactivated` (Cities, 2026-11-03) vs `inactive` (`design-system.md`) | — | TODO: confirm one mapping |
 | Local `otp_digit` component, since Nusuk Masar has no OTP input (2026-10-21) | "Never create a new component or style of our own" (`design-system.md` core rule) | TODO: confirm |
 | Every story covers empty / loading / error / success states (`/story` workflow and DoD, 2026-12-09) | Don't build action-menu, search & filter, no-results, empty, loading or system-error screens unless the user asks (2026-12-14) | Newer rule. `docs/definition-of-done.md` and `.claude/commands/story.md` still ask for these states (they change only when the user asks) |
+| Desktop screens 1440 wide (`design-system.md` §4, DoD) | Screens 1728 wide (2026-12-14) | Newer rule. `design-system.md` and `docs/definition-of-done.md` still say 1440 |
 | Card header hidden when the story gives no card title (2026-12-06) | Every section (card) always has a title (2026-12-14) | Newer rule. `docs/definition-of-done.md` still says to hide the header (changes only when the user asks) |
 | Screens 1840 apart with a persona banner (Notifications and Cities files, 2026-10-21) | Story section layout: screens 160 px apart, no banner (2026-11-26) | Per file. TODO: confirm whether the Draft file also gets persona banners |
