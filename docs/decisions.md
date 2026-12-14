@@ -121,6 +121,7 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-12-06 — Choosing between two methods uses the DS `content_switcher`.
 - 2026-12-06 — Required-field errors: field state=error with helper text "الرجاء تعبئة الحقل المطلوب.".
 - 2026-12-06 — Read-only auto-filled fields (e.g. المشرف) use `input` state=disabled.
+- 2026-12-14 — New add-assignment style (the user's screens in section «إضافة إسناد جديد — 200659», e.g. `4255:46317`), applied to every add screen there («ظبط هنا بقي الاستايل الجديد اللي عملناه في اضافه الاسناد»): 1728×1117; the method choice is a pair of DS `radio_button` tiles (الإسناد بالفلاتر / الإسناد بنوع التقييم) instead of `content_switcher`, which stays hidden; in by-filters mode, the bulk summary is a DS `package_card` to the left of the form (title, المنطقة / نوع الموقع rows, الشركة / نقطة الخدمة on its filter line, closing sentence) instead of the blue infobox.
 
 ## Flows and states
 - 2026-10-12 — Design every case and modal as its own frame (default, changed, modal, result, success), in order left → right.
@@ -191,6 +192,7 @@ The user's design decisions for one feature. Product facts for each feature are 
 | Status chips: غير مقروء = `in_Progress` (movement notifications, 2026-10-12) vs `awaiting_Approval` (beneficiary, 2026-11-04); غير فعال = `deactivated` (Cities, 2026-11-03) vs `inactive` (`design-system.md`) | — | TODO: confirm one mapping |
 | Local `otp_digit` component, since Nusuk Masar has no OTP input (2026-10-21) | "Never create a new component or style of our own" (`design-system.md` core rule) | TODO: confirm |
 | Every story covers empty / loading / error / success states (`/story` workflow and DoD, 2026-12-09) | Don't build action-menu, search & filter, no-results, empty, loading or system-error screens unless the user asks (2026-12-14) | Newer rule. `docs/definition-of-done.md` and `.claude/commands/story.md` still ask for these states (they change only when the user asks) |
+| Choosing between two methods uses the DS `content_switcher` (2026-12-06) | Add-assignment method choice is a pair of `radio_button` tiles (2026-12-14) | Newer rule for add-assignment. TODO: confirm for other forms |
 | Desktop screens 1440 wide (`design-system.md` §4, DoD) | Screens 1728 wide (2026-12-14) | Newer rule. `design-system.md` and `docs/definition-of-done.md` still say 1440 |
 | Card header hidden when the story gives no card title (2026-12-06) | Every section (card) always has a title (2026-12-14) | Newer rule. `docs/definition-of-done.md` still says to hide the header (changes only when the user asks) |
 | Screens 1840 apart with a persona banner (Notifications and Cities files, 2026-10-21) | Story section layout: screens 160 px apart, no banner (2026-11-26) | Per file. TODO: confirm whether the Draft file also gets persona banners |
