@@ -72,6 +72,7 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-11-04 — Action labels are specific (e.g. «إرسال إلى مركز الرصد»), as the story gives them.
 - 2026-12-06 — Follow the user story exactly; change nothing. Use only its names, labels, messages, field order and controls (e.g. "Remove Area" is a button among the filters). Also given 2026-10-21 («follow the story to the letter») and 2026-11-03 («apply everything in the stories, add nothing, remove nothing»).
 - 2026-12-06 — Don't invent card titles or step names. With none given, hide the card header and use the story's window name for the stepper step.
+- 2026-12-14 — Every section (card) always has a visible title; never hide the card header (e.g. the attachments card is titled «المرفقات») («اي سكشن اكيد هيكون ليه تايتل»). With no title in the story, use a fitting title and mark it Assumed.
 - 2026-12-06 — Don't add things the story doesn't ask for; flag every assumption.
 - 2026-12-09 — Stories run through `/story`: save to `stories/NNN-short-name.md`, build flow → screens → all states in Figma with the DS only, check against `docs/definition-of-done.md`, commit, push, merge, reply.
 - 2026-12-09 — In `/story`, never ask questions: assume, mark "Assumed", list assumptions, continue. Missing edge cases and states are filled in and marked Assumed. Filling gaps never changes what the story gives.
@@ -109,6 +110,7 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-12-06 — Bulk actions use the DS bulk-action bar at the bottom of the list.
 - 2026-12-10 — Add the DS `table_header` only when the user story has export (تصدير) or the user story asks for a table header. Stories usually don't mention a header, so export is the usual trigger. If the story has neither, the table has no `table_header` («لو مفيش تصدير ميحطش التيبل هيدر»، «لو انطلب في اليوزر ستوري»).
 - 2026-12-13 — `statistics_card` stays at its component width (269), unless its title is a bit long; then it may be wider («العرض بتاع الكارد اللي فيه الستاتكس بيبقي 269 تمام الا لو في تايتل كبير شويه»).
+- 2026-12-14 — `statistics_card` is always 269 wide; when its title is long, the card hugs its title instead («عرض الكارد بتاع الستاتكس بيكون ٢٦٩ دايما اوكي الا لو التايتل كبير بيبقي هج علي مقاسه»).
 
 ## Forms (Add / Edit)
 - 2026-10-12 — On editable tables (e.g. permissions), save / cancel appear only after the user changes something.
@@ -186,4 +188,5 @@ The user's design decisions for one feature. Product facts for each feature are 
 | Hand-picked hex colours for donuts and chips (2026-10-19) | No hand-typed hex (2026-11-26) | TODO: confirm |
 | Status chips: غير مقروء = `in_Progress` (movement notifications, 2026-10-12) vs `awaiting_Approval` (beneficiary, 2026-11-04); غير فعال = `deactivated` (Cities, 2026-11-03) vs `inactive` (`design-system.md`) | — | TODO: confirm one mapping |
 | Local `otp_digit` component, since Nusuk Masar has no OTP input (2026-10-21) | "Never create a new component or style of our own" (`design-system.md` core rule) | TODO: confirm |
+| Card header hidden when the story gives no card title (2026-12-06) | Every section (card) always has a title (2026-12-14) | Newer rule. `docs/definition-of-done.md` still says to hide the header (changes only when the user asks) |
 | Screens 1840 apart with a persona banner (Notifications and Cities files, 2026-10-21) | Story section layout: screens 160 px apart, no banner (2026-11-26) | Per file. TODO: confirm whether the Draft file also gets persona banners |

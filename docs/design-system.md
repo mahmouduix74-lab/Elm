@@ -205,7 +205,7 @@ Full lists are in the component files. Import set keys with `importComponentSetB
   - Read-only auto fields (e.g. supervisor) → `input` state=disabled + filled=yes (the library says
     "Disabled filled = readonly"). In edit, non-editable fields are disabled.
   - Mandatory fields show *, optional ones "(اختياري)" (the `mandatory` / `optional` properties).
-  - When the story gives no card title, hide the card header; the stepper step uses the story's window name.
+  - Every card has a visible title (decision 2026-12-14); when the story gives none, use a fitting title marked Assumed. With no step name, the stepper step uses the story's window name.
 - **Messages:**
   - Field errors: field state=error with helper "الرجاء تعبئة الحقل المطلوب." (older screens used "هذا الحقل مطلوب").
   - System / business-rule errors: red snackbar (`type` = error).

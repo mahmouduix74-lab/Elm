@@ -355,8 +355,8 @@ Page [2031:3708](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar
   bool; `1st filter#5880:32` bool + `↪ 1st filter name#5880:36` text = "Motaakher"; `2nd filter#5880:40`
   bool + `↪ 2nd filter name#5880:44` text = "Flight".
 - Use: stat cards above list tables. `statistics_card` for totals; `rating_card` (gauge) for counts
-  out of a total and ratios (e.g. n/170). `statistics_card` keeps its component width (**269**); it
-  may be wider only when its title is a bit long (decision 2026-12-13).
+  out of a total and ratios (e.g. n/170). `statistics_card` keeps its component width (**269**);
+  when its title is long, the card hugs its title instead (decisions 2026-12-13, 2026-12-14).
 
 ## Rating
 Page [33367:15495](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=33367-15495) (not marked ✅ in the library) · docs frame [33367:18604](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=33367-18604)
