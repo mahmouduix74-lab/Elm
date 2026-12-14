@@ -141,13 +141,13 @@ In flow order (row 1 left → right, then row 2).
 | # | Frame | Node |
 |---|---|---|
 | 1 | 1 — قائمة رخص جاهزية المخيمات | [4166:9](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4166-9) |
-| 2 | 2 — قائمة الإجراءات — رخصة بانتظار المراجعة | [4173:13818](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-13818) |
+| 2 | 2 — قائمة الإجراءات — رخصة بانتظار المراجعة | Deleted by the user (2026-12-14) |
 | 3 | 3 — اعتماد الرخصة (Assumed) | [4173:13940](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-13940) |
 | 4 | 4 — تم اعتماد الرخصة (Assumed) | [4173:14062](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14062) |
 | 5 | 5 — إعادة الرخصة | [4173:14184](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14184) |
 | 6 | 6 — إعادة الرخصة — سبب الإعادة مطلوب (Assumed) | [4173:14306](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14306) |
 | 7 | 7 — رفض الرخصة | [4173:14428](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14428) |
-| 8 | 8 — قائمة الإجراءات — رخصة معتمدة | [4173:14550](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14550) |
+| 8 | 8 — قائمة الإجراءات — رخصة معتمدة | Deleted by the user (2026-12-14) |
 | 9 | 9 — تغيير إلى مرفوض | [4173:14672](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14672) |
 | 10 | 10 — أرشفة الرخصة (Assumed) | [4173:14794](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14794) |
 | 11 | 11 — البحث والتصفية | [4173:14916](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4173-14916) |

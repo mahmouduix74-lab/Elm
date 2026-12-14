@@ -138,20 +138,20 @@ In flow order (row 1 left → right, then row 2).
 | # | Frame | Node |
 |---|---|---|
 | 1 | 1 — قائمة تقارير تأكيد جاهزية المخيمات | [4186:13318](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4186-13318) |
-| 2 | 2 — قائمة الإجراءات — تقرير جاهز بانتظار المراجعة | [4191:14237](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-14237) |
+| 2 | 2 — قائمة الإجراءات — تقرير جاهز بانتظار المراجعة | Deleted by the user (2026-12-14) |
 | 3 | 3 — اعتماد التقرير (Assumed) | [4191:14610](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-14610) |
 | 4 | 4 — تم اعتماد التقرير (Assumed) | [4191:14801](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-14801) |
 | 5 | 5 — رفض التقرير | [4191:15202](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-15202) |
 | 6 | 6 — رفض التقرير — سبب الرفض مطلوب (Assumed) | [4191:15413](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-15413) |
 | 7 | 7 — إعادة التقرير (Assumed) | [4191:15619](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-15619) |
-| 8 | 8 — قائمة الإجراءات — تقرير معتمد | [4191:15781](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-15781) |
-| 9 | 9 — قائمة الإجراءات — تقرير غير جاهز | [4191:16144](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-16144) |
+| 8 | 8 — قائمة الإجراءات — تقرير معتمد | Deleted by the user (2026-12-14) |
+| 9 | 9 — قائمة الإجراءات — تقرير غير جاهز | Deleted by the user (2026-12-14) |
 | 10 | 10 — أرشفة التقرير (Assumed) | [4191:16507](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4191-16507) |
-| 11 | 11 — البحث والتصفية | [4196:22435](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4196-22435) |
-| 12 | 12 — لا توجد نتائج (Assumed) | [4196:23533](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4196-23533) |
-| 13 | 13 — حالة فارغة (Assumed) | [4196:24640](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4196-24640) |
-| 14 | 14 — جاري التحميل (Assumed) | [4196:25576](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4196-25576) |
-| 15 | 15 — خطأ في النظام (Assumed) | [4196:26507](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4196-26507) |
+| 11 | 11 — البحث والتصفية | Deleted by the user (2026-12-14) |
+| 12 | 12 — لا توجد نتائج (Assumed) | Deleted by the user (2026-12-14) |
+| 13 | 13 — حالة فارغة (Assumed) | Deleted by the user (2026-12-14) |
+| 14 | 14 — جاري التحميل (Assumed) | Deleted by the user (2026-12-14) |
+| 15 | 15 — خطأ في النظام (Assumed) | Deleted by the user (2026-12-14) |
 
 ### Definition of Done check (2026-12-10)
 - Passed: story file with source text unedited; assumptions marked; DS components only (Nusuk Masar; Platforms Code `Skeleton` for loading); arabic / desktop variants; RTL 1440; nav_bar 946 not stretched; frames for assumed states named "(Assumed)"; screenshots checked.

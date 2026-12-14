@@ -112,7 +112,7 @@ In flow order (row 1 left → right, then row 2).
 | 1 | 1 — قائمة رخص جاهزية المخيمات (نقطة الدخول) | [4182:11334](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4182-11334) |
 | 2 | 2 — تفاصيل الرخصة — معتمدة | [4166:221](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4166-221) |
 | 3 | 3 — تفاصيل الرخصة — بانتظار المراجعة (Assumed) | [4185:12144](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4185-12144) |
-| 4 | 4 — تفاصيل الرخصة — جاري التحميل (Assumed) | [4185:12509](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4185-12509) |
+| 4 | 4 — تفاصيل الرخصة — جاري التحميل (Assumed) | Deleted by the user (2026-12-14) |
 | 5 | 5 — لا توجد صلاحية لعرض التفاصيل (Assumed) | [4185:12862](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4185-12862) |
 
 ### Definition of Done check (2026-12-10)
