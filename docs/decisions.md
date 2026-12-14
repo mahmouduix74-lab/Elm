@@ -124,6 +124,7 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 ## Flows and states
 - 2026-10-12 — Design every case and modal as its own frame (default, changed, modal, result, success), in order left → right.
 - 2026-11-04 — After approve or reject: back to the list with a success snackbar, and the row's status changes.
+- 2026-12-14 — Don't build these states unless the user asks for them: action-menu screens (قائمة الإجراءات), search & filter (البحث والتصفية), no results (لا توجد نتائج), empty state (حالة فارغة), loading (جاري التحميل) and system error (خطأ في النظام). The user deleted them from the Reports page («متعملش الحالات دي تاني الا بطلب مني»).
 
 ## Details screens and activity log
 - 2026-10-20 — Activity-log entries are "date first": date + time, avatar, actor (grey) over the action (bold); a failure or rejection keeps its reason block (label + grey box).
@@ -188,5 +189,6 @@ The user's design decisions for one feature. Product facts for each feature are 
 | Hand-picked hex colours for donuts and chips (2026-10-19) | No hand-typed hex (2026-11-26) | TODO: confirm |
 | Status chips: غير مقروء = `in_Progress` (movement notifications, 2026-10-12) vs `awaiting_Approval` (beneficiary, 2026-11-04); غير فعال = `deactivated` (Cities, 2026-11-03) vs `inactive` (`design-system.md`) | — | TODO: confirm one mapping |
 | Local `otp_digit` component, since Nusuk Masar has no OTP input (2026-10-21) | "Never create a new component or style of our own" (`design-system.md` core rule) | TODO: confirm |
+| Every story covers empty / loading / error / success states (`/story` workflow and DoD, 2026-12-09) | Don't build action-menu, search & filter, no-results, empty, loading or system-error screens unless the user asks (2026-12-14) | Newer rule. `docs/definition-of-done.md` and `.claude/commands/story.md` still ask for these states (they change only when the user asks) |
 | Card header hidden when the story gives no card title (2026-12-06) | Every section (card) always has a title (2026-12-14) | Newer rule. `docs/definition-of-done.md` still says to hide the header (changes only when the user asks) |
 | Screens 1840 apart with a persona banner (Notifications and Cities files, 2026-10-21) | Story section layout: screens 160 px apart, no banner (2026-11-26) | Per file. TODO: confirm whether the Draft file also gets persona banners |
