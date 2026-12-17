@@ -40,7 +40,7 @@ From `docs/design-system/screen-templates.md` (user instruction 2026-12-17: foll
 - [ ] Only DS components (Nusuk Masar first, Platforms Code only when missing) with their exact variants; no look-alikes, no detach without reason.
 - [ ] Text uses IBM Plex Sans Arabic text styles (never Zarid / Gotham); colours, shadows and spacing use DS styles/variables and the 4-based scale; no hand-typed Hex.
 - [ ] Libraries updated to the latest version.
-- [ ] RTL. Screen width 1440, as in the template Examples (the template wins). Shell as in the copied Example: Nav Bar 268 on the right (app pages) or the stepper panel (Create wizard).
+- [ ] RTL. Screen width 1728: the template Example (1440) copied and widened. Shell as in the copied Example: Nav Bar 268 on the right (app pages) or the stepper panel (Create wizard).
 
 ## Lists and tables
 - [ ] DS `column` variant per data type (date, time, status, checkbox, link, phone, …); `{label}_name` only for plain text.

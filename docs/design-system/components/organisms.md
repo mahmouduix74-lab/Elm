@@ -54,7 +54,7 @@ Page [351:758](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
 - `Section`: `Slot#34792:65`.
 - Library: level 1 is shown by default and levels 2–3 when expanded; at most 5 items per group.
 - Use: right side of every app screen, `State=Expanded`, as in the copied Screen Template Example
-  (268 × 900, the screen height; this replaces the older 946 rule). Change only the group, the page and
+  (268 wide, the screen height; 900 in the Examples; this replaces the older 946 rule). Change only the group, the page and
   the icon. The Create wizard has no Nav Bar.
 
 ## header
