@@ -67,7 +67,7 @@ Page [3:200](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---D
   components, such as an icon, or select element on either side of the text input." **"Disabled
   filled = readonly."**
 - Use: in forms, fields sit in the two-column grid of the Create Example (fields area 708, fields 346,
-  gap 16; the older rule was 352 in a 728 area). Only required fields show *; optional ones show
+  gap 16). Only required fields show *; optional ones show
   "(اختياري)". A date field is an `input` with the calendar-03 icon (Screen Template Popup 04). Read-only auto-filled fields use `state` = disabled + `filled` = yes. For a field
   error use `state` = error with helper text "الرجاء تعبئة الحقل المطلوب.".
 
@@ -308,8 +308,8 @@ Page [351:752](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
 - `paginator` is the full bar: page numbers, "اذهب الى الصفحة", and "10 / صفحة" + "عرض".
 - Library: "Pagination divides a collection of data or other content types such as images, cards, or
   search results into multiple pages showing a fixed number of items per page."
-- Use: `paginator` inside the table card at Fill width (1092, the table width). The Screen Templates
-  show it when results span more than one page; the older rule was under every table (TODO: confirm).
+- Use: `paginator` inside the table card at Fill width (1092, the table width), shown when results
+  span more than one page (Screen Templates; the template wins over the older "under every table").
   The `table` component has a `paginator#264:505` toggle.
 
 ## timeline
@@ -363,8 +363,11 @@ Page [2031:3708](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar
   bool; `1st filter#5880:32` bool + `↪ 1st filter name#5880:36` text = "Motaakher"; `2nd filter#5880:40`
   bool + `↪ 2nd filter name#5880:44` text = "Flight".
 - Use: stat cards above list tables. `statistics_card` for totals; `rating_card` (gauge) for counts
-  out of a total and ratios (e.g. n/170). `statistics_card` keeps its component width (**269**);
-  when its title is long, the card hugs its title instead (decisions 2026-12-13, 2026-12-14).
+  out of a total and ratios (e.g. n/170). KPI row width, per the Screen Templates (the template wins
+  over the older 269 / hug rule of 2026-12-13 and 2026-12-14):
+  - 3 or 4 cards share the row width equally.
+  - 5 or more keep the Example's width and scroll horizontally in one row.
+  - The highlighted total card comes first.
 
 ## Rating
 Page [33367:15495](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=33367-15495) (not marked ✅ in the library) · docs frame [33367:18604](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=33367-18604)

@@ -40,11 +40,11 @@ From `docs/design-system/screen-templates.md` (user instruction 2026-12-17: foll
 - [ ] Only DS components (Nusuk Masar first, Platforms Code only when missing) with their exact variants; no look-alikes, no detach without reason.
 - [ ] Text uses IBM Plex Sans Arabic text styles (never Zarid / Gotham); colours, shadows and spacing use DS styles/variables and the 4-based scale; no hand-typed Hex.
 - [ ] Libraries updated to the latest version.
-- [ ] RTL. Screen width 1728 (decision 2026-12-14; the template Examples are 1440, copied and widened — TODO: confirm). Shell as in the copied Example: Nav Bar 268 on the right (app pages) or the stepper panel (Create wizard).
+- [ ] RTL. Screen width 1440, as in the template Examples (the template wins). Shell as in the copied Example: Nav Bar 268 on the right (app pages) or the stepper panel (Create wizard).
 
 ## Lists and tables
 - [ ] DS `column` variant per data type (date, time, status, checkbox, link, phone, …); `{label}_name` only for plain text.
-- [ ] Table card as in the List Example: the toolbar (result count; filter; Export only when the story has export) at table width (1092), never the page width. The older rule was no header without export (TODO: confirm, see `decisions.md`).
+- [ ] Table card as in the List Example: the toolbar (result count; filter; Export only when the story has export) at table width (1092), never the page width.
 - [ ] Wide tables scroll horizontally from the right.
 - [ ] DS `paginator` inside the table card, at Fill width (the template shows it when results span more than one page).
 - [ ] Row actions follow configuration A (eye + "···"), B ("···" only), C (eye only) or D (none); "···" opens `context_menu`. Bulk actions follow List 05 (checkbox column first; the bulk bar at the bottom after a selection).
