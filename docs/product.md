@@ -75,8 +75,8 @@ and PR #2 (see the top of `docs/decisions.md`). Design rules are in `docs/decisi
 - Web, **Desktop**, **RTL Arabic**. Tablet/Mobile styles exist in the DS (`RWD/...`), but all
   screens so far are desktop. TODO: confirm whether tablet/mobile are in scope.
 - Shell: nav_bar (right side menu), top_bar (product label, "إنشاء بلاغ", language, notifications, user).
-- Screen width: 1728 since 2026-12-14 (`docs/decisions.md`). The Screen Template Examples are 1440.
-  TODO: confirm.
+- Screen width: 1440, as in the Screen Template Examples (2026-12-17; it replaced the 1728 rule of
+  2026-12-14).
 
 ## Business rules — Assignments (إدارة الإسنادات)
 - Locations are either **assigned** (تم الإسناد) or **unassigned** (لم يتم الإسناد); the list has a tab for each.

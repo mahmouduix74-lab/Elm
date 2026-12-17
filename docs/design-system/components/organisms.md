@@ -53,9 +53,9 @@ Page [351:758](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
 - `3rd Level`: `Name#34777:5` text = "اسم الصفحة"; `State`.
 - `Section`: `Slot#34792:65`.
 - Library: level 1 is shown by default and levels 2–3 when expanded; at most 5 items per group.
-- Use: right side of every app screen, `State=Expanded`; change only the group, the page and the icon.
-  The older rule: at its component height (**946**), never stretched. The Screen Template Examples
-  show it 268 × 900, the screen height (TODO: confirm). The Create wizard has no Nav Bar.
+- Use: right side of every app screen, `State=Expanded`, as in the copied Screen Template Example
+  (268 × 900, the screen height; this replaces the older 946 rule). Change only the group, the page and
+  the icon. The Create wizard has no Nav Bar.
 
 ## header
 Page [6236:5419](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6236-5419) · docs frame [6260:4595](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6260-4595) · examples [6261:4788](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6261-4788)
@@ -165,7 +165,6 @@ Page [351:762](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
 - Use: delete and sensitive-action confirmations over an overlay (#000 30 %). Title "حذف …", text
   "هل أنت متأكد…؟" naming the record.
   - Screen Template Popup 01: primary medium confirm + secondary medium "إلغاء", grouped at the end.
-    The older rule was a red confirm + tertiary "إلغاء".
   - Keep the Example's width (556; 602 for Multi-Field Form; 988 for Invoice and Payment).
   - Add / Edit forms are full pages, never modals.
   TODO: the red confirm button's source (no destructive `button` variant was found in Nusuk Masar).
@@ -268,8 +267,8 @@ text only.
 - Use:
   - Table card, as in the List Screen Templates: the toolbar (result count; filter; Export only when
     the story has export) → table (DS columns, actions column last) → `paginator`, in one card
-    (padding 16). The toolbar is the Example's local frame, 1092 wide; never the page width. The
-    older rule: `table_header` only with export (TODO: confirm). No filters in column headers.
+    (padding 16). The toolbar is always there: the Example's local frame, 1092 wide, never the page
+    width. No filters in column headers.
   - Wide tables: sticky `action_buttons` (`fixed` = yes); the rest scrolls horizontally from the
     right (`columns` `scroll` = true).
   - Row actions: `data_button`, configuration A (eye + "···"), B ("···" only), C (eye only) or D (none).

@@ -134,7 +134,7 @@ copy). Keep its relativeTransform the identity (see §7).
 
 ### Story section layout (all files)
 Outer section `#323232` (radius 62) → green title card on the left → inner section `#1e1e1e` with
-Desktop screens (1728 wide since 2026-12-14) at y 563, 160 px apart, connected with connectors. Section name:
+Desktop screens (1440, as in the template Examples) at y 563, 160 px apart, connected with connectors. Section name:
 `<story title> — <ticket>`.
 
 ---
@@ -190,20 +190,18 @@ Full lists are in the component files. Import set keys with `importComponentSetB
 - **Screen Templates first:**
   - Every screen is a copy of its template's Example (`screen-templates.md`), with content only in
     the numbered spaces, and the family's shared rules followed.
-  - Where an older rule below disagrees with a template, the template applies, because it is the newer
-    instruction (2026-12-17). The disagreements are marked "Template:" below and listed in
-    `docs/decisions.md` → "Superseded or conflicting older instructions".
+  - **The template wins** over any older rule that disagrees (the user, 2026-12-17). The rules below
+    already follow the templates; the older rules they replace are listed in `docs/decisions.md` →
+    "Superseded or conflicting older instructions".
 - **DS strictly:** DS components with their exact variants; never a look-alike; no detach without reason.
 - **Always** `language` = arabic and `platform` = desktop. **RTL everywhere.**
-- **Screen width:** **1728** (decision 2026-12-14). Template: the Examples are 1440 wide and the Guide
-  doesn't fix the width, so copy the Example and widen the frame to 1728; its Auto Layout keeps the
-  layout. TODO: confirm.
+- **Screen width:** **1440**, as in the template Examples (the template wins over the 1728 rule of
+  2026-12-14; existing 1728 screens stay unless the user asks).
 - **Tokens:** no hand-typed hex, font or number; bind library variables and apply library styles
   (`tokens.md`). IBM Plex Sans Arabic only, never Zarid or Gotham.
 - **Shell:**
-  - `Nav Bar {State=Expanded}` on the right; change only the group, the page and the icon. Template:
-    in the Examples it is 268 × 900, the screen height. The older rule says its component height,
-    946, never stretched. TODO: confirm which height.
+  - `Nav Bar {State=Expanded}` on the right, as in the copied Example (268 × 900, the screen height);
+    change only the group, the page and the icon.
   - `top_bar` at the top, as is: `version=default` on app pages, `version=stepper` in the Create wizard.
   - The Create wizard has **no Nav Bar and no breadcrumbs**; the `stepper` panel takes the start
     (right) side.
@@ -211,14 +209,10 @@ Full lists are in the component files. Import set keys with `importComponentSetB
   - Pick the `column` variant per data type (table in `organisms.md`). `{label}_name` is for plain
     text only. The switch column is `apply_for_exception`; `boolean` is Yes / No text, not a switch.
   - **Table card** (Template, List family): toolbar → table → `paginator`, all inside one card.
-  - **Toolbar** (Template, Required): the result count at the start, and the filter button and Export
-    at the end. It is the Example's local toolbar frame, 1092 wide; copy it, don't rebuild it.
-    - Export appears only when the story has export.
-    - The older rule (2026-12-10) was: no table header at all without export. When a header is used,
-      it stays the table width (1092), never the page width. TODO: confirm that the toolbar (result
-      count + filter) stays when there's no export.
-  - **Paginator** (Template): inside the table card at Fill width, shown when the results span more than
-    one page. The older rule was: always. TODO: confirm.
+  - **Toolbar** (always there): the result count at the start, and the filter button and Export at the
+    end. It is the Example's local toolbar frame, the table width (1092), never the page width; copy
+    it, don't rebuild it. Export appears only when the story has export.
+  - **Paginator**: inside the table card at Fill width, shown when the results span more than one page.
   - **Rows never navigate.** Details open only from Eye; actions only from More (…).
   - **No filters in column headers**; filters live only in the toolbar. On the Nusuk Masar `column`, set
     `Filter` off.
@@ -236,28 +230,25 @@ Full lists are in the component files. Import set keys with `importComponentSetB
     - **The library has no bulk-action bar component**; copy the bar from the List 05 Example. The
       Draft bar `4116:47203` is a local frame "Buttons" (1172×88) the user added.
   - KPI row (List 02–04): `statistics_card` cards with the highlighted total first.
-    - Template: exactly 3 or 4 cards **share the row width equally**. 5 or more keep their width in one
+    - Exactly 3 or 4 cards **share the row width equally**. 5 or more keep the Example's width in one
       horizontally scrolling row.
-    - The older rule (2026-12-14) was: always 269, or hug a long title. TODO: confirm.
 - **Add / Edit form pages (Create family, stepper layout):**
   - Full pages in the **wizard shell** (the `stepper` panel on the right, `top_bar {version=stepper}`,
     no Nav Bar, no breadcrumbs), **not** modals. One step per screen.
   - Section cards stay full width (**1024**), one per group of fields, **each with a title and
     divider**.
   - Fields sit in a two-column grid, the first column at the start (right).
-    - Template (as measured in the Create Example): fields area **708**, fields **346**, gap **16**.
-    - The older rule was: 728 area, 352 fields, 24 gap.
+    - As measured in the Create Example: fields area **708**, fields **346**, gap **16**.
   - **Action buttons pinned to the bottom of the screen:** `content` and the last card are FILL height,
     so the card stretches and the footer sits at the bottom.
-  - Footer (Template):
+  - Footer, on every add / edit page:
     - At the end: tertiary السابق (Previous) and primary large التالي (Next), outermost. The last step
       submits instead of Next.
     - At the start: tertiary حفظ كمسودة (Save as draft), only when drafts are supported.
     - Next validates the step; errors show on the fields.
-    - The older footer was primary حفظ / حفظ التعديلات + tertiary إلغاء. TODO: confirm for single-step
-      add / edit screens. The story's own button labels always win.
+    - The story's own button labels always win.
   - **The last step is always Review and Submit** ("مراجعة الطلب", Create 04): one read-only card per
-    step, each with "تعديل". TODO: confirm for stories that don't mention a review step.
+    step, each with "تعديل".
   - Choosing between a few options that decide what follows → **option tiles (`radio_button`, item=yes)**
     in one row (Create 02; decision 2026-12-14). Never a dropdown for a few options.
     `content_switcher` is no longer used for this.
@@ -286,7 +277,6 @@ Full lists are in the component files. Import set keys with `importComponentSetB
     cards update.
     - The Popup 01 Example's confirm button is red, but there is no published destructive variant
       (TODO below).
-    - The older rule said a tertiary "إلغاء"; the template uses secondary.
   - Activate / deactivate from the same menu ("تفعيل" / "إلغاء التفعيل"); status and cards update.
 - **Loading states:** Nusuk Masar has no skeleton or loader set. TODO: confirm the Platforms Code
   `Skeleton` / `Loading` sets as the source (see `platforms-code.md`).
@@ -410,7 +400,6 @@ See `docs/definition-of-done.md` (it includes the old DESIGN_SYSTEM.md checklist
   (`84ba9fcbd01b0a5bde5494808cfdf756b4c406ed`, source library not found), not `headerMain`.
 - `DESIGN.md`: the template Guides cite its rules (R12, R13, R22, R30, D28, A9, DS-06); the file is not
   in the repo.
-- Screen Templates: confirm the template-vs-older-rule items marked TODO in §4. Also confirm which
-  "Popup / 06 · Invoice and Payment" is current.
+- Screen Templates: which "Popup / 06 · Invoice and Payment" is current.
 - sidebar, timer, IBAN: no project usage rule yet.
 - Platforms Code variable values (not copied).
