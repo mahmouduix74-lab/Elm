@@ -72,9 +72,11 @@ and PR #2 (see the top of `docs/decisions.md`). Design rules are in `docs/decisi
   (المراقبين). TODO: confirm whether supervisors/inspectors use the product.
 
 ## Platform
-- Web, **Desktop 1440**, **RTL Arabic**. Tablet/Mobile styles exist in the DS (`RWD/...`), but all
+- Web, **Desktop**, **RTL Arabic**. Tablet/Mobile styles exist in the DS (`RWD/...`), but all
   screens so far are desktop. TODO: confirm whether tablet/mobile are in scope.
 - Shell: nav_bar (right side menu), top_bar (product label, "إنشاء بلاغ", language, notifications, user).
+- Screen width: 1728 since 2026-12-14 (`docs/decisions.md`). The Screen Template Examples are 1440.
+  TODO: confirm.
 
 ## Business rules — Assignments (إدارة الإسنادات)
 - Locations are either **assigned** (تم الإسناد) or **unassigned** (لم يتم الإسناد); the list has a tab for each.
@@ -150,4 +152,6 @@ and PR #2 (see the top of `docs/decisions.md`). Design rules are in `docs/decisi
 ## General requirements
 - Design rules (DS, tables, forms, states) are in `docs/decisions.md`; the checklist is
   `docs/definition-of-done.md`.
+- Every screen is built from an approved Screen Template (List, Details, Create, Popup); see
+  `docs/design-system/screen-templates.md` (2026-12-17).
 - TODO: non-functional requirements (accessibility level, performance, localisation beyond Arabic/EN toggle).

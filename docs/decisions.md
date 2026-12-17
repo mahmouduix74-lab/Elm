@@ -48,6 +48,18 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-11-04 — The user often edits Figma right after a build. Before every write, re-read the current node; never revert the user's edits.
 - 2026-11-04 — «راجع التعديلات»: diff what changed, list it, flag inconsistencies, and change nothing until asked.
 - 2026-12-06 — Don't touch the user's own edits (e.g. the bulk bar and the "bulk action" section the user added).
+- 2026-12-17 — **Screen Templates.** The file «Screen Template | Nusuk Masar (Copy)» (`XwLQSAa0UutD5ialSLRyTI`)
+  holds the templates for the pages we design. **Follow its guide step by step for every new screen**
+  («دي سكرينات تمبلتس للصفحات اللي بنعملها ديزاين امشي علي الجايد خطوه ب خطوه»):
+  1. Pick the family and template.
+  2. Read the Spaces diagram and the Guide.
+  3. Copy the Example, don't rebuild it.
+  4. Put content only into the numbered spaces.
+  5. Keep the shell, the space order, the components, Auto Layout and action placement.
+  6. Check against the template.
+
+  Details are in `docs/design-system/screen-templates.md`. Where an older rule disagrees, the
+  template applies; see the last section. Said because «انت كتير بتعمل حاجات غلط».
 
 ## Files and where to work
 - 2026-10-11 — Umrah Individuals is the team's shared file: new designs go in a new section or page; touch existing screens only when asked.
@@ -186,13 +198,25 @@ The user's design decisions for one feature. Product facts for each feature are 
 | `table_header` above every table (2026-12-06) | `table_header` only when the user story has export or asks for a table header (2026-12-10) | Newer rule |
 | Field error text "هذا الحقل مطلوب" (older screens) | "الرجاء تعبئة الحقل المطلوب." (2026-12-06) | Newer rule |
 | Date and time in one cell / one line in lists (2026-10-12, 2026-11-04) | Column variant per data type: `appointment_date`, `appointment_time` (2026-12-06) | TODO: confirm for date-time values |
-| Create flows have a «مراجعة البيانات» review step by default (2026-11-04) | Don't add what the story doesn't ask for (2026-12-06); movement-notification settings have no review step (2026-10-15) | TODO: confirm (review step only when the story has one?) |
+| Create flows have a «مراجعة البيانات» review step by default (2026-11-04) | Don't add what the story doesn't ask for (2026-12-06); movement-notification settings have no review step (2026-10-15); Screen Templates: the last wizard step is always Review and Submit «مراجعة الطلب» (2026-12-17) | Template (newest). TODO: confirm for stories that don't mention a review step |
 | Activity log as a local "date first" timeline (2026-10-20), local component because `historyTimeline` texts use Gotham (2026-11-04) | DS `historyTimeline` with Hijri on line 1 and "Gregorian م · time" on line 2 (`design-system.md` §5); DS components only (2026-12-09) | TODO: confirm which |
 | Hand-picked hex colours for donuts and chips (2026-10-19) | No hand-typed hex (2026-11-26) | TODO: confirm |
 | Status chips: غير مقروء = `in_Progress` (movement notifications, 2026-10-12) vs `awaiting_Approval` (beneficiary, 2026-11-04); غير فعال = `deactivated` (Cities, 2026-11-03) vs `inactive` (`design-system.md`) | — | TODO: confirm one mapping |
 | Local `otp_digit` component, since Nusuk Masar has no OTP input (2026-10-21) | "Never create a new component or style of our own" (`design-system.md` core rule) | TODO: confirm |
 | Every story covers empty / loading / error / success states (`/story` workflow and DoD, 2026-12-09) | Don't build action-menu, search & filter, no-results, empty, loading or system-error screens unless the user asks (2026-12-14) | Newer rule. `docs/definition-of-done.md` and `.claude/commands/story.md` still ask for these states (they change only when the user asks) |
-| Choosing between two methods uses the DS `content_switcher` (2026-12-06) | Add-assignment method choice is a pair of `radio_button` tiles (2026-12-14) | Newer rule for add-assignment. TODO: confirm for other forms |
+| Choosing between two methods uses the DS `content_switcher` (2026-12-06) | Add-assignment method choice is a pair of `radio_button` tiles (2026-12-14); Screen Template Create 02: a deciding choice is option tiles (`radio_button`) in one row (2026-12-17) | Option tiles, in every form |
 | Desktop screens 1440 wide (`design-system.md` §4, DoD) | Screens 1728 wide (2026-12-14) | Newer rule. `design-system.md` and `docs/definition-of-done.md` still say 1440 |
 | Card header hidden when the story gives no card title (2026-12-06) | Every section (card) always has a title (2026-12-14) | Newer rule. `docs/definition-of-done.md` still says to hide the header (changes only when the user asks) |
 | Screens 1840 apart with a persona banner (Notifications and Cities files, 2026-10-21) | Story section layout: screens 160 px apart, no banner (2026-11-26) | Per file. TODO: confirm whether the Draft file also gets persona banners |
+| Screens 1728 wide (2026-12-14) | Screen Template Examples are 1440 wide (2026-12-17); the Guide doesn't fix the width | 1728: copy the Example and widen it (Auto Layout). TODO: confirm |
+| nav_bar keeps its component height 946, never stretched (2026-11-26) | Screen Template Examples: `Nav Bar` 268 × 900, the screen height (2026-12-17) | Template. TODO: confirm |
+| `table_header` only when the user story has export or asks for it (2026-12-10) | Screen Templates: the table toolbar is required (result count at the start; filter and Export at the end) (2026-12-17) | Template toolbar; Export only when the story has export. TODO: confirm |
+| Pagination mandatory whenever there is a table (2026-12-06) | Screen Templates: `paginator` shown only when results span more than one page (2026-12-17) | Template. TODO: confirm |
+| Row actions are always eye + "···" (2026-11-26) | Screen Templates: row-action configuration A (Eye + More) · B (More only) · C (Eye only) · D (none), by story, permissions and status (2026-12-17) | Template |
+| `statistics_card` always 269, or hugs a long title (2026-12-13, 2026-12-14) | Screen Templates: exactly 3 or 4 KPI cards share the row width equally; 5+ keep their width in a horizontally scrolling row (2026-12-17) | Template. TODO: confirm |
+| Details: action buttons in the header, top-left, not in a bottom bar (2026-11-04) | Screen Templates: decisions only in a sticky action bar at the bottom, primary outermost at the end; status templates have none (2026-12-17) | Template |
+| Add / Edit footer: primary حفظ / حفظ التعديلات + tertiary إلغاء (`design-system.md`) | Screen Templates: حفظ كمسودة (start) · السابق + التالي (end); submit on the review step (2026-12-17) | Template for wizards. TODO: confirm for single-step add / edit; the story's labels still win |
+| Form fields area 728, 2 × 352, gap 24 (2026-12-06) | Screen Template Create Example: fields area 708, 2 × 346, gap 16 (2026-12-17) | Template |
+| Delete confirm modal: red confirm + tertiary «إلغاء» (`design-system.md`) | Screen Template Popup 01: primary medium + secondary medium; the example's red confirm has no published destructive variant (2026-12-17) | Template. TODO: destructive variant |
+| Cities: header cells read label · sort · filter (2026-11-03) | Screen Templates: no filters in column headers; filters only in the toolbar (2026-12-17) | Template |
+| Details header: `headerMain` or the local title frame (`design-system.md` TODO) | Screen Templates: the Example's local title frame with back button, title and status chip (2026-12-17) | Template |

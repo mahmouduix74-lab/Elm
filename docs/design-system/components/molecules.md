@@ -27,6 +27,11 @@ Page [3:199](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---D
   `tertiary` = cancel (إلغاء). Desktop uses `large` or `medium`, never `small (rwd)`. Hide the icons
   (`first_icon` / `second_icon` = false) unless the design needs them. In Arabic set `label_ar`, not
   `label`.
+- Screen Templates (`screen-templates.md`) set the size and type per place:
+  - Page create button and Details action bar: large.
+  - Wizard footer: Next / Submit primary large; Previous and Save as draft tertiary.
+  - Popups: medium (Invoice and Payment: one primary large Pay).
+  - Details 08 upload: primary medium; template download: tertiary small.
 
 ## input
 Page [3:200](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=3-200) · docs frame [1395:16526](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1395-16526) · ready-to-copy [1395:14873](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1395-14873)
@@ -61,8 +66,9 @@ Page [3:200](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---D
 - Library: "Input groups allow users to quickly enter information within a form combining several
   components, such as an icon, or select element on either side of the text input." **"Disabled
   filled = readonly."**
-- Use: in forms, fields are 352 wide in the 728 fields area. Mandatory fields show *, optional ones
-  "(اختياري)". Read-only auto-filled fields use `state` = disabled + `filled` = yes. For a field
+- Use: in forms, fields sit in the two-column grid of the Create Example (fields area 708, fields 346,
+  gap 16; the older rule was 352 in a 728 area). Only required fields show *; optional ones show
+  "(اختياري)". A date field is an `input` with the calendar-03 icon (Screen Template Popup 04). Read-only auto-filled fields use `state` = disabled + `filled` = yes. For a field
   error use `state` = error with helper text "الرجاء تعبئة الحقل المطلوب.".
 
 ## Text Area
@@ -214,8 +220,9 @@ Page [179:1004](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar-
   etc.) After clicking {Month}, we display a modal with the selected year and all months. After
   clicking {Year}, we display a modal with the selection of years (range 10 years), we can navigate
   using the left and right arrows a decade ago or further." Language variants: "In progress".
-- TODO: the date input field used to open the picker (the library has no dedicated date-field set;
-  `date_picker` has a `Show input` toggle).
+- Date field: the Screen Templates use the published `input` with the **calendar-03** icon (Icons
+  library, Stroke / Rounded); never a dropdown for a date (`screen-templates.md` §10). TODO: how it opens
+  `date_picker` (`date_picker` has a `Show input` toggle).
 
 ## time selection
 Page [1078:3983](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1078-3983) · docs frame [1395:65725](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1395-65725)
@@ -301,8 +308,9 @@ Page [351:752](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
 - `paginator` is the full bar: page numbers, "اذهب الى الصفحة", and "10 / صفحة" + "عرض".
 - Library: "Pagination divides a collection of data or other content types such as images, cards, or
   search results into multiple pages showing a fixed number of items per page."
-- Use: **`paginator` under every table** (it is 1092 wide, the table width). The `table` component
-  has a `paginator#264:505` toggle.
+- Use: `paginator` inside the table card at Fill width (1092, the table width). The Screen Templates
+  show it when results span more than one page; the older rule was under every table (TODO: confirm).
+  The `table` component has a `paginator#264:505` toggle.
 
 ## timeline
 Page [842:2795](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=842-2795) · docs frame [1907:10456](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1907-10456)

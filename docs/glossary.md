@@ -114,6 +114,29 @@ Business rules for these terms are in `docs/product.md`; naming rules are in `do
 | TODO: | Marks information that is missing and must not be invented |
 | BA | Business analyst who writes the stories |
 
+## Screen Templates
+Terms from the Figma file «Screen Template | Nusuk Masar (Copy)». Details are in `docs/design-system/screen-templates.md`.
+
+| Term | Meaning |
+|---|---|
+| Screen Template | An approved page template: DL Header, Purpose, and a Blueprint (Spaces diagram, Guide and Example) |
+| Template family | List (a collection of records), Details (one record), Create (a creation wizard), Popup (a short task over a page) |
+| Example | The full screen inside a template; **copy it, never rebuild it** ("Illustrative content, not a rule") |
+| Spaces | The numbered areas of a template where content goes: Fixed (shell, never changes) · Required · Optional (0–1) · Repeatable (1+) · Conditional |
+| Guide | The template's rules: Surface allocation · Spaces: allowed and not allowed · Use and rules |
+| Shared rules | Rules for one family, on the 📐 Shared Rules page |
+| App level | L2 collection page (from the side navigation) · L3 one record (from Eye) · L4 popup over a page; plus the full-screen creation wizard |
+| Row-action configuration | A Eye + More (…) · B More only · C Eye only · D no Actions column |
+| KPI row | The row of statistic cards above a list table (3, 4, or 5+ scrolling) |
+| Step block | The row under a Details timeline: notice + counter, outcome notice, payment deadline or submission panel |
+| Action bar | The sticky bar at the bottom of a Details page that holds the decisions |
+| Wizard shell | The Create layout: stepper panel at the start, `top_bar {version=stepper}`, no side navigation or breadcrumbs |
+| مراجعة الطلب (Review request) | The last step of every creation wizard (Create 04 · Review and Submit) |
+| حفظ كمسودة / السابق / التالي | Save as draft / Previous / Next, the wizard footer buttons |
+| Need to Approve | Template candidates that aren't approved yet (Dashboard 1, Dashboard 2, Configuration) |
+| Doc Kit | Documentation-only components and variables in the template file; never used in product screens |
+| DESIGN.md | The general rules file the template Guides cite (rule IDs such as R12, D28). TODO: not in the repo |
+
 ## The user's phrases
 | Phrase | Meaning |
 |---|---|
@@ -124,3 +147,4 @@ Business rules for these terms are in `docs/product.md`; naming rules are in `do
 | «مش فاهم» / «براحه» | "I don't understand" / "slowly" — explain in a few plain lines |
 | «ركز في المسميات» | "Focus on the names" — use the story's exact labels |
 | «خد بالك من الارقام» | "Watch the numbers" |
+| «امشي علي الجايد خطوه ب خطوه» | "Follow the guide step by step" — the Screen Template guide, for every new screen (2026-12-17) |

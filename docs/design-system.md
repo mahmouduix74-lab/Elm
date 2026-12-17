@@ -11,9 +11,20 @@ in. Owned by the **Design System session** (see `CLAUDE.md`).
 **Core rule:** use **Nusuk Masar** components first; take from **Platforms Code** only what Nusuk
 Masar lacks. Never create a new component or style of our own, and never draw a look-alike.
 
+**Every new screen starts from a Screen Template** (user instruction, 2026-12-17). Follow the guide in
+`docs/design-system/screen-templates.md` step by step:
+1. Pick the family and the template.
+2. Read its Spaces diagram and Guide.
+3. **Copy its Example; don't rebuild it.**
+4. Put the story's content only into the numbered spaces.
+5. Check the screen against the template.
+
 ## Parts of this doc
 This file is the index. The details are in these files (imported below):
 
+- `docs/design-system/screen-templates.md` — **read first**: the approved page templates (List,
+  Details, Create, Popup), the step-by-step guide, the shared rules for each family, and the Example
+  to copy for every template.
 - `docs/design-system/tokens.md` — colours, semantic tokens, gradients, typography (66 text styles),
   spacing, radius, shadows, Platforms Code foundations.
 - `docs/design-system/components/atoms.md` — radio, checkbox, tabs, chip (status), switch, tooltip,
@@ -27,6 +38,7 @@ This file is the index. The details are in these files (imported below):
 - `docs/design-system/components/logo-and-workflow-labels.md` — logos and Figma annotation labels.
 - `docs/design-system/components/platforms-code.md` — the 104 Platforms Code fallback sets.
 
+@design-system/screen-templates.md
 @design-system/tokens.md
 @design-system/components/atoms.md
 @design-system/components/molecules.md
@@ -45,9 +57,11 @@ This file is the index. The details are in these files (imported below):
 | [Foundations - Platforms Code](https://www.figma.com/design/earejT4suUk9B2rNtaLUcw/Foundations---Platforms-Code--Community-) | `earejT4suUk9B2rNtaLUcw` | National DGA foundations: Light/Dark themes, Desktop/Tablet/Mobile spacing |
 | [Components Library - Platforms Code](https://www.figma.com/design/cZXDsF3BRrphNjZITO2Xv8/Components-Library---Platforms-Code--Community-) | `cZXDsF3BRrphNjZITO2Xv8` | 104 extra component sets (Accordion, Carousel, Chart, Skeleton, UI Shell, …), **fallback only** |
 | [Icons](https://www.figma.com/design/STj7RkIfx1VZYgh5Uw0yyr/Icons) | `STj7RkIfx1VZYgh5Uw0yyr` | Icon library: 4,032 icon sets, searchable by keyword (search, calendar, edit, delete, …) |
-| [Screen Template](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template) | `QMNkPGMP7rBgkvSDNT7oOZ` | Ready screen templates: List, Details, Form/Create, Pop-ups |
+| [Screen Template \| Nusuk Masar (Copy)](https://www.figma.com/design/XwLQSAa0UutD5ialSLRyTI/Screen-Template-%7C-Nusuk-Masar--Copy-?node-id=52-2) | `XwLQSAa0UutD5ialSLRyTI` | **The approved page templates** (from 2026-12-17): 5 List, 8 Details, 4 Create and 6 Popup templates, each with a Guide and an Example to copy. See `screen-templates.md` |
+| [Screen Template](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template) | `QMNkPGMP7rBgkvSDNT7oOZ` | Older screen templates (List, Details, Form/Create, Pop-ups). Reference only; use the file above |
 
-All are published and reachable through `search_design_system`.
+The four libraries are published and reachable through `search_design_system`; the two Screen
+Template files are not libraries.
 
 ### Nusuk Masar pages
 ✅ = marked done in the library; 🇸🇦 = has Arabic variants. Sets = component sets on the page.
@@ -71,8 +85,9 @@ No 🇸🇦 mark: icons, scrollbar, avatar, Text Area, Rating. Rating is not mar
 3. Drag components and styles from Assets.
 4. When **"Updates available"** shows, update so you work on the latest version.
 
-### Screen Template file
-Pages: Cover [362:115266](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=362-115266) · List [0:1](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=0-1) · Details [1:2](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=1-2) · Form/Create [1:3](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=1-3) · Pop-ups
+### Older Screen Template file (reference only)
+The approved templates are in **Screen Template | Nusuk Masar (Copy)**, documented in
+`screen-templates.md`. This older file's pages: Cover [362:115266](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=362-115266) · List [0:1](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=0-1) · Details [1:2](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=1-2) · Form/Create [1:3](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=1-3) · Pop-ups
 [16:122491](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=16-122491) · Others [10:321178](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=10-321178) · Drafts [7:159398](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=7-159398).
 
 - List: License [2:50497](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=2-50497) · Registration [3:106290](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=3-106290) · User management [4:110524](https://www.figma.com/design/QMNkPGMP7rBgkvSDNT7oOZ/Screen-Template?node-id=4-110524) ·
@@ -119,7 +134,7 @@ copy). Keep its relativeTransform the identity (see §7).
 
 ### Story section layout (all files)
 Outer section `#323232` (radius 62) → green title card on the left → inner section `#1e1e1e` with
-Desktop 1440 screens at y 563, 160 px apart, connected with connectors. Section name:
+Desktop screens (1728 wide since 2026-12-14) at y 563, 160 px apart, connected with connectors. Section name:
 `<story title> — <ticket>`.
 
 ---
@@ -172,47 +187,106 @@ Full lists are in the component files. Import set keys with `importComponentSetB
 
 ## 4. Usage rules (always apply)
 
+- **Screen Templates first:**
+  - Every screen is a copy of its template's Example (`screen-templates.md`), with content only in
+    the numbered spaces, and the family's shared rules followed.
+  - Where an older rule below disagrees with a template, the template applies, because it is the newer
+    instruction (2026-12-17). The disagreements are marked "Template:" below and listed in
+    `docs/decisions.md` → "Superseded or conflicting older instructions".
 - **DS strictly:** DS components with their exact variants; never a look-alike; no detach without reason.
-- **Always** `language` = arabic and `platform` = desktop. **RTL everywhere**, Desktop 1440.
+- **Always** `language` = arabic and `platform` = desktop. **RTL everywhere.**
+- **Screen width:** **1728** (decision 2026-12-14). Template: the Examples are 1440 wide and the Guide
+  doesn't fix the width, so copy the Example and widen the frame to 1728; its Auto Layout keeps the
+  layout. TODO: confirm.
 - **Tokens:** no hand-typed hex, font or number; bind library variables and apply library styles
   (`tokens.md`). IBM Plex Sans Arabic only, never Zarid or Gotham.
-- **Shell:** `Nav Bar` on the right at its component height (946), never stretched; change only the
-  group, page and icon. `top_bar` at the top, as is.
+- **Shell:**
+  - `Nav Bar {State=Expanded}` on the right; change only the group, the page and the icon. Template:
+    in the Examples it is 268 × 900, the screen height. The older rule says its component height,
+    946, never stretched. TODO: confirm which height.
+  - `top_bar` at the top, as is: `version=default` on app pages, `version=stepper` in the Create wizard.
+  - The Create wizard has **no Nav Bar and no breadcrumbs**; the `stepper` panel takes the start
+    (right) side.
 - **Tables:**
   - Pick the `column` variant per data type (table in `organisms.md`). `{label}_name` is for plain
     text only. The switch column is `apply_for_exception`; `boolean` is Yes / No text, not a switch.
-  - Every table has the DS `paginator`. Pagination is mandatory whenever there is a table.
-  - `table_header` only when the user story has export (تصدير) or asks for a table header; otherwise
-    the table has no header (decision 2026-12-10). When it is there, it is the DS `table_header`, not
-    loose icon buttons, and it stays the width of the table inside its card (**1092**), never the full 1440 page.
+  - **Table card** (Template, List family): toolbar → table → `paginator`, all inside one card.
+  - **Toolbar** (Template, Required): the result count at the start, and the filter button and Export
+    at the end. It is the Example's local toolbar frame, 1092 wide; copy it, don't rebuild it.
+    - Export appears only when the story has export.
+    - The older rule (2026-12-10) was: no table header at all without export. When a header is used,
+      it stays the table width (1092), never the page width. TODO: confirm that the toolbar (result
+      count + filter) stays when there's no export.
+  - **Paginator** (Template): inside the table card at Fill width, shown when the results span more than
+    one page. The older rule was: always. TODO: confirm.
+  - **Rows never navigate.** Details open only from Eye; actions only from More (…).
+  - **No filters in column headers**; filters live only in the toolbar. On the Nusuk Masar `column`, set
+    `Filter` off.
   - Tables fit the content width (padding 24). Wide tables: sticky actions column, the rest scrolls
     horizontally (starting from the right) with a scrollbar.
   - Switch columns: switch on the right with 16 px padding, like other cells.
-  - Row actions: eye + "···" (context_menu). No custom icon sets.
-  - Bulk actions: a bulk-action bar pinned to the bottom of the list. **The library has no
-    bulk-action bar component**; the existing bar (Draft `4116:47203`) is a local frame "Buttons"
-    (1172×88) added by the user. TODO: confirm whether a library component is planned.
-- **Add / Edit form pages (stepper layout):**
-  - Full pages with the stepper, **not** modals.
-  - Cards stay full width (**1024**). Inside each card the **fields area is 728 wide, aligned right**,
-    2 columns of 352 with a 24 gap; a field alone in a row sits on the right.
-  - Other in-card blocks (content_switcher, infobox) also take the 728 width, right-aligned.
+  - Row actions: pick configuration **A** (Eye + "···"), **B** ("···" only, Secondary), **C** (Eye only)
+    or **D** (no Actions column) from the story, the permissions and the record status
+    (`screen-templates.md` §4). "···" opens `context_menu`. No custom icon sets.
+  - Bulk actions: List 05 · Multi-select List.
+    - A `checkbox` column comes first (at the start).
+    - The bulk bar appears at the bottom after the first selection: the selected count and a tertiary
+      "clear selection" at the start; primary and secondary large actions at the end. Destructive bulk
+      actions confirm in a Popup.
+    - **The library has no bulk-action bar component**; copy the bar from the List 05 Example. The
+      Draft bar `4116:47203` is a local frame "Buttons" (1172×88) the user added.
+  - KPI row (List 02–04): `statistics_card` cards with the highlighted total first.
+    - Template: exactly 3 or 4 cards **share the row width equally**. 5 or more keep their width in one
+      horizontally scrolling row.
+    - The older rule (2026-12-14) was: always 269, or hug a long title. TODO: confirm.
+- **Add / Edit form pages (Create family, stepper layout):**
+  - Full pages in the **wizard shell** (the `stepper` panel on the right, `top_bar {version=stepper}`,
+    no Nav Bar, no breadcrumbs), **not** modals. One step per screen.
+  - Section cards stay full width (**1024**), one per group of fields, **each with a title and
+    divider**.
+  - Fields sit in a two-column grid, the first column at the start (right).
+    - Template (as measured in the Create Example): fields area **708**, fields **346**, gap **16**.
+    - The older rule was: 728 area, 352 fields, 24 gap.
   - **Action buttons pinned to the bottom of the screen:** `content` and the last card are FILL height,
-    so the card stretches and primary / cancel sit at the bottom (24 px padding).
-  - Footer: primary حفظ (add) / حفظ التعديلات (edit) + tertiary إلغاء (+ السابق / التالي in multi-step).
-  - Choosing between two ways of doing something → `content_switcher` segments.
+    so the card stretches and the footer sits at the bottom.
+  - Footer (Template):
+    - At the end: tertiary السابق (Previous) and primary large التالي (Next), outermost. The last step
+      submits instead of Next.
+    - At the start: tertiary حفظ كمسودة (Save as draft), only when drafts are supported.
+    - Next validates the step; errors show on the fields.
+    - The older footer was primary حفظ / حفظ التعديلات + tertiary إلغاء. TODO: confirm for single-step
+      add / edit screens. The story's own button labels always win.
+  - **The last step is always Review and Submit** ("مراجعة الطلب", Create 04): one read-only card per
+    step, each with "تعديل". TODO: confirm for stories that don't mention a review step.
+  - Choosing between a few options that decide what follows → **option tiles (`radio_button`, item=yes)**
+    in one row (Create 02; decision 2026-12-14). Never a dropdown for a few options.
+    `content_switcher` is no longer used for this.
+  - Dates use `input` with the calendar-03 icon; times use `time_field` (24-hour). Never a dropdown
+    for a date or a time.
   - Multi-select dropdown → open list of `dropdown_item` with checkbox; first item "تحديد الكل…" only when the story asks.
   - Read-only auto fields (e.g. supervisor) → `input` state=disabled + filled=yes (the library says
     "Disabled filled = readonly"). In edit, non-editable fields are disabled.
-  - Mandatory fields show *, optional ones "(اختياري)" (the `mandatory` / `optional` properties).
+  - Only required fields show the required marker * (`mandatory`); optional fields and optional steps
+    are labelled optional ("(اختياري)", the `optional` property).
   - Every card has a visible title (decision 2026-12-14); when the story gives none, use a fitting title marked Assumed. With no step name, the stepper step uses the story's window name.
 - **Messages:**
   - Field errors: field state=error with helper "الرجاء تعبئة الحقل المطلوب." (older screens used "هذا الحقل مطلوب").
   - System / business-rule errors: red snackbar (`type` = error).
   - Success: green snackbar (`type` = success), e.g. "تم … بنجاح."
+- **Popups (Popup family):**
+  - The page that opened the popup stays unchanged behind an overlay (#000, 30 %).
+  - `modal_window` = `modal_header {shadow_scroll=no}` → body → `modal_footer {shadow_scroll=no}`.
+  - **Keep the Example's modal width**: 556, 602 for Multi-Field Form, 988 for Invoice and Payment.
+  - Medium buttons, grouped at the end: primary outermost, secondary next to it. One primary per popup.
+  - No tables, tabs or steps inside a popup.
+  - A decision that needs a reason → Popup 02 (Text Area); one value → Popup 03 (input).
 - **Delete / activate:**
-  - Delete: "···" → حذف → confirm modal (title "حذف …", "هل أنت متأكد…؟", red confirm + "إلغاء") →
-    success snackbar, row disappears, stat cards update.
+  - Delete: "···" → حذف → Popup 01 · Confirmation (title "حذف …", a question that names the record
+    "هل أنت متأكد…؟", primary confirm + secondary "إلغاء") → success snackbar, row disappears, stat
+    cards update.
+    - The Popup 01 Example's confirm button is red, but there is no published destructive variant
+      (TODO below).
+    - The older rule said a tertiary "إلغاء"; the template uses secondary.
   - Activate / deactivate from the same menu ("تفعيل" / "إلغاء التفعيل"); status and cards update.
 - **Loading states:** Nusuk Masar has no skeleton or loader set. TODO: confirm the Platforms Code
   `Skeleton` / `Loading` sets as the source (see `platforms-code.md`).
@@ -220,19 +294,43 @@ Full lists are in the component files. Import set keys with `importComponentSetB
 
 ## 5. Screen patterns
 
-Start every new screen from a similar screen in the file or from **Screen Template** (§1).
+**Start every new screen from its Screen Template:** copy the Example listed in `screen-templates.md` §3.
+The patterns below summarise the templates.
 
-- **List:** nav_bar right, top_bar top → breadcrumbs → title on the right + primary "إضافة …" on the
-  left → stat cards (statistics_card + rating_cards) → table card (table_header only if the story
-  has export or asks for it, DS columns, actions column last, paginator).
-- **Details:** header (back arrow + title + status chip when relevant) → Tabs (first tab open) →
-  "المعلومات الأساسية" card (label above value, 2 per row) → "سجل العمليات" timeline (Hijri on line 1,
-  "Gregorian م · time" on line 2). "الإجراءات" header button only if the story asks.
-  - Built structure (from HR `4036:884`): title frame = back-arrow button + title text; card
+- **List (List 01–05):**
+  - Shell → page header: breadcrumbs, then the title row with at most one primary large create button
+    at the end.
+  - KPI row (List 02–05): `statistics_card`, the total first.
+  - Table card: toolbar (result count | filter, Export) → table (DS columns, Actions column last,
+    configuration A–D) → `paginator`.
+  - Bulk bar at the bottom in List 05 only.
+- **Details (Details 01–08), in a fixed order:**
+  1. Header: breadcrumbs, then the title row with the back button at the start, the title and the
+     `status_chip`.
+  2. `timeline {type=N_items}`.
+  3. Optional step block: an `infobox` + `timer` row, an outcome `infobox`, or a submission panel.
+  4. Tabs.
+  5. Read-only cards: label above value, start-aligned, 2 per row.
+  6. A sticky action bar at the bottom, in decision templates only. The primary is outermost at the
+     end; a backward action sits alone at the start.
+  - Decisions never go in the header, except one page action in Details 03 (Counter).
+  - Template: the header is the Example's local title frame with the back button, not `headerMain`.
+  - The templates don't cover "سجل العمليات" (activity log). When a story asks for it, it is a tab
+    using `historyTimeline` (Hijri on line 1, "Gregorian م · time" on line 2).
+  - Older built structure (from HR `4036:884`): title frame = back-arrow button + title text; card
     `hajj_license_verification` → `container` → `info` → grid; rows `row — …` hold 2 `input_field`
     frames (label + value TEXT), 356 wide each, 16 gap.
-- **Add / Edit:** see §4. Screens per flow: empty form, open dropdown (when choices matter), filled
-  form, validation errors, success (back to list + snackbar, new data visible).
+- **Create (Create 01–04):**
+  - Wizard shell: the `stepper` panel at the start; `top_bar {version=stepper}` with the back button,
+    the form title and the support button.
+  - Content: section cards with titles.
+  - Footer: حفظ كمسودة at the start; السابق and التالي at the end.
+  - The last step is Review and Submit. See §4.
+- **Popup (Popup 01–06):** over the unchanged page with an overlay. See §4 → Popups.
+- **Not yet templated:**
+  - Dashboard, Configuration: these wait on the "Need to Approve" page; don't use them unless the user
+    approves.
+  - Empty table state, nested tables, plain (non-wizard) forms: listed as "Need to Add".
 
 ## 6. Designer checklist
 See `docs/definition-of-done.md` (it includes the old DESIGN_SYSTEM.md checklist).
@@ -281,6 +379,9 @@ See `docs/definition-of-done.md` (it includes the old DESIGN_SYSTEM.md checklist
 - **Our files vs the library:** the Draft file uses `data_button` key
   `0cbf3300e8a0a08c4fd5327a6e88fa8d9e7a4a1a` and `scrollbar` key
   `08d177f0e3c20df2c1f4017d8d9ed7100f22540a`, which differ from the library sets.
+  - These are the keys in the **Screen Template Examples**. The Examples also use a different `column`
+    (118 variants), `paginator`, `dropdown` and `dropdown_field` (`screen-templates.md` §8).
+  - Copying an Example brings these sets with it.
 - **Corrections to the earlier version of this doc:** the old status_chip key
   (`ff43143aab21ad2c445f4602e23828b78ac9bfb2`) is not the library set key (`87504aa2…`, see
   `atoms.md`); the old rating_card key was the Arabic variant's key, not the set key; the `boolean` column is Yes / No text,
@@ -299,10 +400,17 @@ See `docs/definition-of-done.md` (it includes the old DESIGN_SYSTEM.md checklist
 - `button` large variants that are 60 px high instead of 56.
 - `icon/NUSUK/done` (key `e7c474c3…`): not found in any library.
 - Duplicate icons `icon/play` and `icon/link`: which one to use.
-- Draft file `data_button` / `scrollbar` keys differ from the library: update the instances?
+- Draft file and Screen Template `data_button` / `scrollbar` / `column` / `paginator` keys differ from
+  the current library sets: which library file publishes them, and should copied Examples be swapped
+  to the current sets?
 - Tag: project usage rule.
 - Icons library: which `Style` / `Type` our product uses.
 - Snackbar placement: our screens put it top-left (x 22, y 86); the library says 40px bottom margin.
-- `header`: whether new details screens should use `headerMain` instead of the local title frame.
+- `header`: the Details templates use a local title frame with a back `Button`
+  (`84ba9fcbd01b0a5bde5494808cfdf756b4c406ed`, source library not found), not `headerMain`.
+- `DESIGN.md`: the template Guides cite its rules (R12, R13, R22, R30, D28, A9, DS-06); the file is not
+  in the repo.
+- Screen Templates: confirm the template-vs-older-rule items marked TODO in §4. Also confirm which
+  "Popup / 06 · Invoice and Payment" is current.
 - sidebar, timer, IBAN: no project usage rule yet.
 - Platforms Code variable values (not copied).
