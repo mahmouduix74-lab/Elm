@@ -62,7 +62,8 @@ is added here (newest at the bottom of its group), as a short bullet with its da
   template applies; see the last section. Said because «انت كتير بتعمل حاجات غلط».
 - 2026-12-17 — **The template wins**: wherever a Screen Template disagrees with an older rule, follow
   the template (the user's answer: «Template wins»). This settles every template conflict in the last
-  section, including screen width (1440, as in the Examples).
+  section, **except the screen width, which stays 1728** («1728. دي تمام»): copy the Example and
+  widen the frame to 1728; its Auto Layout keeps the layout.
 
 ## Files and where to work
 - 2026-10-11 — Umrah Individuals is the team's shared file: new designs go in a new section or page; touch existing screens only when asked.
@@ -109,9 +110,9 @@ is added here (newest at the bottom of its group), as a short bullet with its da
 - 2026-11-03 — The nav shows only the story's group and page; hide the other sections and items (hide, don't delete).
 - 2026-11-26 — nav_bar keeps its component height (946); never stretch it.
 - 2026-12-14 — Screens are **1728** wide from now on, not 1440 («اعتمد مقاس الشاشه يكون ١٧٢٨»). Example: the add-assignment screen `4242:43662` (content 1360 + stepper 368). Existing 1440 screens stay as they are unless the user asks.
-- 2026-12-17 — Screens follow the Screen Template Examples: **1440** wide, with the `Nav Bar` as in the
-  Example (268 × 900). This replaces the 1728 rule because the template wins. Existing 1728 screens stay
-  as they are unless the user asks.
+- 2026-12-17 — Screens stay **1728** wide («1728. دي تمام»), the one exception to «the template wins»:
+  copy the template Example (1440) and widen it to 1728. The `Nav Bar` is as in the Example (268 wide,
+  the screen height).
 
 ## Tables and lists
 - 2026-10-19 — One main status per row (status chip). Secondary statuses (read state, send result, priority, classification) use the sub-status (text + dot). The read state is named «حالة القراءة» (2026-11-04).
@@ -198,7 +199,7 @@ The user's design decisions for one feature. Product facts for each feature are 
 |---|---|---|
 | Send preview images before touching Figma and wait for «نفّذ»; decide new or changed components with the user (2026-11-04) | `/story` never asks questions (2026-12-09); preview only on «ووريني الاول» (2026-12-06) | Newer rule. Component needs go under "Proposed doc changes" |
 | Wide tables overflow to the left of the frame (2026-10-12) | Sticky actions, the rest scrolls horizontally with a scrollbar (2026-11-26) | Newer rule |
-| Nav Bar resized to the frame height (2026-10-15) | nav_bar keeps 946, never stretched (2026-11-26); Screen Templates: 268 × 900 (2026-12-17) | Template: as in the copied Example (268 × 900) |
+| Nav Bar resized to the frame height (2026-10-15) | nav_bar keeps 946, never stretched (2026-11-26); Screen Templates: 268 × 900 (2026-12-17) | Template: as in the copied Example (268 wide, the screen height) |
 | Cities: paginators removed because the story didn't name them (2026-11-03) | Pagination mandatory whenever there is a table (2026-12-06) | Newer rule |
 | Cities: four loose icon buttons instead of `table_header`; tables detached to reorder header icons (2026-11-03) | DS `table_header` (2026-12-06); never detach (2026-12-09) | Newer rules |
 | `table_header` above every table (2026-12-06) | `table_header` only when the user story has export or asks for a table header (2026-12-10) | Newer rule |
@@ -211,10 +212,10 @@ The user's design decisions for one feature. Product facts for each feature are 
 | Local `otp_digit` component, since Nusuk Masar has no OTP input (2026-10-21) | "Never create a new component or style of our own" (`design-system.md` core rule) | TODO: confirm |
 | Every story covers empty / loading / error / success states (`/story` workflow and DoD, 2026-12-09) | Don't build action-menu, search & filter, no-results, empty, loading or system-error screens unless the user asks (2026-12-14) | Newer rule. `docs/definition-of-done.md` and `.claude/commands/story.md` still ask for these states (they change only when the user asks) |
 | Choosing between two methods uses the DS `content_switcher` (2026-12-06) | Add-assignment method choice is a pair of `radio_button` tiles (2026-12-14); Screen Template Create 02: a deciding choice is option tiles (`radio_button`) in one row (2026-12-17) | Option tiles, in every form |
-| Desktop screens 1440 wide (`design-system.md` §4, DoD) | Screens 1728 wide (2026-12-14); then the Screen Templates, 1440 (2026-12-17) | 1440 (the template wins) |
+| Desktop screens 1440 wide (`design-system.md` §4, DoD) | Screens 1728 wide (2026-12-14), confirmed 2026-12-17 over the 1440 Examples | 1728 |
 | Card header hidden when the story gives no card title (2026-12-06) | Every section (card) always has a title (2026-12-14) | Newer rule. `docs/definition-of-done.md` still says to hide the header (changes only when the user asks) |
 | Screens 1840 apart with a persona banner (Notifications and Cities files, 2026-10-21) | Story section layout: screens 160 px apart, no banner (2026-11-26) | Per file. TODO: confirm whether the Draft file also gets persona banners |
-| Screens 1728 wide (2026-12-14) | Screen Template Examples are 1440 wide (2026-12-17); the Guide doesn't fix the width | Template: **1440**, as in the Examples (user, 2026-12-17: «Template wins»). Existing 1728 screens stay unless the user asks |
+| Screens 1728 wide (2026-12-14) | Screen Template Examples are 1440 wide (2026-12-17); the Guide doesn't fix the width | **1728** (user, 2026-12-17: «1728. دي تمام»): copy the Example and widen it (Auto Layout). The one exception to «Template wins» |
 | nav_bar keeps its component height 946, never stretched (2026-11-26) | Screen Template Examples: `Nav Bar` 268 × 900, the screen height (2026-12-17) | Template (confirmed 2026-12-17) |
 | `table_header` only when the user story has export or asks for it (2026-12-10) | Screen Templates: the table toolbar is required (result count at the start; filter and Export at the end) (2026-12-17) | Template (confirmed 2026-12-17): the toolbar (result count + filter) is always there; Export only when the story has export |
 | Pagination mandatory whenever there is a table (2026-12-06) | Screen Templates: `paginator` shown only when results span more than one page (2026-12-17) | Template (confirmed 2026-12-17) |

@@ -134,7 +134,7 @@ copy). Keep its relativeTransform the identity (see §7).
 
 ### Story section layout (all files)
 Outer section `#323232` (radius 62) → green title card on the left → inner section `#1e1e1e` with
-Desktop screens (1440, as in the template Examples) at y 563, 160 px apart, connected with connectors. Section name:
+Desktop screens (1728 wide) at y 563, 160 px apart, connected with connectors. Section name:
 `<story title> — <ticket>`.
 
 ---
@@ -190,17 +190,18 @@ Full lists are in the component files. Import set keys with `importComponentSetB
 - **Screen Templates first:**
   - Every screen is a copy of its template's Example (`screen-templates.md`), with content only in
     the numbered spaces, and the family's shared rules followed.
-  - **The template wins** over any older rule that disagrees (the user, 2026-12-17). The rules below
+  - **The template wins** over any older rule that disagrees (the user, 2026-12-17), except the screen
+    width, which stays 1728. The rules below
     already follow the templates; the older rules they replace are listed in `docs/decisions.md` →
     "Superseded or conflicting older instructions".
 - **DS strictly:** DS components with their exact variants; never a look-alike; no detach without reason.
 - **Always** `language` = arabic and `platform` = desktop. **RTL everywhere.**
-- **Screen width:** **1440**, as in the template Examples (the template wins over the 1728 rule of
-  2026-12-14; existing 1728 screens stay unless the user asks).
+- **Screen width:** **1728** (decisions 2026-12-14, confirmed 2026-12-17). The template Examples are
+  1440: copy the Example and widen the frame to 1728; its Auto Layout keeps the layout.
 - **Tokens:** no hand-typed hex, font or number; bind library variables and apply library styles
   (`tokens.md`). IBM Plex Sans Arabic only, never Zarid or Gotham.
 - **Shell:**
-  - `Nav Bar {State=Expanded}` on the right, as in the copied Example (268 × 900, the screen height);
+  - `Nav Bar {State=Expanded}` on the right, as in the copied Example (268 wide, the screen height);
     change only the group, the page and the icon.
   - `top_bar` at the top, as is: `version=default` on app pages, `version=stepper` in the Create wizard.
   - The Create wizard has **no Nav Bar and no breadcrumbs**; the `stepper` panel takes the start
