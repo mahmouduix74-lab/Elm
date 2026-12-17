@@ -31,9 +31,9 @@
 1. <entry point → screen → action → result>
 
 ## Screens
-| # | Screen | Purpose | Source |
-|---|---|---|---|
-| 1 | <name> | <what it shows> | Story / Assumed |
+| # | Screen | Purpose | Screen Template | Source |
+|---|---|---|---|---|
+| 1 | <name> | <what it shows> | <family + number, e.g. List 02 · List with 3 KPIs> | Story / Assumed |
 
 ## States
 | State | Behaviour | Source |

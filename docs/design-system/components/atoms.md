@@ -163,5 +163,6 @@ Page [2292:176](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar-
 - `on_surface` = yes: an unselected segment on a surface (grey) background. no: on a white background.
 - Library: "Toggle between 2 or more content sections within the same space on the screen."
   Horizontal gap between items **16px**.
-- Use: choosing between two methods (e.g. الإسناد بالفلاتر / الإسناد بنوع التقييم). It takes the
-  728 fields width in form cards, right-aligned.
+- Use: earlier, for choosing between two methods (e.g. الإسناد بالفلاتر / الإسناد بنوع التقييم), at
+  the 728 fields width in form cards, right-aligned. **Replaced** by option tiles (`radio_button`,
+  item=yes): Screen Template Create 02, and decision 2026-12-14.

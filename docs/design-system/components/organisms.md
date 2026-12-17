@@ -30,8 +30,8 @@ Page [351:757](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
   `language`.
 - Library: "Top bar is a header component that is always visible at the top of the interface…"
 - Use: top of every screen, as is. In our product it shows "منصة نسك مسار / نسك امتثال", "إنشاء
-  بلاغ", language, notifications and the user. `version` = stepper on Add / Edit pages.
-  TODO: confirm that `version` = stepper is the one used on our stepper pages.
+  بلاغ", language, notifications and the user. `version` = default on app pages; `version` = stepper in
+  the Create wizard (Screen Templates: back button, form title and support button).
 
 ## nav_bar
 Page [351:758](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-758) · docs frame [34803:21012](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=34803-21012)
@@ -53,8 +53,9 @@ Page [351:758](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
 - `3rd Level`: `Name#34777:5` text = "اسم الصفحة"; `State`.
 - `Section`: `Slot#34792:65`.
 - Library: level 1 is shown by default and levels 2–3 when expanded; at most 5 items per group.
-- Use: right side of every screen at its component height (**946**). **Never stretch it.** Change
-  only the group, the page and the icon.
+- Use: right side of every app screen, `State=Expanded`; change only the group, the page and the icon.
+  The older rule: at its component height (**946**), never stretched. The Screen Template Examples
+  show it 268 × 900, the screen height (TODO: confirm). The Create wizard has no Nav Bar.
 
 ## header
 Page [6236:5419](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6236-5419) · docs frame [6260:4595](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6260-4595) · examples [6261:4788](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=6261-4788)
@@ -85,7 +86,9 @@ Page [6236:5419](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar
 - Use: details screens open with the header (back arrow + title + status chip when relevant).
   "الإجراءات" header button only if the story asks. Our reference details screen (HR `4036:884`)
   uses a local title frame (back-arrow button + title text), not `headerMain`.
-  TODO: whether new details screens should use `headerMain`.
+  The Details Screen Templates do the same: a local title frame with the back button at the start
+  (an icon-only `Button`, key `84ba9fcb…`), the title, and `status_chip` after it. Copy it from the
+  Example. Decisions go in the sticky action bar at the bottom, not in the header.
 
 ## context_menu
 Page [351:759](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=351-759) · docs frame [1404:11940](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar---Design-system-DGA?node-id=1404-11940)
@@ -159,8 +162,12 @@ Page [351:762](https://www.figma.com/design/Vxmkyi3K26sQFnUeqMYhGe/Nusuk-Masar--
   - Mobile: xsmall is full screen width; the others are full screen width and height.
   - **Confirmation modal:** header off, body off, slot on and replaced with
     `modal_body_confirmation`, footer on.
-- Use: delete and sensitive-action confirmations over an overlay. Title "حذف …", text "هل أنت متأكد…؟",
-  a red confirm button and a tertiary "إلغاء". Add / Edit forms are full pages, never modals.
+- Use: delete and sensitive-action confirmations over an overlay (#000 30 %). Title "حذف …", text
+  "هل أنت متأكد…؟" naming the record.
+  - Screen Template Popup 01: primary medium confirm + secondary medium "إلغاء", grouped at the end.
+    The older rule was a red confirm + tertiary "إلغاء".
+  - Keep the Example's width (556; 602 for Multi-Field Form; 988 for Invoice and Payment).
+  - Add / Edit forms are full pages, never modals.
   TODO: the red confirm button's source (no destructive `button` variant was found in Nusuk Masar).
 
 ## sidebar
@@ -259,12 +266,16 @@ text only.
 | Progress Bar | `Progress Bar` |
 
 - Use:
-  - Table card: `table_header` (only if the user story has export or asks for a table header; 1092,
-    never 1440) → `table_body` (DS columns, actions column last)
-    → `paginator`. Tables fit the content width (padding 24).
+  - Table card, as in the List Screen Templates: the toolbar (result count; filter; Export only when
+    the story has export) → table (DS columns, actions column last) → `paginator`, in one card
+    (padding 16). The toolbar is the Example's local frame, 1092 wide; never the page width. The
+    older rule: `table_header` only with export (TODO: confirm). No filters in column headers.
   - Wide tables: sticky `action_buttons` (`fixed` = yes); the rest scrolls horizontally from the
     right (`columns` `scroll` = true).
-  - Row actions: `data_button` with eye + "···" (opens `context_menu`).
+  - Row actions: `data_button`, configuration A (eye + "···"), B ("···" only), C (eye only) or D (none).
+    "···" opens `context_menu`. Rows never navigate.
   - Switch cells sit on the right with 16 px padding, like other cells.
   - The Draft file uses a `data_button` key (`0cbf3300e8a0a08c4fd5327a6e88fa8d9e7a4a1a`) that differs
-    from the library set. TODO: check whether the Draft instances need a library update.
+    from the library set. It is the key in the Screen Template Examples, which also use another
+    `column` set (`e3e56b48…`, 118 variants with domain columns such as `request_no.`, `group_ID`,
+    `city`; see `screen-templates.md` §8). TODO: whether to swap to the current library sets.

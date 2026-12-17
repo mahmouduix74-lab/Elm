@@ -35,6 +35,13 @@ Each session has one role. Say which role you are in at the start if the user do
 3. **Build only with design-system components** from `docs/design-system.md`, using the correct
    variant, state and size. Never detach, never hardcode values (colors, fonts, spacing, radius,
    shadows), and never create a new component when an existing one or one of its variants fits.
+4. **Every new screen starts from a Screen Template**
+   (`docs/design-system/screen-templates.md`), following its guide step by step:
+   1. Pick the family and the template.
+   2. Read the Spaces diagram and the Guide.
+   3. **Copy the Example**, don't rebuild it.
+   4. Put content only into the numbered spaces.
+   5. Check the screen against the template.
 
 ## Story workflow
 Defined in `.claude/commands/story.md`. In a Stories session every message is the raw story text; in
@@ -43,9 +50,9 @@ other sessions run `/story <raw story text>`. It does, without asking questions 
 1. **Save** the story as `stories/NNN-short-name.md` (next 3-digit number, English kebab-case name)
    from `stories/_template.md`. The source text is kept unedited; missing edge cases and states are
    filled in and marked **Assumed**.
-2. **Implement** following the docs: flow → screens → all states (empty / loading / error /
-   success) → build in Figma (Draft file by default) with DS components only. Frames for assumed
-   states are named "(Assumed)".
+2. **Implement** following the docs: flow → screens (each one copied from its Screen Template's
+   Example) → all states (empty / loading / error / success) → build in Figma (Draft file by
+   default) with DS components only. Frames for assumed states are named "(Assumed)".
 3. **Check** against `docs/definition-of-done.md`; open items go to the story's TODOs.
 4. **Commit, push, open a PR and merge it to `main`** (never push to `main` directly).
 5. **Reply** with the story file path, what was built, assumptions, TODOs and proposed doc changes.

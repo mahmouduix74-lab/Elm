@@ -35,8 +35,17 @@ If the story text above is empty, reply that `/story` needs the story text after
 Follow `CLAUDE.md` and the docs it imports: `docs/design-system.md` (components, usage rules, Figma
 files), `docs/product.md`, `docs/glossary.md`, `docs/decisions.md`.
 1. **Flow:** entry point → steps → result. Write it in the story file.
-2. **Screens:** list the screens the flow needs; start from the closest existing screen in the file
-   or from Screen Template.
+2. **Screens:** list the screens the flow needs and pick a **Screen Template** for each, following the
+   guide in `docs/design-system/screen-templates.md` step by step:
+   1. Choose the family (List / Details / Create / Popup) and the template, using the family's
+      selection table.
+   2. Read its Spaces diagram and Guide.
+   3. **Copy its Example** from the Screen Template file (`XwLQSAa0UutD5ialSLRyTI`); never rebuild it.
+   4. Put the story's content only into the numbered spaces.
+   5. Check the screen against the template.
+
+   Record the template of each screen in the story file. Use a template from "Need to Approve" only
+   when the user approves it.
 3. **States:** add empty, loading, error (validation + system) and success, where they apply.
    Frames for assumed states are named with "(Assumed)".
 4. **Build:** in the Draft file (`oTNieiL2D1LkLhAKnQl2Zg`) unless the story names another file,
