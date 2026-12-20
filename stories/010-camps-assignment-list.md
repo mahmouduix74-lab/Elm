@@ -5,8 +5,8 @@
 | Ticket | UC### in the source text (placeholder, not filled in). TODO: real UC number |
 | Product / module | Nusuk Imtithal — إدارة الاسنادات › المخيمات (Camps) |
 | Figma file | Draft (`oTNieiL2D1LkLhAKnQl2Zg`) |
-| Figma section | Page «🏕️ Camps» in the Draft file. Outer section [4318:4](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-4) · camps list [4318:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-8) |
-| Status | List screen built with open issues (see Open questions). Popup 01, success snackbar and empty state not built |
+| Figma section | Page «🏕️ Camps» in the Draft file. Outer section [4318:4](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-4) · camps list [4318:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-8) · unassign confirm [4321:3](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4321-3) · unassigned successfully [4324:2731](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-2731) · no data (E1) [4324:3471](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-3471) |
+| Status | All four screens built (list, Popup 01 confirm, success snackbar, empty E1). Open questions below |
 
 ## User story
 > This feature allows an authorized user to view the camps with their assignment status, to assign a camp that is not assigned, and to unassign all inspectors from an assigned camp (إدارة الاسنادات - المخيمات).
@@ -270,10 +270,10 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 ## Screens
 | # | Screen | Purpose | Screen Template | Status |
 |---|---|---|---|---|
-| 1 | المخيمات (list) | Camps table with status and actions | List 01 · List without KPIs (copy of List 01 Example `68:11321`, 1728 wide, Nav Bar 268 right). Row actions config **B** (More (…) only, Secondary), because the template opens actions from More (…) and the source gives the actions as one per row | In progress (see Open questions) |
-| 2 | Confirmation: unassign all inspectors | Confirm the unassign | Popup 01 · Confirmation (Example `196:27472`, modal 556) | Not built — the Popup Example is in the Screen Template file; cross-file copy needed |
-| 3 | Success snackbar | «تم إلغاء تعيين المراقبين بنجاح.» | DS `snackbar` type = success | Not built |
-| 4 | Empty table | «لا توجد بيانات.» (E1) | — | Not built (story gives E1; see States) |
+| 1 | المخيمات (list) | Camps table with status and actions | List 01 · List without KPIs (copy of List 01 Example `68:11321`, 1728 wide, Nav Bar 268 right). Row actions config **B** (More (…) only, Secondary) | Built `4318:8` |
+| 2 | المخيمات — تأكيد إلغاء التعيين | Confirm the unassign | Popup 01 · Confirmation (modal copied from Example `196:27697`, 556 wide) over the unchanged list with a #000 30 % overlay | Built `4321:3` |
+| 3 | المخيمات — تم إلغاء التعيين بنجاح | «تم إلغاء تعيين المراقبين بنجاح.», row 1001 becomes «لم يتم التعيين», counts 0 | List 01 + DS `snackbar` type = success (x 22, y 86, as on our list screens) | Built `4324:2731` |
+| 4 | المخيمات — لا توجد بيانات (E1) | Empty table «لا توجد بيانات.» | List 01, rows hidden, count 0 | Built `4324:3471` |
 | — | Assign camp (Alternative Flow A) | Separate story | — | Out of scope here |
 
 ## States
@@ -300,22 +300,22 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 - A7 — No paginator for 6 rows (template rule: shown when results span more than one page). — **Assumed**
 
 ## Build notes (2026-12-20)
-- Built as a copy of the 5.1 list (List 01 Example, widened to 1728). Ten fields as in the source table; nine data columns in one horizontal container (`columns — scroll`, 1260 px, clipped), actions column fixed at the left.
+- Built as a copy of the 5.1 list (List 01 Example, widened to 1728). Nine data columns in one horizontal container (`columns — scroll`, 1260 px, clipped, 232 px per column), actions column fixed at the left. The first five columns and part of the sixth show on open; a DS `scrollbar` (horizontal, `state=end`, thumb at the right) sits under the table.
 - Header labels: الرقم التعريفي · رقم الشاخص · جنسية الحجاج · الباقة · المشعر · رقم المربع · الممثل الميداني · ممثل الشركة · الحالة · الإجراءات.
-- Rows: six sample camps (Assumed). Assigned = at least one representative (sample rule). Status chips: `active` (shows «مفعل») for Assigned, `inactive` (shows «Inactive») for Not Assigned.
-- Toolbar: result count «6 نتيجة» only; export and filter group hidden (story has neither). Paginator hidden (six rows).
-- Row action: Eye icon swapped to the More (…) icon (config B). The nested button is still the primary variant; the Secondary variant is not applied yet.
+- Rows: six sample camps (Assumed). Assigned = at least one representative (sample rule).
+- Status: DS `Tag` (arabic, desktop, avatar off) with the story labels «تم التعيين» / «لم يتم التعيين».
+- Row action: the Example's `data_button` (two_buttons) with the Eye hidden, so only the Secondary More (…) shows (config B).
+- Nav group label «إدارة الاسنادات», page «المخيمات».
+- Toolbar: result count only; export and filter hidden (story has neither). Paginator hidden (six rows).
+- Popup 01: title «إلغاء التعيين» (**Assumed**, the story gives no title), body = the story's question, primary «تأكيد» + secondary «إلغاء». The Example's red confirm was not kept: there is no published destructive variant.
+- Empty state: centred text «لا توجد بيانات.» with the Body/M style. There is no DS empty-state template ("Need to Add" in the template file).
 
 ## Open questions / TODOs
-- **Horizontal scroll:** the nine data columns are 232 px apart (1260 px visible). Only the first five columns are visible on open. The scrollbar (DS `scrollbar`) is not added yet.
-- **Status:** the story asks for a Tag with «تم التعيين» / «لم يتم التعيين». The DS `status_chip` shows library labels (مفعل / Inactive), so the labels do not match the story. Decide between a DS `tag` and a DS status variant.
-- **Row action variant:** More (…) is Secondary in config B. The nested button is still the primary variant.
-- **Unassign flow:** the confirmation (Popup 01), the success snackbar and the empty state (E1) are not built. The Popup Example is in the Screen Template file and needs a manual copy or the serialization pipeline.
 - **UC number:** the source is `UC###` and Alternative Flow A is `UC#[]`. Real numbers needed.
-- **Row action:** the source puts «تعيين» / «إلغاء التعيين» in the row. Template: More (…) only. Built as config B (More). Confirm.
-- **Status Tag:** the source says Tag. The DS has `tag` (atoms) and `status_chip` (status values from the library). Neither has «تم التعيين» / «لم يتم التعيين». Decide the component.
-- **Column width:** 10 columns don't fit 1380 px (the 5.1 issue: name cells are 232 px wide). Needs a horizontal scroll (rule: sticky actions, the rest scrolls) or a decision.
-- **Popup 01** (confirmation) and **success snackbar** are not built: the Popup Example is in the Screen Template file. Needs the cross-file copy or a manual copy.
+- **Row action:** the source puts «تعيين» / «إلغاء التعيين» in the row. Built as config B (More (…)); the open `context_menu` state is not drawn. Confirm.
+- **Status Tag:** built with the DS `Tag` (story labels). Confirm `Tag` over `status_chip` (whose labels can't be changed).
+- **Toolbar count:** the result-count text does not show in the copied toolbar; check the `items_number` instance.
+- **Popup title** «إلغاء التعيين» is Assumed.
 - **Error Flow E2** is referenced but not defined in the source.
 - **Alternative Flow A** (assign screen) is a separate story.
 - **Title (EN) / Title (AR)** appear only in the field spec header. Confirm no column is needed.
