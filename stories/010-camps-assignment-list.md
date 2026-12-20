@@ -5,8 +5,8 @@
 | Ticket | UC### in the source text (placeholder, not filled in). TODO: real UC number |
 | Product / module | Nusuk Imtithal — إدارة الاسنادات › المخيمات (Camps) |
 | Figma file | Draft (`oTNieiL2D1LkLhAKnQl2Zg`) |
-| Figma section | Page «🏕️ Camps» in the Draft file. Outer section [4318:4](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-4) · camps list [4318:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-8) · unassign confirm [4321:3](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4321-3) · unassigned successfully [4324:2731](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-2731) · no data (E1) [4324:3471](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-3471) |
-| Status | All four screens built (list, Popup 01 confirm, success snackbar, empty E1). Open questions below |
+| Figma section | Page «🏕️ Camps» in the Draft file. Outer section [4318:4](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-4) · camps list [4318:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-8) · unassign confirm [4321:3](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4321-3) · unassigned successfully [4324:2731](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-2731) · menu open, assigned [4334:4593](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4334-4593) · menu open, not assigned [4334:4816](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4334-4816). Flow order: list → menu (assigned) → confirm → success; list → menu (not assigned) → «تعيين» (Alternative Flow A, separate story) |
+| Status | Unassign flow built (list → menu → confirm → success) and the assign entry point (menu «تعيين»). The empty-state frame is no longer in the file. Open questions below |
 
 ## User story
 > This feature allows an authorized user to view the camps with their assignment status, to assign a camp that is not assigned, and to unassign all inspectors from an assigned camp (إدارة الاسنادات - المخيمات).
@@ -271,9 +271,11 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 | # | Screen | Purpose | Screen Template | Status |
 |---|---|---|---|---|
 | 1 | المخيمات (list) | Camps table with status and actions | List 01 · List without KPIs (copy of List 01 Example `68:11321`, 1728 wide, Nav Bar 268 right). Row actions config **B** (More (…) only, Secondary) | Built `4318:8` |
+| 1a | المخيمات — قائمة الإجراءات (مسند) | More (…) open on an Assigned row: «إلغاء التعيين» | List 01 + DS `context_menu` (arabic, desktop, one `item_menu`, no icon, no scrollbar) | Built `4334:4593` |
+| 1b | المخيمات — قائمة الإجراءات (غير مسند) | More (…) open on a Not Assigned row: «تعيين» → Alternative Flow A | Same as 1a | Built `4334:4816` |
 | 2 | المخيمات — تأكيد إلغاء التعيين | Confirm the unassign | Popup 01 · Confirmation (modal copied from Example `196:27697`, 556 wide) over the unchanged list with a #000 30 % overlay | Built `4321:3` |
 | 3 | المخيمات — تم إلغاء التعيين بنجاح | «تم إلغاء تعيين المراقبين بنجاح.», row 1001 becomes «لم يتم التعيين», counts 0 | List 01 + DS `snackbar` type = success (x 22, y 86, as on our list screens) | Built `4324:2731` |
-| 4 | المخيمات — لا توجد بيانات (E1) | Empty table «لا توجد بيانات.» | List 01, rows hidden, count 0 | Built `4324:3471` |
+| 4 | المخيمات — لا توجد بيانات (E1) | Empty table «لا توجد بيانات.» | List 01, rows hidden, count 0 | Built as `4324:3471`, then no longer in the file (removed after the build). Not rebuilt: empty states only on the user's request (decision 2026-12-14) |
 | — | Assign camp (Alternative Flow A) | Separate story | — | Out of scope here |
 
 ## States
@@ -312,7 +314,9 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 
 ## Open questions / TODOs
 - **UC number:** the source is `UC###` and Alternative Flow A is `UC#[]`. Real numbers needed.
-- **Row action:** the source puts «تعيين» / «إلغاء التعيين» in the row. Built as config B (More (…)); the open `context_menu` state is not drawn. Confirm.
+- **Row action:** the source puts «تعيين» / «إلغاء التعيين» in the row. Built as config B (More (…)) with an open `context_menu` frame for each status. Confirm.
+- **Assign flow:** «تعيين» opens Alternative Flow A (`UC#[]`), which has no story yet. Needs its own story.
+- **Connectors** between the frames are not added (the Figma API can't create them); the flow order is left → right.
 - **Status Tag:** built with the DS `Tag` (story labels). Confirm `Tag` over `status_chip` (whose labels can't be changed).
 - **Toolbar count:** the result-count text does not show in the copied toolbar; check the `items_number` instance.
 - **Popup title** «إلغاء التعيين» is Assumed.
