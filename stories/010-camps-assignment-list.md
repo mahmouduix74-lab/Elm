@@ -299,7 +299,7 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 - A4 — Status Tag labels use the story text exactly: «تم التعيين» and «لم يتم التعيين».
 - A5 — Breadcrumb «إدارة الاسنادات / المخيمات», title «المخيمات» — **Assumed** from the navigation path.
 - A6 — No filter button and no export: the source does not ask for them. — **Assumed**
-- A7 — No paginator for 6 rows (template rule: shown when results span more than one page). — **Assumed**
+- A7 — Paginator shown (DS `paginator`, Fill width, inside the table card) on every list frame, at the user's request (2026-12-20). The six sample rows stand for page 1 of several — **Assumed**.
 
 ## Build notes (2026-12-20)
 - Built as a copy of the 5.1 list (List 01 Example, widened to 1728). Nine data columns in one horizontal container (`columns — scroll`, 1260 px, clipped, 232 px per column), actions column fixed at the left. The first five columns and part of the sixth show on open; a DS `scrollbar` (horizontal, `state=end`, thumb at the right) sits under the table.
@@ -308,7 +308,7 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 - Status: DS `Tag` (arabic, desktop, avatar off) with the story labels «تم التعيين» / «لم يتم التعيين».
 - Row action: the Example's `data_button` (two_buttons) with the Eye hidden, so only the Secondary More (…) shows (config B).
 - Nav group label «إدارة الاسنادات», page «المخيمات».
-- Toolbar: result count only; export and filter hidden (story has neither). Paginator hidden (six rows).
+- Toolbar: result count only; export and filter hidden (story has neither). Paginator shown (user's request, 2026-12-20).
 - Popup 01: title «إلغاء التعيين» (**Assumed**, the story gives no title), body = the story's question, primary «تأكيد» + secondary «إلغاء». The Example's red confirm was not kept: there is no published destructive variant.
 - Empty state: centred text «لا توجد بيانات.» with the Body/M style. There is no DS empty-state template ("Need to Add" in the template file).
 
@@ -328,4 +328,4 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 ## Proposed doc changes
 - `docs/design-system/screen-templates.md` (Main / Instructions) — say how a List row action with one direct action (not a menu) is shown: config B (More (…)) or a direct button.
 - `docs/design-system.md` (Design System session) — which component shows a status Tag with custom labels (`tag` vs `status_chip`).
-- `docs/decisions.md` — no new general rule from this story.
+- `docs/decisions.md` — the user asked for the paginator on this list (2026-12-20) though six rows fit one page. If this means "always show the paginator", it reverses the template rule (shown only when results span more than one page): Instructions session to confirm and record.
