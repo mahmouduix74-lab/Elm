@@ -285,7 +285,8 @@ Built by duplicating the sister story 010 (Camps) screens, which already follow 
 - A2 — Row action is More (…) (config B) holding تعيين or إلغاء التعيين, as in story 010 — **Assumed**.
 - A3 — Breadcrumb «إدارة الاسنادات / المساكن», title «المساكن» — **Assumed** from the navigation path.
 - A4 — Popup title «إلغاء التعيين» — **Assumed** (the story gives none).
-- A5 — No filter, export or paginator (not in the story; 6 rows) — **Assumed**.
+- A5 — No filter or export (not in the story) — **Assumed**.
+- A6 — Paginator shown inside the table card on all three screens, at the user's request (2026-12-20, «في الباجنيشن»). Page numbers are the component's sample values — **Assumed**.
 
 ## Open questions / TODOs
 - Real UC numbers (UC### and Alternative Flow A UC#[]).
@@ -297,4 +298,5 @@ Built by duplicating the sister story 010 (Camps) screens, which already follow 
 - English not built.
 
 ## Proposed doc changes
-- None new. Same open items as story 010 (row action with one direct action; `Tag` vs `status_chip`).
+- `docs/decisions.md` (Instructions) — if the user means it for every list: show the `paginator` in the table card even when the sample rows fit one page (user, 2026-12-20). This conflicts with the template rule "only when results span more than one page"; confirm.
+- None else new. Same open items as story 010 (row action with one direct action; `Tag` vs `status_chip`).
