@@ -298,5 +298,5 @@ Built by duplicating the sister story 010 (Camps) screens, which already follow 
 - English not built.
 
 ## Proposed doc changes
-- `docs/decisions.md` (Instructions) — if the user means it for every list: show the `paginator` in the table card even when the sample rows fit one page (user, 2026-12-20). This conflicts with the template rule "only when results span more than one page"; confirm.
+- `docs/decisions.md` (Instructions) — **new general instruction (user, 2026-12-20, «Yes all lists»):** show the `paginator` inside the table card on **every** list, even when the rows fit one page. It replaces the template rule "shown only when results span more than one page"; add it to the conflicts table. Same change in `docs/design-system.md` §4 and `docs/definition-of-done.md` (Lists and tables), which change only when the user asks.
 - None else new. Same open items as story 010 (row action with one direct action; `Tag` vs `status_chip`).
