@@ -5,7 +5,7 @@
 | Ticket | UC### in the source text (placeholder, not filled in). TODO: real UC number |
 | Product / module | Nusuk Imtithal — إدارة الاسنادات › المخيمات (Camps) |
 | Figma file | Draft (`oTNieiL2D1LkLhAKnQl2Zg`) |
-| Figma section | Page «🏕️ Camps» in the Draft file. Outer section [4318:4](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-4) · camps list [4318:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-8) · unassign confirm [4321:3](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4321-3) · unassigned successfully [4324:2731](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-2731) · menu open, assigned [4334:4593](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4334-4593) · menu open, not assigned [4334:4816](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4334-4816). Flow order: list → menu (assigned) → confirm → success; list → menu (not assigned) → «تعيين» (Alternative Flow A, separate story) |
+| Figma section | Page «🏕️ Camps» in the Draft file. Outer section [4318:4](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-4) · camps list [4318:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4318-8) · unassign confirm [4321:3](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4321-3) · unassigned successfully [4324:2731](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4324-2731) · menu open, assigned (frame later removed in Figma by the user) [4334:4593](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4334-4593) · menu open, not assigned (frame later removed by the user; its `context_menu` `4334:4999` remains in the section) [4334:4816](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4334-4816). Flow order: list → menu (assigned) → confirm → success; list → menu (not assigned) → «تعيين» (Alternative Flow A, separate story) |
 | Status | Unassign flow built (list → menu → confirm → success) and the assign entry point (menu «تعيين»). The empty-state frame is no longer in the file. Open questions below |
 
 ## User story
@@ -247,7 +247,7 @@ Data is displayed according to the user's preferred language (Arabic or English)
 | 6 | رقم المربع / Square Number | Text | `column` `{label}_name` | — | Read-only |
 | 7 | الممثل الميداني / Field Representatives | Number | `column` `quantity` | — | Count of assigned field representatives |
 | 8 | ممثل الشركة / Company Representatives | Number | `column` `quantity` | — | Count of assigned company representatives |
-| 9 | الحالة / Status | Tag | `tag` (DS Tag) or `status_chip` — see Open questions | — | تم التعيين / لم يتم التعيين |
+| 9 | الحالة / Status | Tag | `status_chip` (user's request, 2026-12-20) | — | تم التعيين / لم يتم التعيين |
 | 10 | الإجراءات / Actions | Actions | `action_buttons` + `data_button` (config B, see Screens) | — | Assign or Unassign, by status |
 
 The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in the source is the header of the field spec table, not a table column. It is not drawn as a column.
@@ -305,7 +305,7 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 - Built as a copy of the 5.1 list (List 01 Example, widened to 1728). Nine data columns in one horizontal container (`columns — scroll`, 1260 px, clipped, 232 px per column), actions column fixed at the left. The first five columns and part of the sixth show on open; a DS `scrollbar` (horizontal, `state=end`, thumb at the right) sits under the table.
 - Header labels: الرقم التعريفي · رقم الشاخص · جنسية الحجاج · الباقة · المشعر · رقم المربع · الممثل الميداني · ممثل الشركة · الحالة · الإجراءات.
 - Rows: six sample camps (Assumed). Assigned = at least one representative (sample rule).
-- Status: DS `Tag` (arabic, desktop, avatar off) with the story labels «تم التعيين» / «لم يتم التعيين».
+- Status: DS `status_chip` (arabic, desktop) at the user's request (2026-12-20, «عايزهم يبقو ستاتس»): `status=active` (green) for «تم التعيين», `status=inactive` (yellow) for «لم يتم التعيين». The chip has no text property, so the label text is overridden in the instance to the story's words — **Assumed** colour mapping.
 - Row action: the Example's `data_button` (two_buttons) with the Eye hidden, so only the Secondary More (…) shows (config B).
 - Nav group label «إدارة الاسنادات», page «المخيمات».
 - Toolbar: result count only; export and filter hidden (story has neither). Paginator shown (user's request, 2026-12-20).
@@ -317,7 +317,7 @@ The "Title (EN) / Title (AR) / Type / Specifications / Limit / Shown" line in th
 - **Row action:** the source puts «تعيين» / «إلغاء التعيين» in the row. Built as config B (More (…)) with an open `context_menu` frame for each status. Confirm.
 - **Assign flow:** «تعيين» opens Alternative Flow A (`UC#[]`), which has no story yet. Needs its own story.
 - **Connectors** between the frames are not added (the Figma API can't create them); the flow order is left → right.
-- **Status Tag:** built with the DS `Tag` (story labels). Confirm `Tag` over `status_chip` (whose labels can't be changed).
+- **Status chip labels:** `status_chip` labels come from the variant; the story's labels are text overrides. Design System session to confirm, or add `assigned` / `not_assigned` variants.
 - **Toolbar count:** the result-count text does not show in the copied toolbar; check the `items_number` instance.
 - **Popup title** «إلغاء التعيين» is Assumed.
 - **Error Flow E2** is referenced but not defined in the source.
