@@ -38,7 +38,7 @@ TODO: the full Arabic text of service 5.1 (`اسم الخدمة: عرض قائم
 ## Business rules
 - Rows never navigate; details open only from the Eye icon (List rules).
 - Row actions: Eye only (configuration C). The story gives no other row action.
-- Pagination: the table has 6 sample rows, so `paginator` is hidden (template: shown only when results span more than one page).
+- Pagination: `paginator` shown inside the table card at Fill width (user's rule «دايماً», 2026-12-20; was hidden before).
 
 ## Flow
 1. إدارة الاستبانات › الاستبانات (side navigation, `Nav Bar` group and page selected).
@@ -61,7 +61,7 @@ TODO: the full Arabic text of service 5.1 (`اسم الخدمة: عرض قائم
 | Success | Not applicable (no action other than view/export) | — |
 
 ## Edge cases
-- Six rows only; the paginator is hidden — **Assumed**.
+- Six sample rows stand for page 1 of several; the paginator is shown — **Assumed**.
 
 ## Assumptions
 - A1 — Sample data (six rows, campaigns «حملة حج 1448» / «حملة عمرة رمضان», types from the glossary, packages «الباقة الذهبية/الفضية/البرونزية», titles «استبانة …») — **Assumed**.
@@ -81,6 +81,7 @@ TODO: the full Arabic text of service 5.1 (`اسم الخدمة: عرض قائم
 - The `button` inside each Eye cell is the English variant of the library `button` (single icon, no visible label). Arabic variant not forced.
 
 ## Proposed doc changes
+- `docs/decisions.md` + `docs/design-system.md` + `docs/design-system/screen-templates.md` — **New general rule from the user (2026-12-20): «دايماً» — the `paginator` is always shown under every table, inside the table card at Fill width, even when the rows fit one page.** This overrides the Screen Template rule "shown only when results span more than one page" (another exception to «the template wins»). Main / Instructions session to record it and move the old rule to "Superseded"; `docs/definition-of-done.md` changes only when the user asks.
 - `docs/design-system.md` (Design System session) — record the library `status_chip` inactive label issue (English «Inactive» in the Arabic variant) and the Arabic labels for active / inactive (نشط / غير نشط) as an open TODO.
 - `docs/design-system/screen-templates.md` (Main / Instructions) — the List 01 Example's `{label}_name` cells are 232 px wide while its columns are 210 px; state how wide columns are handled when the table has six columns plus actions.
 - `docs/decisions.md` — no new general rule from this story.
