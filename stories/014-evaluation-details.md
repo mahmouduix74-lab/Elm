@@ -137,7 +137,7 @@ UC052
 | 3 | بيانات شركة العمرة | رقم شركة العمرة · الرقم الموحد · اسم الممثل الرئيسي · رقم جوال الممثل الرئيسي · البريد الإلكتروني للشركة | read-only pairs — **not built** (Hajj sample shown) |
 | 4 | بيانات الحجاج /المعتمرين | جنسيات الحجاج/المعتمرين · عدد الحجاج/المعتمرين اثناء التقييم | read-only pairs |
 | 5 | الاستبانة | عنوان الاستبانة · اجمالي عدد الأسئلة في الاستبانة · نسبة تقييم امتثال | read-only pairs |
-| 6 | المستوى … (one card per level) | question text + answer; قبول / اعادة (secondary medium) and تعديل (tertiary medium); reviewed questions show a `status_chip` «مقبول» / «مُعاد» | `button`, `status_chip` |
+| 6 | المستوى … (one card per level) | `checkbox` + question text + answer; review status `status_chip` (بانتظار المراجعة / مقبول / مُعاد); قبول / إعادة / تعديل in the sticky bottom bar after a selection | `checkbox`, `status_chip`, `button` large |
 | 7 | Popup «إعادة السؤال» | the question, then `Text Area` «سبب الإعادة» (required, 500 counter) | Popup 02 |
 | 8 | المحضر | the report file | `item_attachment` |
 | 9 | سجل العمليات | entries with actor, action, Hijri date, Gregorian date and time, optional reason | `historyTimeline` |
@@ -164,7 +164,7 @@ UC052
 |---|---|---|---|---|
 | 1 | تبويب تفاصيل التقييم | Header (back, title, status «بانتظار المراجعة»), 5 tabs, cards بيانات التقييم + بيانات شركة تقديم الخدمة | Details (copied from the Details Example copy in the Draft, `4287:111768`) | [4394:5575](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-5575) |
 | 2 | تبويب بيانات الحجاج /المعتمرين | Nationalities and count | Details | [4394:5911](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-5911) |
-| 3 | تبويب الاستبانة (بانتظار المراجعة) | Summary card + level cards; per-question قبول / إعادة / تعديل, reviewed ones as chips | Details | [4394:6259](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-6259) |
+| 3 | تبويب الاستبانة (بانتظار المراجعة) | Summary card + level cards; each question with a status chip and a checkbox; question 2 selected → bottom bar قبول / إعادة / تعديل | Details | [4394:6259](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-6259) |
 | 4 | إعادة السؤال (سبب الإعادة) | Popup over screen 3, Text Area «سبب الإعادة» required, إعادة + إلغاء | Popup 02 · Confirmation with Text Area (copied from story 010's popup) | [4394:7186](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-7186) |
 | 5 | الاستبانة بعد مراجعة كل الأسئلة | All questions reviewed; sticky bar with primary large «إرسال التقييم» | Details 01 action bar (the Example's local «Buttons» frame, copied) | [4394:7603](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-7603) |
 | 6 | تم إرسال التقييم (مُعاد) | Snackbar «تم إرسال التقييم بنجاح.», status «مُعاد», bar gone | Details | [4394:8077](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8077) |
@@ -190,7 +190,7 @@ All frames are **1440** wide (user: «اشتغل بسايز ١٤٤٠»).
 ## Assumptions
 - A1 — Built at 1440 (user instruction), copied from the Details Example in the Draft (`4287:111768`): header with the template back button, `timeline {type=3_items}`, tabs (gap 24), the Example's data card (grid 728, 2 × 356). Timeline steps are Assumed: إرسال التقييم → مراجعة إدارة الجودة → اعتماد / إعادة التقييم.
 - A2 — The story's statuses for the list are «بانتظار الاعتماد»; the details uses «بانتظار المراجعة» as the story writes it. Both on `awaiting_Approval`.
-- A3 — Per-question actions sit at the end of each question row inside the level card: قبول and إعادة secondary medium, تعديل tertiary medium; a reviewed question shows a chip «مقبول» / «مُعاد». The Details rule says decisions live only in the sticky bar; the story asks for per-question actions, so they stay in the cards.
+- A3 — Per the template (user, 2026-12-22: «الازرار امشي علي التمبلت»): decisions only in the sticky bar. In the level cards each question shows its review status (`status_chip`: بانتظار المراجعة / مقبول / مُعاد) and a DS `checkbox` to select it (reviewed questions: checkbox disabled). After a selection the bottom bar shows, at the start, «تم تحديد N» + tertiary «إلغاء التحديد», and at the end primary large «قبول» (outermost), secondary large «إعادة» and «تعديل» (the List 05 bar layout). **Assumed**: تعديل applies to one selected question only.
 - A4 — «إرسال التقييم» is a primary large button in a sticky bottom bar (Details action bar), shown only after all questions are reviewed.
 - A5 — Return popup: title «إعادة السؤال», confirm «إعادة», cancel «إلغاء»; Text Area «سبب الإعادة» required with a 500 counter.
 - A6 — Success snackbar text «تم إرسال التقييم بنجاح.».
@@ -207,7 +207,7 @@ After the user's review («راجع الديزاين … وشوف ايه مخت�
 - «إرسال التقييم» bar copied from the Example's local «Buttons» frame (user's bar `4116:47203`).
 - المحضر and سجل العمليات now show the same record and status (مُعاد) as the send screen.
 - Popup overlay from the Popup Example (#000, 30%).
-- Still open: per-question actions inside the level cards (the story asks for them; the Details template allows decisions only in the sticky bar). Kept, see A3.
+- Per-question actions moved out of the cards into the sticky bar (user: «الازرار امشي علي التمبلت»), see A3.
 - The timeline's last step stays «next» after send: the library says the item_timeline variant may not be changed.
 
 ## Open questions / TODOs
@@ -220,4 +220,4 @@ After the user's review («راجع الديزاين … وشوف ايه مخت�
 
 ## Proposed doc changes
 - `docs/decisions.md` — 2026-12-21 «اشتغل بسايز ١٤٤٠» (see story 013).
-- `docs/design-system/screen-templates.md` — Details: per-question review actions (قبول / إعادة / تعديل) inside questionnaire cards are not covered by the templates (decisions only in the sticky bar). Confirm the pattern.
+- `docs/decisions.md` — 2026-12-22 «الازرار امشي علي التمبلت»: when a story asks for actions on items inside a Details card, follow the template — no decision buttons in cards; select the item (checkbox) and act from the sticky bottom bar.
