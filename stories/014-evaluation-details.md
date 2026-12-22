@@ -210,6 +210,9 @@ After the user's review («راجع الديزاين … وشوف ايه مخت�
 - Per-question actions moved out of the cards into the sticky bar (user: «الازرار امشي علي التمبلت»), see A3.
 - The timeline's last step stays «next» after send: the library says the item_timeline variant may not be changed.
 
+## Side navigation
+- 2026-12-22 — Nav Bar kept at its component height **946**, not stretched to the screen height (user: «طول السايد بار … طوله ثابت 946 من غير ما يتمط … عايزه كدا»), as in stories 004–007.
+
 ## Open questions / TODOs
 - TODO: how تعديل works (inline edit of the answer, or a popup).
 - TODO: the answer options of a question (only «ممتثل» / «غير ممتثل»?).
@@ -222,3 +225,4 @@ After the user's review («راجع الديزاين … وشوف ايه مخت�
 - `docs/decisions.md` — 2026-12-21 «اشتغل بسايز ١٤٤٠» (see story 013).
 - `docs/decisions.md` — 2026-12-22 «الازرار امشي علي التمبلت»: when a story asks for actions on items inside a Details card, follow the template — no decision buttons in cards; select the item (checkbox) and act from the sticky bottom bar.
 - `docs/decisions.md` / `docs/design-system.md` §5 — 2026-12-22: the activity log («سجل العمليات» / «سجل التحديثات») uses the date-first format (decision 2026-10-20), not `historyTimeline`. This settles the TODO in «Superseded or conflicting older instructions». Consider publishing the «item — سجل التحديثات» component so it can be reused.
+- `docs/decisions.md` / `docs/design-system.md` §4 — 2026-12-22: the user chose the older rule for the side navigation: `Nav Bar` keeps its component height 946, never stretched (decision 2026-11-26). This replaces the Screen Template rule «Nav Bar 268 × the screen height» recorded on 2026-12-17; update the Superseded table, the Shell rule and the DoD line «Nav Bar 268 on the right».
