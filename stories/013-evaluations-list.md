@@ -177,6 +177,9 @@ After the user's review:
 - Tab gap 24 (Example), bound to spacing_XL.
 - Still built from the camps list copy (story 010), not a fresh List 04 Example: the List 04 Example is not in the Draft and can't be copied across files by script.
 
+## Side navigation
+- 2026-12-22 — Nav Bar kept at its component height **946**, not stretched to the screen height (user: «طول السايد بار … طوله ثابت 946 من غير ما يتمط … عايزه كدا»), as in stories 004–007.
+
 ## Open questions / TODOs
 - TODO: the full list of evaluation statuses (the story names only the four in the cards).
 - TODO: what أرشفة التقييم does (confirmation? where archived evaluations go) and the print layout.
@@ -186,3 +189,4 @@ After the user's review:
 ## Proposed doc changes
 - `docs/decisions.md` — 2026-12-21: for stories 013–014 the user said «اشتغل بسايز ١٤٤٠» (build at 1440). Record it, and confirm whether 1440 now replaces 1728 for all new screens or only for these stories.
 - `docs/design-system.md` — status_chip label mapping for evaluations: معتمد = active, بانتظار الاعتماد / بانتظار المراجعة = awaiting_Approval, مُعاد = returned, مرفوض = rejected.
+- `docs/decisions.md` / `docs/design-system.md` §4 — 2026-12-22: the user chose the older rule for the side navigation: `Nav Bar` keeps its component height 946, never stretched (decision 2026-11-26). This replaces the Screen Template rule «Nav Bar 268 × the screen height» recorded on 2026-12-17; update the Superseded table, the Shell rule and the DoD line «Nav Bar 268 on the right».
