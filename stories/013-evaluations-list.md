@@ -106,25 +106,25 @@ Note given with the story: «اشتغل بسايز ١٤٤٠».
 ## Fields and data
 | # | Label (as in story) | Control / DS component | Rules / visibility |
 |---|---|---|---|
-| 1 | رقم التقييم | `column` text | |
-| 2 | نوع التقييم | `column` text | |
-| 3 | الحملة | `column` text | |
-| 4 | اسم المشرف | `column` text | |
-| 5 | اسم المراقب | `column` text | |
-| 6 | شركة تقديم الخدمة /شركة العمرة | `column` text | |
-| 7 | نوع النسك (حج، عمرة) | `column` text | |
-| 8 | المدينة | `column` text | |
-| 9 | المنطقة | `column` text | |
-| 10 | نقطة الخدمة | `column` text | |
-| 11 | تاريخ التقييم (هجري) | `column` text (YYYY/MM/DD) | **Assumed**: one text date per column, since the story splits Hijri and Gregorian |
-| 12 | تاريخ التقييم (ميلادي) | `column` text (YYYY/MM/DD) | as above |
-| 13 | الاستبانة | `column` text | |
-| 14 | السكن | `column` text | «—» when the location is not housing (**Assumed** display) |
-| 15 | مركز الضيافة | `column` text | «—» when not applicable (**Assumed**) |
-| 16 | المخيم | `column` text | «—» when not applicable (**Assumed**) |
+| 1 | رقم التقييم | `column` {label}_name | |
+| 2 | نوع التقييم | `column` {label}_name | |
+| 3 | الحملة | `column` {label}_name | |
+| 4 | اسم المشرف | `column` {label}_name | |
+| 5 | اسم المراقب | `column` {label}_name | |
+| 6 | شركة تقديم الخدمة /شركة العمرة | `column` {label}_name | |
+| 7 | نوع النسك (حج، عمرة) | `column` {label}_name | |
+| 8 | المدينة | `column` {label}_name | |
+| 9 | المنطقة | `column` {label}_name | |
+| 10 | نقطة الخدمة | `column` {label}_name | |
+| 11 | تاريخ التقييم (هجري) | `column` request_date (YYYY/MM/DD) | **Assumed**: the second date line is hidden, since the story splits Hijri and Gregorian into two columns |
+| 12 | تاريخ التقييم (ميلادي) | `column` request_date (YYYY/MM/DD) | as above |
+| 13 | الاستبانة | `column` {label}_name | |
+| 14 | السكن | `column` {label}_name | «—» when the location is not housing (**Assumed** display) |
+| 15 | مركز الضيافة | `column` {label}_name | «—» when not applicable (**Assumed**) |
+| 16 | المخيم | `column` {label}_name | «—» when not applicable (**Assumed**) |
 | 17 | عدد الحجاج/المعتمرين | `column` quantity | |
 | 18 | مرات التقييم | `column` quantity | |
-| 19 | نسبة تقييم امتثال | `column` text (n%) | |
+| 19 | نسبة تقييم امتثال | `column` {label}_name (n%); the set has no Percentage variant | |
 | 20 | الحالة | `status_chip` | معتمد = `active`, بانتظار الاعتماد = `awaiting_Approval`, مُعاد = `returned`, مرفوض = `rejected` (labels set on the chip text) |
 | 21 | الإجراءات | `data_button` configuration A (Eye + ···) | Eye = عرض تفاصيل التقييم; ··· = أرشفة التقييم · طباعة (**Assumed** split) |
 
@@ -162,12 +162,20 @@ Frame width **1440** (user: «اشتغل بسايز ١٤٤٠»).
 
 ## Assumptions
 - A1 — Built at 1440 wide (the user's instruction for this story), not 1728.
-- A2 — KPI percentage shown in the card title, e.g. «التقييمات بانتظار الاعتماد (25%)», so the number stays on one line.
+- A2 — KPI row: the total is a `statistics_card` (first, highlighted); the four status cards are the Example's local gauge tiles (`bigTile`, copied from the Draft), titled exactly as the story, with the count and percentage («312 (25%)») and the gauge at that ratio.
 - A3 — Sample data (EV-24001…EV-24006, names, companies, numbers) is illustrative.
-- A4 — Dates as plain text columns (one Hijri, one Gregorian), as the story lists them separately.
+- A4 — Dates use the `request_date` column with one date line each (Hijri column, Gregorian column).
 - A5 — Eye opens the details; أرشفة التقييم and طباعة live under ···.
 - A6 — The toolbar's filter button stands for "البحث والتصفية"; filter / search result states are not built (decision 2026-12-14).
 - A7 — Status labels («معتمد», «بانتظار الاعتماد», «مُعاد», «مرفوض») set on the `status_chip` text; the library variants show other labels.
+
+## Review fixes (2026-12-22)
+After the user's review:
+- Columns: text → `{label}_name` (the «name» suffix hidden), dates → `request_date`, status → `status` (they were all `linked_groups`).
+- KPI titles exactly as the story; percentage moved next to the count in gauge tiles.
+- Result count 1,248, the same as the total card.
+- Tab gap 24 (Example), bound to spacing_XL.
+- Still built from the camps list copy (story 010), not a fresh List 04 Example: the List 04 Example is not in the Draft and can't be copied across files by script.
 
 ## Open questions / TODOs
 - TODO: the full list of evaluation statuses (the story names only the four in the cards).

@@ -162,14 +162,14 @@ UC052
 ## Screens
 | # | Screen | Purpose | Screen Template | Node |
 |---|---|---|---|---|
-| 1 | تبويب تفاصيل التقييم | Header (back, title, status «بانتظار المراجعة»), 5 tabs, cards بيانات التقييم + بيانات شركة تقديم الخدمة | Details (copied from the Draft 1440 details screen `4166:221`) | [4378:3130](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4378-3130) |
-| 2 | تبويب بيانات الحجاج /المعتمرين | Nationalities and count | Details | [4380:3387](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4380-3387) |
-| 3 | تبويب الاستبانة (بانتظار المراجعة) | Summary card + level cards; per-question قبول / إعادة / تعديل, reviewed ones as chips | Details | [4382:4008](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4382-4008) |
-| 4 | إعادة السؤال (سبب الإعادة) | Popup over screen 3, Text Area «سبب الإعادة» required, إعادة + إلغاء | Popup 02 · Confirmation with Text Area (copied from story 010's popup) | [4383:4226](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4383-4226) |
-| 5 | الاستبانة بعد مراجعة كل الأسئلة | All questions reviewed; sticky bar with primary large «إرسال التقييم» | Details 01 action bar | [4384:4472](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4384-4472) |
-| 6 | تم إرسال التقييم (مُعاد) | Snackbar «تم إرسال التقييم بنجاح.», status «مُعاد», bar gone | Details | [4384:5319](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4384-5319) |
-| 7 | تبويب المحضر | Report file of an approved evaluation (status «معتمد») | Details | [4380:3861](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4380-3861) |
-| 8 | تبويب سجل العمليات | `historyTimeline` entries (accept, return with reason, sent for review) | Details | [4380:4552](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4380-4552) |
+| 1 | تبويب تفاصيل التقييم | Header (back, title, status «بانتظار المراجعة»), 5 tabs, cards بيانات التقييم + بيانات شركة تقديم الخدمة | Details (copied from the Details Example copy in the Draft, `4287:111768`) | [4394:5575](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-5575) |
+| 2 | تبويب بيانات الحجاج /المعتمرين | Nationalities and count | Details | [4394:5911](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-5911) |
+| 3 | تبويب الاستبانة (بانتظار المراجعة) | Summary card + level cards; per-question قبول / إعادة / تعديل, reviewed ones as chips | Details | [4394:6259](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-6259) |
+| 4 | إعادة السؤال (سبب الإعادة) | Popup over screen 3, Text Area «سبب الإعادة» required, إعادة + إلغاء | Popup 02 · Confirmation with Text Area (copied from story 010's popup) | [4394:7186](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-7186) |
+| 5 | الاستبانة بعد مراجعة كل الأسئلة | All questions reviewed; sticky bar with primary large «إرسال التقييم» | Details 01 action bar (the Example's local «Buttons» frame, copied) | [4394:7603](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-7603) |
+| 6 | تم إرسال التقييم (مُعاد) | Snackbar «تم إرسال التقييم بنجاح.», status «مُعاد», bar gone | Details | [4394:8077](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8077) |
+| 7 | تبويب المحضر | Report file, created on send because there are non-compliant answers (status «مُعاد», same record as screen 6) | Details | [4394:8418](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8418) |
+| 8 | تبويب سجل العمليات | `historyTimeline` entries (accept, return with reason, sent for review) | Details | [4394:8790](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8790) |
 
 All frames are **1440** wide (user: «اشتغل بسايز ١٤٤٠»).
 
@@ -185,10 +185,10 @@ All frames are **1440** wide (user: «اشتغل بسايز ١٤٤٠»).
 ## Edge cases
 - Umrah evaluation: card بيانات شركة العمرة instead of بيانات شركة تقديم الخدمة — not built — **Assumed**.
 - محضر exists → تعديل hidden on every question — not drawn — **Assumed** (rule in the story).
-- All accepted → «معتمد» — shown on the المحضر screen's status — **Assumed** pairing.
+- All accepted → «معتمد» — not drawn as its own screen — **Assumed**.
 
 ## Assumptions
-- A1 — Built at 1440 (user instruction), from the Draft 1440 details screen; the Details timeline is left out because the story has no workflow steps.
+- A1 — Built at 1440 (user instruction), copied from the Details Example in the Draft (`4287:111768`): header with the template back button, `timeline {type=3_items}`, tabs (gap 24), the Example's data card (grid 728, 2 × 356). Timeline steps are Assumed: إرسال التقييم → مراجعة إدارة الجودة → اعتماد / إعادة التقييم.
 - A2 — The story's statuses for the list are «بانتظار الاعتماد»; the details uses «بانتظار المراجعة» as the story writes it. Both on `awaiting_Approval`.
 - A3 — Per-question actions sit at the end of each question row inside the level card: قبول and إعادة secondary medium, تعديل tertiary medium; a reviewed question shows a chip «مقبول» / «مُعاد». The Details rule says decisions live only in the sticky bar; the story asks for per-question actions, so they stay in the cards.
 - A4 — «إرسال التقييم» is a primary large button in a sticky bottom bar (Details action bar), shown only after all questions are reviewed.
@@ -198,6 +198,17 @@ All frames are **1440** wide (user: «اشتغل بسايز ١٤٤٠»).
 - A8 — Sample data, two levels (المستوى الأول / الثاني) and 5 questions are illustrative; answers «ممتثل» / «غير ممتثل».
 - A9 — Activity log uses `historyTimeline` (Hijri line 1, Gregorian م · time line 2).
 - A10 — Export button of the copied screen hidden (the story has no export on details).
+
+## Review fixes (2026-12-22)
+After the user's review («راجع الديزاين … وشوف ايه مختلف»):
+- Details rebuilt from the Details Example (timeline added, template back button `84ba9fcb…` instead of `3edb1469…`, Example data cards, no leftovers from the Reports screen).
+- Card texts on library text styles (Headline/L, Body/S, Body/M); the Example's Zarid sizes converted (× 0.82).
+- `historyTimeline` Gotham texts set to IBM Plex Sans Arabic.
+- «إرسال التقييم» bar copied from the Example's local «Buttons» frame (user's bar `4116:47203`).
+- المحضر and سجل العمليات now show the same record and status (مُعاد) as the send screen.
+- Popup overlay from the Popup Example (#000, 30%).
+- Still open: per-question actions inside the level cards (the story asks for them; the Details template allows decisions only in the sticky bar). Kept, see A3.
+- The timeline's last step stays «next» after send: the library says the item_timeline variant may not be changed.
 
 ## Open questions / TODOs
 - TODO: how تعديل works (inline edit of the answer, or a popup).
