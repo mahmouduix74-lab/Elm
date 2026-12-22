@@ -140,7 +140,7 @@ UC052
 | 6 | المستوى … (one card per level) | `checkbox` + question text + answer; review status `status_chip` (بانتظار المراجعة / مقبول / مُعاد); قبول / إعادة / تعديل in the sticky bottom bar after a selection | `checkbox`, `status_chip`, `button` large |
 | 7 | Popup «إعادة السؤال» | the question, then `Text Area` «سبب الإعادة» (required, 500 counter) | Popup 02 |
 | 8 | المحضر | the report file | `item_attachment` |
-| 9 | سجل العمليات | entries with actor, action, Hijri date, Gregorian date and time, optional reason | `historyTimeline` |
+| 9 | سجل العمليات | date-first entries: date and time at the start, avatar with a line, actor «الاسم · الجهة» (grey) over the action (bold), reason label + grey box when returned | local frames like the approved «item — سجل التحديثات» (Beneficiary Notifications), DS `avatar`, text styles and variables |
 
 ## Business rules
 - The user reviews each question (accept / return / edit); never approves or returns the whole evaluation directly.
@@ -169,7 +169,7 @@ UC052
 | 5 | الاستبانة بعد مراجعة كل الأسئلة | All questions reviewed; sticky bar with primary large «إرسال التقييم» | Details 01 action bar (the Example's local «Buttons» frame, copied) | [4394:7603](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-7603) |
 | 6 | تم إرسال التقييم (مُعاد) | Snackbar «تم إرسال التقييم بنجاح.», status «مُعاد», bar gone | Details | [4394:8077](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8077) |
 | 7 | تبويب المحضر | Report file, created on send because there are non-compliant answers (status «مُعاد», same record as screen 6) | Details | [4394:8418](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8418) |
-| 8 | تبويب سجل العمليات | `historyTimeline` entries (accept, return with reason, sent for review) | Details | [4394:8790](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8790) |
+| 8 | تبويب سجل العمليات | Date-first entries, newest first (return with reason, accept, sent for review) | Details | [4394:8790](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4394-8790) |
 
 All frames are **1440** wide (user: «اشتغل بسايز ١٤٤٠»).
 
@@ -203,7 +203,7 @@ All frames are **1440** wide (user: «اشتغل بسايز ١٤٤٠»).
 After the user's review («راجع الديزاين … وشوف ايه مختلف»):
 - Details rebuilt from the Details Example (timeline added, template back button `84ba9fcb…` instead of `3edb1469…`, Example data cards, no leftovers from the Reports screen).
 - Card texts on library text styles (Headline/L, Body/S, Body/M); the Example's Zarid sizes converted (× 0.82).
-- `historyTimeline` Gotham texts set to IBM Plex Sans Arabic.
+- Activity log rebuilt in the approved date-first format (not `historyTimeline`), see A9.
 - «إرسال التقييم» bar copied from the Example's local «Buttons» frame (user's bar `4116:47203`).
 - المحضر and سجل العمليات now show the same record and status (مُعاد) as the send screen.
 - Popup overlay from the Popup Example (#000, 30%).
@@ -221,3 +221,4 @@ After the user's review («راجع الديزاين … وشوف ايه مخت�
 ## Proposed doc changes
 - `docs/decisions.md` — 2026-12-21 «اشتغل بسايز ١٤٤٠» (see story 013).
 - `docs/decisions.md` — 2026-12-22 «الازرار امشي علي التمبلت»: when a story asks for actions on items inside a Details card, follow the template — no decision buttons in cards; select the item (checkbox) and act from the sticky bottom bar.
+- `docs/decisions.md` / `docs/design-system.md` §5 — 2026-12-22: the activity log («سجل العمليات» / «سجل التحديثات») uses the date-first format (decision 2026-10-20), not `historyTimeline`. This settles the TODO in «Superseded or conflicting older instructions». Consider publishing the «item — سجل التحديثات» component so it can be reused.
