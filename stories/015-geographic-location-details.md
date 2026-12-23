@@ -1,4 +1,4 @@
-# 015 — تفاصيل الموقع (المواقع الجغرافية) — تبويب معلومات الموقع
+# 015 — تفاصيل الموقع (المواقع الجغرافية) — كل التابات
 
 | Field | Value |
 |---|---|
@@ -24,11 +24,19 @@ Sent with 5 screenshots of the live product (references only; decision 2026-11-0
   - البيانات الأساسية: اسم الموقع · نوع الموقع · رقم المخيم / اسم السكن · المدينة · المنطقة · نقطة الخدمة · شركة تقديم الخدمة · رقم جوال ممثل الشركة · رقم مركز الضيافة · مدير المركز · نائب مدير مركز الضيافة · رقم جوال مدير المركز · رقم جوال نائب مدير مركز الضيافة.
   - معلومات الحجاج والباقة: الباقة · عدد الحجاج / المعتمرين · الطاقة الاستيعابية القصوى.
   - الموقع الجغرافي: العنوان التفصيلي · خط الطول · خط العرض, and a map.
-- Other tabs (not in scope): التقييمات (table: رقم التقييم, اسم الحملة, تاريخ التقييم, الحالة), المفتشون (table: اسم المراقب, رقم الهوية الوطنية, رقم الجوال, البريد الإلكتروني, الفريق, الحالة, الإجراءات), سجل العمليات.
+- Other tabs (added 2026-12-23, «تمام كمل كل التابات»): التقييمات (table: رقم التقييم, اسم الحملة, تاريخ التقييم, الحالة), المفتشون (table: اسم المراقب, رقم الهوية الوطنية, رقم الجوال, البريد الإلكتروني, الفريق, الحالة, الإجراءات), سجل العمليات.
+
+Follow-up message (2026-12-23):
+```
+تمام كمل كل التابات
+```
 
 ## Acceptance criteria
 - AC1 — The details page opens on the first tab «معلومات الموقع», with the 4 tabs shown.
 - AC2 — Three cards with the fields above, in the screenshots' order.
+- AC3 — التقييمات: table رقم التقييم · اسم الحملة · تاريخ التقييم · الحالة.
+- AC4 — المفتشون: table اسم المراقب · رقم الهوية الوطنية · رقم الجوال · البريد الإلكتروني · الفريق · الحالة (· الإجراءات).
+- AC5 — سجل العمليات: the location's activity log.
 
 ## Fields and data
 | Card | Fields (label as in the screenshots) | Control |
@@ -41,6 +49,9 @@ Sent with 5 screenshots of the live product (references only; decision 2026-11-0
 | # | Screen | Purpose | Screen Template | Node |
 |---|---|---|---|---|
 | 1 | تفاصيل الموقع — تبويب معلومات الموقع | Header (back, title, status «مسند»), tabs, 3 data cards | Details (copied from the Details Example in the Draft, via the evaluation details screen `4394:5575`) | [4414:35557](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4414-35557) |
+| 2 | تفاصيل الموقع — تبويب التقييمات | Table card «التقييمات» (3 rows) + paginator | Details 06 (table card copied from the Example's local table `4287:111833`) | [4418:37442](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4418-37442) |
+| 3 | تفاصيل الموقع — تبويب المفتشون | Table card «المفتشون» (2 rows) + paginator | Details 06 (same) | [4418:38335](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4418-38335) |
+| 4 | تفاصيل الموقع — تبويب سجل العمليات | Date-first activity log (3 entries) | Details + the log card from story 014 (`4394:8790`) | [4418:39225](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4418-39225) |
 
 ## States
 | State | Behaviour | Source |
@@ -54,11 +65,16 @@ Sent with 5 screenshots of the live product (references only; decision 2026-11-0
 - A3 — Status «مسند» on `status_chip` `active` (label set on the chip text), as in story 003.
 - A4 — Breadcrumbs follow our rule group / list / current: المواقع الجغرافية / إدارة المواقع / تفاصيل الموقع (the list page is named «إدارة المواقع» in the nav).
 - A5 — Data from the screenshots, except two test values replaced with real-looking ones (decision 2026-10-12): المنطقة «هيا» → «العزيزية», نقطة الخدمة «شيسيشسي» → «نقطة خدمة 4». «---» shown as «—».
+- A7 — Tables in the tabs are the Details 06 Example's local table (the template allows only read-only tables in tabs: no row actions). So the «الإجراءات» column of المفتشون is left out.
+- A8 — Statuses: تقييم «معتمد» = `active`, «مُعاد» = `returned`; مراقب «فعال» = `active` (labels set on the chip text).
+- A9 — Table rows and log entries: sample data (screenshot names and numbers where shown; evaluation numbers, campaigns, dates and log actions Assumed). Log actions «إضافة إسناد» / «إلغاء إسناد».
+- A10 — Paginator shows one page (3 and 2 rows).
 - A6 — Nav Bar copied from the location list on this page (group المواقع الجغرافية, page إدارة المواقع).
 
 ## Open questions / TODOs
 - TODO: the map under «الموقع الجغرافي»: Nusuk Masar and Platforms Code have no map component, so it is not built.
-- TODO: the other tabs (التقييمات, المفتشون, سجل العمليات) — not asked for.
+- TODO: المفتشون actions (الإجراءات column in the live screen): which actions, and should Details 06 allow them.
+- TODO: real evaluation statuses and log action names for a location.
 - TODO: ticket / story number.
 
 ## Proposed doc changes
