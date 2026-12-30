@@ -137,18 +137,16 @@ UC076
 ## Fields and data
 | Field | Control |
 |---|---|
-| # | `column` `commercial_registration_number` (number) |
-| نوع العنصر · اسم العنصر · آخر حدث | `column` `{label}_name` |
-| بواسطة | `column` `name` (text with picture) |
-| تاريخ آخر تغيير | `column` `request_date` |
-| عدد النشاطات | `column` `quantity` |
+| # · نوع العنصر · اسم العنصر · آخر حدث · بواسطة · عدد النشاطات | `column` `linked_groups` (plain text, as in the List Example) |
+| تاريخ آخر تغيير | `column` `request_date` (Hijri over Gregorian, as in the List Example) |
 | الإجراءات | `data_button`, Eye only (configuration C) |
 
 ## Screens
 | # | Screen | Purpose | Screen Template | Node |
 |---|---|---|---|---|
-| 1 | سجل النشاطات — القائمة | KPI row (4) + table card (toolbar: count + filter, table, paginator) | List 03 · List with 4 KPIs (copied from the evaluations list `4368:7360`, see A1) | [4456:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4456-8) |
-| 2 | سجل النشاطات — تفاصيل النشاط | Header (back + element name), card «معلومات العنصر», card «النشاطات» (date-first log, newest first, «التغييرات» old ← new) | Details (Example copy, via `4414:35557`) | [4465:1227](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4465-1227) |
+| 1 | سجل النشاطات — القائمة | KPI row (total + 3 gauge tiles) + table card (toolbar: count + filter, table, paginator) | List 03 · List with 4 KPIs | [4456:8](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4456-8) |
+| 2 | تفاصيل النشاط · معلومات العنصر | Header (back + element name) → tabs (معلومات العنصر selected) → card «معلومات العنصر» | Details 06 · Tabbed (Example copy, via `4414:35557`) | [4465:1227](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4465-1227) |
+| 3 | تفاصيل النشاط · النشاطات | Same header → tabs (النشاطات selected) → card «النشاطات» (date-first log, newest first, «التغييرات» old ← new) | Details 06 · Tabbed | [4485:951](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4485-951) |
 
 ## States
 | State | Behaviour | Source |
@@ -157,25 +155,34 @@ UC076
 | Empty / loading / error | Not built (decision 2026-12-14) | — |
 
 ## Assumptions
-- A1 — The Draft has the List Examples only as built copies; the list is copied from the evaluations list (same List shell, toolbar, table card and paginator). Tabs and Export hidden (story has neither). Width 1440 (like the last stories), Nav Bar 946.
-- A2 — KPI row: the highlighted `statistics_card` total first, then 3 Example tiles (`bigTile`, gauge hidden — the values are counts, not ratios), sharing the width equally (List 03).
+- A1 — The Draft has the List Examples only as built copies; the list is copied from the evaluations list (same List shell, toolbar, table card and paginator). Tabs and Export hidden (story has neither). Width 1728.
+- A2 — KPI row: the highlighted `statistics_card` total first, then 3 Example gauge tiles (`bigTile`), sharing the width equally (List 03). The gauge totals are Assumed: today's activities and unique items out of all activities; active users out of 52 users.
 - A3 — Side menu group «إدارة النظام» › «سجل النشاطات»; breadcrumbs follow it. Not given in the story.
 - A4 — Search: no separate search box; search and filter by date, element type and event type sit behind the toolbar's filter button (business rule).
-- A5 — «نافذة تفاصيل النشاط» is a full Details page (L3 from Eye), not a popup: it holds a long list of activities with changes, and popups may not hold lists or tables. No timeline, tabs, status chip or action bar (read-only).
+- A5 — «نافذة تفاصيل النشاط» is a full Details page (L3 from Eye), not a popup: it holds a long list of activities with changes, and popups may not hold lists or tables. Tabs split the two parts (Details 06). No timeline, status chip or action bar: the record has no workflow or status, and it is read-only (TODO: confirm, the template marks the timeline required).
 - A6 — Activities use the approved date-first log (story 014), with a «التغييرات» box per activity: «الحقل: القيمة القديمة ← القيمة الجديدة».
-- A7 — Columns keep their natural width (component minimum); the table scrolls horizontally from the right.
+- A7 — The 7 columns fit the table width; no horizontal scroll.
 - A8 — Sample data (elements, users, dates, counts, KPI values).
 
 ## Review (2026-12-30)
 - KPI tiles and card fills bound to tokens (`white`, `text_Primary`, `neutral100`).
 - Nav group icon changed from location-02 to `time-04` (Icons library, Stroke / Rounded).
 
+## Template review (2026-12-30)
+Fixed against the Screen Templates (List 03, Details 06), at the user's request:
+- Width 1728 (the Draft's own Example copy, e.g. `4275:106150`, is 1728 wide, as `docs/` say); Nav Bar the screen height.
+- List: table card at full content width; toolbar row full width (count at the start, filter at the end).
+- Columns: the Example's column variants (`linked_groups` for text, `request_date` with Hijri + Gregorian on two lines); columns share the table width, so no horizontal scroll.
+- Zebra rows consistent across columns and the Eye buttons.
+- KPI tiles: gauge shown, value/total as in the Example (184/9,846 · 2,315/9,846 · 37/52, Assumed).
+- Details: tabs «معلومات العنصر» / «النشاطات» (the template requires tabs), one screen per tab.
+
 ## Open questions / TODOs
 - TODO: side-menu group and page names for سجل النشاطات.
 - TODO: list of event types (آخر حدث) and element types.
 - TODO: «نافذة» — confirm a full page vs a popup / side panel.
+- TODO: timeline on the details page — the record has no workflow; confirm it stays hidden.
 
 ## Proposed doc changes
 - `docs/decisions.md` — 2026-12-30: build only the screens the story asks for; no assumed entry, error or success screens (the user deleted them in story 016). Maps use the Draft's «Flow 2 - Map» pattern.
-- `docs/decisions.md` — confirm the screen width for new stories (1440 used since story 013; the docs say 1728).
-- `docs/design-system/screen-templates.md` — KPI tiles for plain counts: the Example `bigTile` with the gauge hidden.
+- `docs/design-system/screen-templates.md` — KPI tiles: keep the Example's gauge (value/total), don't hide it.
