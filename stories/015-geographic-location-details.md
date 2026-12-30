@@ -81,8 +81,11 @@ Follow-up message (2026-12-23), on our TODO «الأكشنز بتاعة المف
 - A10 — Paginator shows one page (3 and 2 rows).
 - A6 — Nav Bar copied from the location list on this page (group المواقع الجغرافية, page إدارة المواقع).
 
+## Review (2026-12-30)
+- Card fills bound to `white`; popup question text styled Body/M.
+
 ## Open questions / TODOs
-- TODO: the map under «الموقع الجغرافي»: Nusuk Masar and Platforms Code have no map component, so it is not built.
+- Map: the user added the Draft's map pattern «Flow 2 - Map» (`4415:74457`) inside «الموقع الجغرافي» (2026-12-30). A frame «Tryb_izolacji» (487×783) also sits in the screen's Content; TODO: confirm it is intended.
 - TODO: confirm the inspector actions (only «إلغاء التعيين» assumed) and whether Details 06 should allow row actions.
 - TODO: real evaluation statuses and log action names for a location.
 - TODO: ticket / story number.

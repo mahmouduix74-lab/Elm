@@ -166,10 +166,16 @@ UC076
 - A7 — Columns keep their natural width (component minimum); the table scrolls horizontally from the right.
 - A8 — Sample data (elements, users, dates, counts, KPI values).
 
+## Review (2026-12-30)
+- KPI tiles and card fills bound to tokens (`white`, `text_Primary`, `neutral100`).
+- Nav group icon changed from location-02 to `time-04` (Icons library, Stroke / Rounded).
+
 ## Open questions / TODOs
 - TODO: side-menu group and page names for سجل النشاطات.
 - TODO: list of event types (آخر حدث) and element types.
 - TODO: «نافذة» — confirm a full page vs a popup / side panel.
 
 ## Proposed doc changes
+- `docs/decisions.md` — 2026-12-30: build only the screens the story asks for; no assumed entry, error or success screens (the user deleted them in story 016). Maps use the Draft's «Flow 2 - Map» pattern.
+- `docs/decisions.md` — confirm the screen width for new stories (1440 used since story 013; the docs say 1728).
 - `docs/design-system/screen-templates.md` — KPI tiles for plain counts: the Example `bigTile` with the gauge hidden.

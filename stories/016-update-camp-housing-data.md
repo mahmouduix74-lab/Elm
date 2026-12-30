@@ -41,20 +41,15 @@ After a text preview (Popup 05) the user chose: `Make it a full page` (2026-12-2
 | Housing | رقم جوال مدير المركز | input | Assumed yes |
 | Housing | جنسية الحجاج | dropdown_field | Assumed yes |
 | Both | الصق رابط خرائط جوجل | input (optional) + button secondary «استخدام الإحداثيات من الرابط» | No («اختياري») |
-| Both | Map | placeholder image + DS `icon/pin` | — |
+| Both | Map | the Draft's map pattern «Flow 2 - Map» (the one the user put in story 015, `4415:74457`), at the card width | — |
 
 ## Screens
 | # | Screen | Purpose | Screen Template | Node |
 |---|---|---|---|---|
-| 1 | قائمة المواقع — قائمة الإجراءات: تحديث البيانات | Entry: «···» → «تحديث بيانات المخيم» (Assumed) | List (existing list `4275:108505`) | [4440:39125](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4440-39125) |
 | 2 | تحديث بيانات المخيم — الخطوة 1: البيانات | Wizard step 1: card «بيانات المخيم» + card «تحديد إحداثيات الموقع (اختياري)» | Create 01 (copied from the Draft wizard `4269:57065`, see A1) | [4436:37674](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4436-37674) |
-| 3 | تحديث بيانات المخيم — أخطاء التحقق (Assumed) | Required-field errors + invalid link | Create 01 | [4439:37854](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4439-37854) |
 | 4 | تحديث بيانات المخيم — الخطوة 2: مراجعة الطلب | Read-only cards with «تعديل», «حفظ» + «السابق» | Create 04 | [4439:38117](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4439-38117) |
-| 5 | قائمة المواقع — تم تحديث بيانات المخيم | Back to the list, success snackbar | List | [4440:39356](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4440-39356) |
-| 6 | قائمة المواقع (السكن) — قائمة الإجراءات: تحديث البيانات | Entry on the «السكن» tab | List | [4440:40118](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4440-40118) |
 | 7 | تحديث بيانات المسكن — الخطوة 1: البيانات | Card «بيانات المسكن» + coordinates | Create 01 | [4439:38591](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4439-38591) |
 | 8 | تحديث بيانات المسكن — الخطوة 2: مراجعة الطلب | Review | Create 04 | [4439:38919](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4439-38919) |
-| 9 | قائمة المواقع — تم تحديث بيانات المسكن | Success snackbar | List | [4440:39490](https://www.figma.com/design/oTNieiL2D1LkLhAKnQl2Zg/Nusuk-Imtithal--Draft-?node-id=4440-39490) |
 
 ## States
 | State | Behaviour | Source |
@@ -63,6 +58,11 @@ After a text preview (Popup 05) the user chose: `Make it a full page` (2026-12-2
 | Field error | state=error, «الرجاء تعبئة الحقل المطلوب.» | DS rule |
 | Invalid link | «الرابط غير صحيح، الرجاء لصق رابط من خرائط جوجل.» | Assumed |
 | Success | Green snackbar «تم تحديث بيانات المخيم بنجاح.» / «… المسكن …» | Assumed |
+
+## Review (2026-12-30, «راجع شغلك في حاجات كتير اوي ميسنج من الديزاين سيستم و الطريقه اللي شغالين بيها»)
+- The user deleted the screens I added on my own (list menu entry, field errors, success snackbars); only the 4 wizard screens remain (decision 2026-12-14: no extra states unless asked).
+- Map placeholder replaced by the Draft's map pattern «Flow 2 - Map», as the user did on the location details (story 015).
+- Card, row and title paints bound to tokens (`white`, `text_Primary`, `neutral20`).
 
 ## Assumptions
 - A1 — The Draft has no copy of the Create Example; the screens are copied from the 1440 add-assignment wizard `4269:57065` (same Example layout: stepper 368, main 1072, cards 1024, fields 708 / 2 × 346 / gap 16). Width 1440 like the other pages here.
@@ -75,7 +75,7 @@ After a text preview (Popup 05) the user chose: `Make it a full page` (2026-12-2
 - A8 — The coordinates card has its own title «تحديد إحداثيات الموقع (اختياري)» (every card has a title).
 
 ## Open questions / TODOs
-- TODO: map component — none in Nusuk Masar or Platforms Code; the map is a placeholder image with `icon/pin`.
+- TODO: map — no library component; the Draft's local map pattern «Flow 2 - Map» is used.
 - TODO: copy the Create 01 and Create 04 Examples into the Draft, so these screens can be rebuilt from them.
 - TODO: ticket number; which fields are required; جنسية الحجاج options.
 
