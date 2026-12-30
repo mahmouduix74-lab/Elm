@@ -155,8 +155,8 @@ UC076
 | Empty / loading / error | Not built (decision 2026-12-14) | — |
 
 ## Assumptions
-- A1 — The Draft has the List Examples only as built copies; the list is copied from the evaluations list (same List shell, toolbar, table card and paginator). Tabs and Export hidden (story has neither). Width 1728.
-- A2 — KPI row: the highlighted `statistics_card` total first, then 3 Example gauge tiles (`bigTile`), sharing the width equally (List 03). The gauge totals are Assumed: today's activities and unique items out of all activities; active users out of 52 users.
+- A1 — The Draft has the List Examples only as built copies; the list is copied from the evaluations list (same List shell, toolbar, table card and paginator). Tabs and Export hidden (story has neither). Width 1440 (the user, 2026-12-30).
+- A2 — KPI row: the user's DS cards, `statistics_card` «إجمالي النشاطات» 9,846 first, then 3 `rating_card` (نشاطات اليوم 184/9,846 · العناصر الفريدة 2,315/9,846 · المستخدمون الفعالين 37/52). The gauge totals are Assumed.
 - A3 — Side menu group «إدارة النظام» › «سجل النشاطات»; breadcrumbs follow it. Not given in the story.
 - A4 — Search: no separate search box; search and filter by date, element type and event type sit behind the toolbar's filter button (business rule).
 - A5 — «نافذة تفاصيل النشاط» is a full Details page (L3 from Eye), not a popup: it holds a long list of activities with changes, and popups may not hold lists or tables. Tabs split the two parts (Details 06). No timeline, status chip or action bar: the record has no workflow or status, and it is read-only (TODO: confirm, the template marks the timeline required).
@@ -170,11 +170,10 @@ UC076
 
 ## Template review (2026-12-30)
 Fixed against the Screen Templates (List 03, Details 06), at the user's request:
-- Width 1728 (the Draft's own Example copy, e.g. `4275:106150`, is 1728 wide, as `docs/` say); Nav Bar the screen height.
+- Width: built at 1728 first; the user set the screens back to **1440** and swapped the KPI tiles for DS `statistics_card` + `rating_card` (2026-12-30). Only the card data was then edited.
 - List: table card at full content width; toolbar row full width (count at the start, filter at the end).
 - Columns: the Example's column variants (`linked_groups` for text, `request_date` with Hijri + Gregorian on two lines); columns share the table width, so no horizontal scroll.
 - Zebra rows consistent across columns and the Eye buttons.
-- KPI tiles: gauge shown, value/total as in the Example (184/9,846 · 2,315/9,846 · 37/52, Assumed).
 - Details: tabs «معلومات العنصر» / «النشاطات» (the template requires tabs), one screen per tab.
 
 ## Open questions / TODOs
@@ -184,5 +183,6 @@ Fixed against the Screen Templates (List 03, Details 06), at the user's request:
 - TODO: timeline on the details page — the record has no workflow; confirm it stays hidden.
 
 ## Proposed doc changes
+- `docs/decisions.md` — 2026-12-30: new screens are **1440** wide («1440 هنشتغل بالمقاس دا»); this replaces the 1728 rule (2026-12-14, 2026-12-17).
+- `docs/decisions.md` — 2026-12-30: the KPI row uses DS `statistics_card` (total) + `rating_card` (value/total gauge), not the Example's local `bigTile` frames.
 - `docs/decisions.md` — 2026-12-30: build only the screens the story asks for; no assumed entry, error or success screens (the user deleted them in story 016). Maps use the Draft's «Flow 2 - Map» pattern.
-- `docs/design-system/screen-templates.md` — KPI tiles: keep the Example's gauge (value/total), don't hide it.
